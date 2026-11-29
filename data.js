@@ -1,6 +1,6 @@
 // 自动生成，请勿手工编辑。
 window.DATA = {
- "generated_at": "2026-11-29 20:42",
+ "generated_at": "2026-11-30 00:20",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,168 @@ window.DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+     "time": "11-29 23:36",
+     "ts": 1795966560,
+     "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+     "source": "TechCrunch AI",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "7ed97f79adb0",
+     "keywords_zh": [
+      "AI / 大模型"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7ed97f79adb0",
+     "cluster_size": 1,
+     "sources": [
+      "TechCrunch AI"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "TechCrunch AI",
+       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+     "url": "https://www.qbitai.com/2026/11/513767.html",
+     "time": "11-29 22:27",
+     "ts": 1795962447,
+     "summary": "辍学并加入AI实验室",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "623ef64d5b8e",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:623ef64d5b8e",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+       "url": "https://www.qbitai.com/2026/11/513767.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+     "url": "https://www.qbitai.com/2026/11/513753.html",
+     "time": "11-29 22:27",
+     "ts": 1795962434,
+     "summary": "",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "b6d038315276",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:b6d038315276",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+       "url": "https://www.qbitai.com/2026/11/513753.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "腾讯AI赛马：WorkBuddy已立",
      "url": "https://www.qbitai.com/2026/11/513721.html",
@@ -44,11 +206,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       4
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -98,12 +261,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        1,
-       2
+       2,
+       5
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -153,12 +317,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        2,
-       3
+       3,
+       6
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -208,12 +373,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        3,
-       4
+       4,
+       7
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -263,123 +429,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        4,
-       5
-      ],
-      "observations": 2,
-      "first_seen": 1795937795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-     "url": "https://www.qbitai.com/2026/11/513627.html",
-     "time": "11-29 12:20",
-     "ts": 1795926003,
-     "summary": "怕是要被Claude给搅黄了",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "fd019ab7839a",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fd019ab7839a",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-       "url": "https://www.qbitai.com/2026/11/513627.html"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       8,
        5,
-       6
+       8
       ],
       "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 2,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-     "url": "https://www.qbitai.com/2026/11/513611.html",
-     "time": "11-29 11:30",
-     "ts": 1795923012,
-     "summary": "马斯克：亟需反内鬼机制",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "724f8c63b079",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:724f8c63b079",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-       "url": "https://www.qbitai.com/2026/11/513611.html"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       6,
-       7
-      ],
-      "observations": 2,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -429,11 +485,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       8
+       8,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -487,9 +544,10 @@ window.DATA = {
       "points": [
        47,
        50,
-       9
+       53,
+       10
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -539,13 +597,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
        52,
        54,
-       10
+       10,
+       11
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -599,9 +658,10 @@ window.DATA = {
       "points": [
        53,
        55,
-       11
+       57,
+       12
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -656,9 +716,10 @@ window.DATA = {
        21,
        58,
        58,
-       12
+       60,
+       13
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -714,9 +775,10 @@ window.DATA = {
        8,
        11,
        12,
-       13
+       13,
+       14
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -773,9 +835,10 @@ window.DATA = {
        9,
        12,
        13,
-       14
+       14,
+       15
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1795852613
      },
      "resonance": {
@@ -828,14 +891,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "steady",
       "points": [
        2,
        10,
        25,
-       15
+       15,
+       16
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1794797844
      },
      "resonance": {
@@ -889,15 +953,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        1,
-       1,
        3,
        5,
        11,
        14,
        15,
-       16
+       16,
+       17
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -950,15 +1014,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        3,
-       3,
        5,
        7,
        12,
        15,
        16,
-       17
+       17,
+       18
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -1011,15 +1075,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        4,
-       4,
        6,
        8,
        13,
        16,
        17,
-       18
+       18,
+       19
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -1072,15 +1136,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        5,
-       5,
        7,
        9,
        14,
        17,
        18,
-       19
+       19,
+       20
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -1134,15 +1198,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        6,
-       6,
        8,
        10,
        15,
        18,
        19,
-       20
+       20,
+       21
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -1158,23 +1222,22 @@ window.DATA = {
      }
     },
     {
-     "title": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告",
-     "url": "https://zhidx.com/p/614742.html",
-     "time": "11-27 15:51",
-     "ts": 1795765917,
-     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西11月27日报道，11月20日，“非凡2026”智能经济论坛在清华大学举行。现场，同道猎聘集团董事会主席兼CEO戴科彬宣布，猎聘招聘智能体Lily作为独立产品正式上线。论坛同时发布《AI转型与碳硅能力——“非凡2026”调研报告》。 “非凡2026”智能经济论坛由清华大学经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院和同道猎聘集团联合举办。 猎聘非凡雇主活动始于2015年，秉承“Work Different——因",
+     "title": "又一国产3D模型来了！一键还原三星堆文物，复刻游戏角色",
+     "url": "https://zhidx.com/p/614947.html",
+     "time": "11-27 19:34",
+     "ts": 1795779254,
+     "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 智东西11月27日消息，今日，腾讯混元发布最新3D大模型Hy3D 3.6。该模型面向专业3D创作，重点优化了高模和PBR（基于物理的渲染）材质贴图的生成能力。 腾讯混元称，Hy3D 3.6生成的几何表面整洁、结构清晰、高模刻画细腻，贴图质量也有所提升，可以为艺术家、建模师、技术美术和3D内容创作者提供高质量的3D资产。 腾讯内部组织的数百位专业3D美术与建模师盲测结果显示，Hy3D 3.6的几何整体质量、纹理整体质量和可用性优于业界",
      "source": "智东西",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "543454806e88",
+     "id": "cdde8055ccad",
      "keywords_zh": [
-      "人工智能",
       "产品发布"
      ],
      "event_type": "产品发布",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "topic:0b895ec0fa65",
+     "topic_id": "story:cdde8055ccad",
      "cluster_size": 1,
      "sources": [
       "智东西"
@@ -1188,36 +1251,28 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "智东西",
-       "title": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告",
-       "url": "https://zhidx.com/p/614742.html"
+       "title": "又一国产3D模型来了！一键还原三星堆文物，复刻游戏角色",
+       "url": "https://zhidx.com/p/614947.html"
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "new",
       "points": [
-       9,
-       9,
-       11,
-       12,
-       16,
-       19,
-       20,
-       21
+       22
       ],
-      "observations": 24,
-      "first_seen": 1785910496
+      "observations": 1,
+      "first_seen": 1795969221
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 4,
+      "source_count": 1,
       "languages": [
-       "en",
        "zh"
       ],
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 21
+      "time_windows": 1
      }
     },
     {
@@ -1258,15 +1313,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        21,
-       21,
        16,
        17,
        18,
        21,
        22,
-       22
+       22,
+       23
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -1319,15 +1374,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        22,
-       22,
        17,
        18,
        19,
        22,
        23,
-       23
+       23,
+       24
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -1380,15 +1435,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        24,
-       24,
        18,
        19,
        20,
        23,
        24,
-       24
+       24,
+       25
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -1442,15 +1497,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        25,
-       25,
        19,
        20,
        21,
        24,
        25,
-       25
+       25,
+       26
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -1503,16 +1558,16 @@ window.DATA = {
      "trajectory": {
       "label": "surge",
       "points": [
-       59,
        64,
        62,
        63,
        58,
        70,
        69,
-       26
+       71,
+       27
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -1564,16 +1619,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       65,
        69,
        67,
        68,
        63,
        26,
        27,
-       27
+       27,
+       28
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -1626,15 +1681,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        28,
-       28,
        22,
        23,
        24,
        27,
        28,
-       28
+       28,
+       29
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1795715141
      },
      "resonance": {
@@ -1687,15 +1742,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        29,
-       29,
        23,
        24,
        25,
        28,
        29,
-       29
+       29,
+       30
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1795715141
      },
      "resonance": {
@@ -1748,15 +1803,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        30,
-       30,
        24,
        25,
        26,
        29,
        30,
-       30
+       30,
+       31
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1795698913
      },
      "resonance": {
@@ -1809,15 +1864,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        31,
-       31,
        25,
        26,
        27,
        30,
        31,
-       31
+       31,
+       32
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1795698913
      },
      "resonance": {
@@ -1870,15 +1925,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        32,
-       32,
        26,
        27,
        28,
        31,
        32,
-       32
+       32,
+       33
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -1931,15 +1986,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        33,
-       33,
        27,
        28,
        29,
        32,
        33,
-       33
+       33,
+       34
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1795698913
      },
      "resonance": {
@@ -1952,67 +2007,6 @@ window.DATA = {
        "primary"
       ],
       "time_windows": 10
-     }
-    },
-    {
-     "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-     "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
-     "time": "11-26 06:44",
-     "ts": 1795646672,
-     "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-     "source": "TechCrunch AI",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "fd8d8b4c5caf",
-     "keywords_zh": [
-      "英伟达"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fd8d8b4c5caf",
-     "cluster_size": 1,
-     "sources": [
-      "TechCrunch AI"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "TechCrunch AI",
-       "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-       "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       71,
-       72,
-       70,
-       70,
-       30,
-       33,
-       34,
-       34
-      ],
-      "observations": 15,
-      "first_seen": 1795670360
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 2,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 12
      }
     },
     {
@@ -2054,15 +2048,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        35,
-       35,
        29,
        30,
        31,
        34,
        35,
+       35,
        35
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -2114,16 +2108,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       72,
        36,
        30,
        31,
        32,
        35,
        36,
+       36,
        36
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -2176,15 +2170,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        40,
-       40,
        34,
        35,
        35,
        36,
        37,
+       37,
        37
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -2237,15 +2231,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        41,
-       41,
        35,
        36,
        36,
        37,
        38,
+       38,
        38
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -2299,15 +2293,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        42,
-       42,
        36,
        37,
        37,
        38,
        39,
+       39,
        39
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -2360,15 +2354,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        43,
-       43,
        37,
        38,
        38,
        39,
        40,
+       40,
        40
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -2421,15 +2415,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        44,
-       44,
        38,
        39,
        39,
        40,
        41,
+       41,
        41
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -2482,15 +2476,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        45,
-       45,
        39,
        40,
        40,
        41,
        42,
+       42,
        42
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -2543,15 +2537,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        47,
-       47,
        41,
        42,
        42,
        42,
        43,
+       43,
        43
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -2604,15 +2598,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        48,
-       48,
        42,
        43,
        43,
        43,
        44,
+       44,
        44
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -2665,15 +2659,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        49,
-       49,
        43,
        44,
        44,
        44,
        45,
+       45,
        45
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1795596240
      },
      "resonance": {
@@ -2686,67 +2680,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 15
-     }
-    },
-    {
-     "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-     "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-     "time": "11-24 21:07",
-     "ts": 1795525673,
-     "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-     "source": "DeepMind",
-     "agenda_layer": "primary",
-     "language": "en",
-     "id": "464a60182d55",
-     "keywords_zh": [
-      "谷歌"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:464a60182d55",
-     "cluster_size": 1,
-     "sources": [
-      "DeepMind"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "primary"
-     ],
-     "cluster_urls": [
-      {
-       "source": "DeepMind",
-       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity"
-      }
-     ],
-     "trajectory": {
-      "label": "zombie",
-      "points": [
-       43,
-       52,
-       52,
-       52,
-       52,
-       46,
-       46,
-       46
-      ],
-      "observations": 9,
-      "first_seen": 1795670360
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "primary"
-      ],
-      "time_windows": 8
      }
     },
     {
@@ -2786,16 +2719,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       53,
        52,
        46,
        46,
        47,
        46,
        47,
-       47
+       47,
+       46
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -2847,16 +2780,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       54,
        53,
        47,
        47,
        48,
        47,
        48,
-       48
+       48,
+       47
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -2908,16 +2841,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       55,
        54,
        48,
        48,
        49,
        48,
        49,
-       49
+       49,
+       48
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -2969,16 +2902,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       56,
        55,
        49,
        49,
        50,
        49,
        50,
-       50
+       50,
+       49
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -3030,16 +2963,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       57,
        56,
        50,
        50,
        51,
        50,
        51,
-       51
+       51,
+       50
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -3091,16 +3024,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       58,
        57,
        51,
        51,
        52,
        51,
        52,
-       52
+       52,
+       51
       ],
-      "observations": 23,
+      "observations": 24,
       "first_seen": 1795503708
      },
      "resonance": {
@@ -3152,14 +3085,14 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       59,
        58,
        52,
        52,
        53,
        52,
        53,
-       53
+       53,
+       52
       ],
       "observations": 24,
       "first_seen": 1795461462
@@ -3173,7 +3106,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     },
     {
@@ -3213,14 +3146,14 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       60,
        59,
        53,
        53,
        54,
        53,
        54,
-       54
+       54,
+       53
       ],
       "observations": 24,
       "first_seen": 1795461462
@@ -3234,68 +3167,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 20
-     }
-    },
-    {
-     "title": "Finding faster quantum algorithms with agents and formal verification",
-     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-     "time": "11-24 00:59",
-     "ts": 1795453180,
-     "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-     "source": "DeepMind",
-     "agenda_layer": "primary",
-     "language": "en",
-     "id": "81474935d18e",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:81474935d18e",
-     "cluster_size": 1,
-     "sources": [
-      "DeepMind"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "primary"
-     ],
-     "cluster_urls": [
-      {
-       "source": "DeepMind",
-       "title": "Finding faster quantum algorithms with agents and formal verification",
-       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       54,
-       61,
-       61,
-       61,
-       61,
-       55,
-       55,
-       55
-      ],
-      "observations": 13,
-      "first_seen": 1795461462
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "primary"
-      ],
-      "time_windows": 12
+      "time_windows": 19
      }
     }
    ]
@@ -3306,6 +3178,114 @@ window.DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Intel Plans to Revive Its Tick-Tock Strategy",
+     "url": "https://semiwiki.com/semiconductor-manufacturers/intel/376946-intel-plans-to-revive-its-tick-tock-strategy",
+     "time": "11-30 00:00",
+     "ts": 1795968039,
+     "summary": "Lip-Bu Tan has always been an engaging speaker, sharing his extensive experience, insights, and perspectives on a wide range of topics across the semiconductor ecosystem. His interview with investor Gavin Baker at the TomorrowX Summit in Au",
+     "source": "SemiWiki",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "88323b02bd74",
+     "keywords_zh": [
+      "半导体 / 芯片"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:88323b02bd74",
+     "cluster_size": 1,
+     "sources": [
+      "SemiWiki"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "SemiWiki",
+       "title": "Intel Plans to Revive Its Tick-Tock Strategy",
+       "url": "https://semiwiki.com/semiconductor-manufacturers/intel/376946-intel-plans-to-revive-its-tick-tock-strategy"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "CEO Interview with Sudhanshu Misra of ChEmpower",
+     "url": "https://semiwiki.com/ceo-interviews/376772-ceo-interview-with-sudhanshu-misra-of-chempower",
+     "time": "11-29 22:00",
+     "ts": 1795960850,
+     "summary": "Sudhanshu Misra is an experienced executive with over 25 years of experience in the semiconductor industry with a focus on advanced materials innovation and commercialization. He has held leadership-level roles with companies such as NthDeg",
+     "source": "SemiWiki",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "dee548bf0df0",
+     "keywords_zh": [
+      "半导体 / 芯片"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:dee548bf0df0",
+     "cluster_size": 1,
+     "sources": [
+      "SemiWiki"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "SemiWiki",
+       "title": "CEO Interview with Sudhanshu Misra of ChEmpower",
+       "url": "https://semiwiki.com/ceo-interviews/376772-ceo-interview-with-sudhanshu-misra-of-chempower"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Huawei takes premium driving technology mainstream as ADAS competition intensifies",
      "url": "https://www.digitimes.com/news/a20261127VL204/competition-huawei-automotive-adas-technology.html",
@@ -3344,9 +3324,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        1,
-       1
+       1,
+       3
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -3399,9 +3380,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        2,
-       2
+       2,
+       4
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -3454,9 +3436,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        3,
-       3
+       3,
+       5
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -3509,9 +3492,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        4,
-       4
+       4,
+       6
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -3564,9 +3548,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        5,
-       5
+       5,
+       7
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -3619,9 +3604,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        6,
-       6
+       6,
+       8
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -3681,9 +3667,10 @@ window.DATA = {
        7,
        7,
        7,
-       7
+       7,
+       9
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -3744,9 +3731,10 @@ window.DATA = {
        8,
        8,
        8,
-       8
+       8,
+       10
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -3798,16 +3786,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       1,
        4,
        4,
        9,
        9,
        9,
        9,
-       9
+       9,
+       11
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -3859,16 +3847,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       3,
        5,
        6,
        10,
        10,
        10,
        10,
-       10
+       10,
+       12
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -3920,16 +3908,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       4,
        6,
        7,
        11,
        11,
        11,
        11,
-       11
+       11,
+       13
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -3981,16 +3969,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       5,
        7,
        8,
        12,
        12,
        12,
        12,
-       12
+       12,
+       14
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -4045,16 +4033,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       6,
        8,
        9,
        13,
        13,
        13,
        13,
-       13
+       13,
+       15
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -4106,16 +4094,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       7,
        9,
        10,
        14,
        14,
        14,
        14,
-       14
+       14,
+       16
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -4168,16 +4156,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       8,
        10,
        11,
        15,
        15,
        15,
        15,
-       15
+       15,
+       17
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -4229,16 +4217,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       9,
        11,
        12,
        16,
        16,
        16,
        16,
-       16
+       16,
+       18
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -4290,16 +4278,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       10,
        12,
        13,
        17,
        17,
        17,
        17,
-       17
+       17,
+       19
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -4353,16 +4341,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       11,
        13,
        14,
        18,
        18,
        18,
        18,
-       18
+       18,
+       20
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -4414,16 +4402,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       12,
        17,
        18,
        19,
        19,
        19,
        19,
-       19
+       19,
+       21
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -4475,16 +4463,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       13,
        19,
        20,
        20,
        20,
        20,
        20,
-       20
+       20,
+       22
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -4536,16 +4524,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       14,
        21,
        22,
        21,
        21,
        21,
        21,
-       21
+       21,
+       23
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -4597,16 +4585,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       15,
        22,
        23,
        22,
        22,
        22,
        22,
-       22
+       22,
+       24
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -4619,67 +4607,6 @@ window.DATA = {
        "industry"
       ],
       "time_windows": 9
-     }
-    },
-    {
-     "title": "From AA to USB-C: Follow Shrouk’s PCB Build with a Free 60-Day Trial",
-     "url": "https://semiwiki.com/eda/siemens-eda/376672-from-aa-to-usb-c-follow-shrouks-pcb-build-with-a-free-60-day-trial",
-     "time": "11-27 00:00",
-     "ts": 1795708829,
-     "summary": "What if the next time your favorite gadget ran out of juice, you could plug in a USB-C cable? That’s the idea behind Shrouk’s latest project. She’s designing a compact, rechargeable module around a printed circuit board (PCB) that fits into",
-     "source": "SemiWiki",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "ec2d98be50bd",
-     "keywords_zh": [
-      "PCB"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ec2d98be50bd",
-     "cluster_size": 1,
-     "sources": [
-      "SemiWiki"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "SemiWiki",
-       "title": "From AA to USB-C: Follow Shrouk’s PCB Build with a Free 60-Day Trial",
-       "url": "https://semiwiki.com/eda/siemens-eda/376672-from-aa-to-usb-c-follow-shrouks-pcb-build-with-a-free-60-day-trial"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       16,
-       23,
-       24,
-       23,
-       23,
-       23,
-       23,
-       23
-      ],
-      "observations": 12,
-      "first_seen": 1795715141
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 10
      }
     },
     {
@@ -4719,16 +4646,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       17,
        24,
        25,
        24,
        24,
        24,
        24,
-       24
+       24,
+       25
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1795715141
      },
      "resonance": {
@@ -4780,16 +4707,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       18,
        25,
        26,
        25,
        25,
        25,
        25,
-       25
+       25,
+       26
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1795715141
      },
      "resonance": {
@@ -4800,67 +4727,6 @@ window.DATA = {
       ],
       "agenda_layers": [
        "industry"
-      ],
-      "time_windows": 10
-     }
-    },
-    {
-     "title": "A Defect Is Not Yet a Scrap Decision",
-     "url": "https://semiwiki.com/3dic/376684-a-defect-is-not-yet-a-scrap-decision",
-     "time": "11-26 22:00",
-     "ts": 1795701620,
-     "summary": "How advanced packaging connects inspection, process control, repair, and product acceptance The decision begins before the defect is found Advanced packaging is changing what a manufacturing defect means. A localized open, bridge, void, reg",
-     "source": "SemiWiki",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "dda1feaae394",
-     "keywords_zh": [
-      "先进封装"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:dda1feaae394",
-     "cluster_size": 1,
-     "sources": [
-      "SemiWiki"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "SemiWiki",
-       "title": "A Defect Is Not Yet a Scrap Decision",
-       "url": "https://semiwiki.com/3dic/376684-a-defect-is-not-yet-a-scrap-decision"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       19,
-       26,
-       27,
-       26,
-       26,
-       26,
-       26,
-       26
-      ],
-      "observations": 12,
-      "first_seen": 1795715141
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
       ],
       "time_windows": 10
      }
@@ -4904,16 +4770,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       22,
        27,
        28,
        27,
        27,
        27,
        27,
+       27,
        27
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1795681750
      },
      "resonance": {
@@ -4967,16 +4833,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       24,
        28,
        30,
        28,
        28,
        28,
        28,
+       28,
        28
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -5028,16 +4894,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       25,
        29,
        31,
        29,
        29,
        29,
        29,
+       29,
        29
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -5091,16 +4957,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       26,
        30,
        32,
        30,
        30,
        30,
        30,
+       30,
        30
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1795596240
      },
      "resonance": {
@@ -5155,16 +5021,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       27,
        31,
        33,
        31,
        31,
        31,
        31,
+       31,
        31
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1795596240
      },
      "resonance": {
@@ -5216,16 +5082,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       28,
        32,
        34,
        32,
        32,
        32,
        32,
+       32,
        32
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -5278,16 +5144,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       29,
        33,
        35,
        33,
        33,
        33,
        33,
+       33,
        33
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1795529971
      },
      "resonance": {
@@ -5339,16 +5205,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       30,
        34,
        36,
        34,
        34,
        34,
        34,
+       34,
        34
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1795529971
      },
      "resonance": {
@@ -5402,16 +5268,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       31,
        35,
        37,
        35,
        35,
        35,
        35,
+       35,
        35
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1795514400
      },
      "resonance": {
@@ -5465,16 +5331,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       32,
        36,
        38,
        36,
        36,
        36,
        36,
+       36,
        36
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1795514400
      },
      "resonance": {
@@ -5526,16 +5392,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       33,
        37,
        39,
        37,
        37,
        37,
        37,
+       37,
        37
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1795514400
      },
      "resonance": {
@@ -5589,16 +5455,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       34,
        38,
        40,
        38,
        38,
        38,
        38,
+       38,
        38
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1795514400
      },
      "resonance": {
@@ -5652,16 +5518,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       35,
        39,
        41,
        39,
        39,
        39,
        39,
+       39,
        39
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1795514400
      },
      "resonance": {
@@ -5714,9 +5580,9 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       36,
        40,
        42,
+       40,
        40,
        40,
        40,
@@ -5735,7 +5601,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     },
     {
@@ -5775,9 +5641,9 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       37,
        41,
        43,
+       41,
        41,
        41,
        41,
@@ -5796,7 +5662,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -5807,6 +5673,60 @@ window.DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "OpenAI files patent application for earbuds that could enable silent communication with AI",
+     "url": "https://roboticsandautomationnews.com/2026/11/29/openai-files-patent-application-for-earbuds-that-could-enable-silent-communication-with-ai/107837",
+     "time": "11-29 23:47",
+     "ts": 1795967222,
+     "summary": "OpenAI has filed a patent application for an ear-worn device that could enable users to communicate with artificial intelligence systems without typing or speaking aloud. The technology is designed to detect small physical movements inside ",
+     "source": "Robotics & Automation",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "e1df998c1003",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:e1df998c1003",
+     "cluster_size": 1,
+     "sources": [
+      "Robotics & Automation"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Robotics & Automation",
+       "title": "OpenAI files patent application for earbuds that could enable silent communication with AI",
+       "url": "https://roboticsandautomationnews.com/2026/11/29/openai-files-patent-application-for-earbuds-that-could-enable-silent-communication-with-ai/107837"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "The ‘Iron’ age: XPeng prepares for mass production of its humanoid robot",
      "url": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831",
@@ -5851,9 +5771,10 @@ window.DATA = {
        1,
        1,
        1,
-       1
+       1,
+       2
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -5911,9 +5832,10 @@ window.DATA = {
        2,
        2,
        2,
-       2
+       2,
+       3
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -5964,30 +5886,30 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "zombie",
+      "label": "steady",
       "points": [
-       8,
        3,
        3,
        3,
        3,
        3,
        3,
-       3
+       3,
+       4
       ],
       "observations": 24,
       "first_seen": 1790850550
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 2,
+      "source_count": 1,
       "languages": [
        "en"
       ],
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 19
+      "time_windows": 18
      }
     },
     {
@@ -6027,16 +5949,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       1,
        4,
        4,
        4,
        4,
        4,
        4,
-       4
+       4,
+       5
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -6088,77 +6010,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       2,
        5,
        5,
        5,
        5,
        5,
        5,
-       5
-      ],
-      "observations": 8,
-      "first_seen": 1795800616
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 7
-     }
-    },
-    {
-     "title": "Keeping digital signage reliable in automated manufacturing environments",
-     "url": "https://roboticsandautomationnews.com/2026/11/27/keeping-digital-signage-reliable-in-automated-manufacturing-environments/107813",
-     "time": "11-27 22:41",
-     "ts": 1795790481,
-     "summary": "A robotic packing line can continue operating even if a separate digital display showing its output stops updating. The machinery remains productive, but supervisors may lose access to the information they use to coordinate packing, pallet ",
-     "source": "Robotics & Automation",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "0f6fbd81ace9",
-     "keywords_zh": [
-      "机器人 / 自动化"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0f6fbd81ace9",
-     "cluster_size": 1,
-     "sources": [
-      "Robotics & Automation"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Robotics & Automation",
-       "title": "Keeping digital signage reliable in automated manufacturing environments",
-       "url": "https://roboticsandautomationnews.com/2026/11/27/keeping-digital-signage-reliable-in-automated-manufacturing-environments/107813"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       3,
-       6,
-       6,
-       6,
-       6,
-       6,
-       6,
+       5,
        6
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -6210,7 +6071,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       5,
+       7,
        7,
        7,
        7,
@@ -6219,7 +6080,7 @@ window.DATA = {
        7,
        7
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -6280,7 +6141,7 @@ window.DATA = {
        8,
        8
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -6342,7 +6203,7 @@ window.DATA = {
        9,
        9
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -6403,7 +6264,7 @@ window.DATA = {
        10,
        10
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -6464,7 +6325,7 @@ window.DATA = {
        11,
        11
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -6525,7 +6386,7 @@ window.DATA = {
        12,
        12
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -6586,7 +6447,7 @@ window.DATA = {
        13,
        13
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -6638,7 +6499,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "zombie",
       "points": [
        14,
        14,
@@ -6711,7 +6572,7 @@ window.DATA = {
        15,
        15
       ],
-      "observations": 23,
+      "observations": 24,
       "first_seen": 1795503708
      },
      "resonance": {
@@ -6784,7 +6645,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -6795,6 +6656,114 @@ window.DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
+     "url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them",
+     "time": "11-29 23:28",
+     "ts": 1795966129,
+     "summary": "I’ve tested a lot of weird and wonderful cycling accessories over the years. Some are genuinely useful innovations, while others are solutions desperately searching for a problem. When I first heard about TriEye sunglasses, which feature ti",
+     "source": "Electrek",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "219a645082b2",
+     "keywords_zh": [
+      "汽车 / 新能源车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:219a645082b2",
+     "cluster_size": 1,
+     "sources": [
+      "Electrek"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Electrek",
+       "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
+       "url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+     "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada",
+     "time": "11-29 21:00",
+     "ts": 1795957200,
+     "summary": "One Canadian legislator says that Tesla accounts for 90% of the country's Chinese EV imports since the quota launched earlier this year",
+     "source": "InsideEVs",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "1c3dd59c0a8d",
+     "keywords_zh": [
+      "新能源汽车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1c3dd59c0a8d",
+     "cluster_size": 1,
+     "sources": [
+      "InsideEVs"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "InsideEVs",
+       "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+       "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Nio delivers 170,000th third-gen ES8 in Macau, latest 10,000 units take 37 days",
      "url": "https://cnevpost.com/2026/11/29/nio-delivers-170000th-third-gen-es8",
@@ -6830,11 +6799,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       1
+       1,
+       3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -6887,9 +6857,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        1,
-       2
+       2,
+       4
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -6944,9 +6915,10 @@ window.DATA = {
        1,
        1,
        2,
-       3
+       3,
+       5
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -7001,9 +6973,10 @@ window.DATA = {
        2,
        2,
        3,
-       4
+       4,
+       6
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -7058,9 +7031,10 @@ window.DATA = {
        3,
        3,
        4,
-       5
+       5,
+       7
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -7115,9 +7089,10 @@ window.DATA = {
        4,
        4,
        5,
-       6
+       6,
+       8
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -7172,9 +7147,10 @@ window.DATA = {
        5,
        5,
        6,
-       7
+       7,
+       9
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -7229,9 +7205,10 @@ window.DATA = {
        6,
        6,
        7,
-       8
+       8,
+       10
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -7289,74 +7266,15 @@ window.DATA = {
        7,
        7,
        8,
-       9
+       9,
+       11
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
       "confirmed": false,
       "source_count": 2,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 6
-     }
-    },
-    {
-     "title": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
-     "url": "https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend",
-     "time": "11-28 08:20",
-     "ts": 1795825241,
-     "summary": "IONNA has a great deal for Thanksgiving EV road-trippers: Charging across its entire fast-charging network is half off until the end of Sunday, November 29. more…",
-     "source": "Electrek",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "455fe2bc110d",
-     "keywords_zh": [
-      "新能源汽车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:455fe2bc110d",
-     "cluster_size": 1,
-     "sources": [
-      "Electrek"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Electrek",
-       "title": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
-       "url": "https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       2,
-       2,
-       2,
-       8,
-       8,
-       9,
-       10
-      ],
-      "observations": 7,
-      "first_seen": 1795841611
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
       "languages": [
        "en"
       ],
@@ -7403,16 +7321,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       5,
        8,
        8,
        8,
        10,
        10,
        10,
-       11
+       11,
+       12
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -7464,16 +7382,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       6,
        9,
        9,
        9,
        11,
        11,
        11,
-       12
+       12,
+       13
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -7525,16 +7443,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       8,
        10,
        10,
        10,
        12,
        12,
        12,
-       13
+       13,
+       14
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -7586,16 +7504,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       10,
        11,
        11,
        11,
        13,
        13,
        13,
-       14
+       14,
+       15
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -7647,16 +7565,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       11,
        12,
        12,
        12,
        14,
        14,
        14,
-       15
+       15,
+       16
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -7708,16 +7626,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       12,
        13,
        13,
        13,
        15,
        15,
        15,
-       16
+       16,
+       17
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -7769,16 +7687,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       13,
        14,
        14,
        14,
        16,
        16,
        16,
-       17
+       17,
+       18
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -7830,16 +7748,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       15,
        16,
        16,
        16,
        18,
        18,
        18,
-       18
+       18,
+       19
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -7852,67 +7770,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 7
-     }
-    },
-    {
-     "title": "I Drove Volvo’s Long-Range Plug-In Hybrid XC60. It’s A Great Stepping Stone To An EV.",
-     "url": "https://insideevs.com/reviews/816942/2028-volvo-xc60-plug-in-hybrid-review",
-     "time": "11-27 16:00",
-     "ts": 1795766400,
-     "summary": "The 2028 Volvo XC60 plug-in hybrid has 78 miles of electric range, more than any other PHEV sold in the U.S.",
-     "source": "InsideEVs",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "c18afbc07a17",
-     "keywords_zh": [
-      "汽车 / 新能源车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c18afbc07a17",
-     "cluster_size": 1,
-     "sources": [
-      "InsideEVs"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "InsideEVs",
-       "title": "I Drove Volvo’s Long-Range Plug-In Hybrid XC60. It’s A Great Stepping Stone To An EV.",
-       "url": "https://insideevs.com/reviews/816942/2028-volvo-xc60-plug-in-hybrid-review"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       16,
-       17,
-       17,
-       17,
-       19,
-       19,
-       19,
-       19
-      ],
-      "observations": 10,
-      "first_seen": 1795769020
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 8
      }
     },
     {
@@ -7952,7 +7809,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       19,
+       20,
        20,
        20,
        20,
@@ -7961,7 +7818,7 @@ window.DATA = {
        20,
        20
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -8013,7 +7870,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       20,
+       21,
        21,
        21,
        21,
@@ -8022,7 +7879,7 @@ window.DATA = {
        21,
        21
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1795698913
      },
      "resonance": {
@@ -8074,7 +7931,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       21,
+       22,
        22,
        22,
        22,
@@ -8083,7 +7940,7 @@ window.DATA = {
        22,
        22
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -8135,7 +7992,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       22,
+       23,
        23,
        23,
        23,
@@ -8144,7 +8001,7 @@ window.DATA = {
        23,
        23
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -8196,7 +8053,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       23,
+       24,
        24,
        24,
        24,
@@ -8205,7 +8062,7 @@ window.DATA = {
        24,
        24
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -8257,7 +8114,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       24,
+       25,
        25,
        25,
        25,
@@ -8278,7 +8135,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     },
     {
@@ -8318,7 +8175,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       25,
+       26,
        26,
        26,
        26,
@@ -8327,7 +8184,7 @@ window.DATA = {
        26,
        26
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1795529971
      },
      "resonance": {
@@ -8379,7 +8236,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       26,
+       27,
        27,
        27,
        27,
@@ -8400,7 +8257,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     },
     {
@@ -8440,7 +8297,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       27,
+       28,
        28,
        28,
        28,
@@ -8461,7 +8318,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     },
     {
@@ -8501,7 +8358,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       28,
+       29,
        29,
        29,
        29,
@@ -8522,7 +8379,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     },
     {
@@ -8562,7 +8419,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       29,
+       30,
        30,
        30,
        30,
@@ -8583,7 +8440,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -8594,6 +8451,114 @@ window.DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
+     "url": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
+     "time": "11-30 00:00",
+     "ts": 1795968000,
+     "summary": "The United Nations COP31 climate summit, held in Turkey from 9th to 22nd November, ended in a stalemate, with leaders unable to reach agreement on climate action. This has led climate activists and the governments of climate-change-affected",
+     "source": "OilPrice",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "233ae0edc556",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:233ae0edc556",
+     "cluster_size": 1,
+     "sources": [
+      "OilPrice"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "OilPrice",
+       "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
+       "url": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Resato Had 35% of Europe’s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk.",
+     "url": "https://cleantechnica.com/2026/11/29/resato-hydrogen-refuelling-stations-closure-risk",
+     "time": "11-29 22:58",
+     "ts": 1795964286,
+     "summary": "Resato Hydrogen Technology was one of Europe&#8217;s largest hydrogen refuelling equipment suppliers. According to ITM Power&#8217;s November 27 announcement, it held about 35% of the European hydrogen fuelling market and had deployed more ",
+     "source": "CleanTechnica",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d1c2b4606f89",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d1c2b4606f89",
+     "cluster_size": 1,
+     "sources": [
+      "CleanTechnica"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CleanTechnica",
+       "title": "Resato Had 35% of Europe’s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk.",
+       "url": "https://cleantechnica.com/2026/11/29/resato-hydrogen-refuelling-stations-closure-risk"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Gas Cars Suck. People Just Don’t Realize It Yet.",
      "url": "https://cleantechnica.com/2026/11/28/gas-cars-suck-people-just-dont-realize-it-yet",
@@ -8632,9 +8597,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        1,
-       1
+       1,
+       3
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -8688,9 +8654,10 @@ window.DATA = {
       "points": [
        1,
        2,
-       2
+       2,
+       4
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -8745,9 +8712,10 @@ window.DATA = {
       "points": [
        2,
        3,
-       3
+       3,
+       5
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -8801,9 +8769,10 @@ window.DATA = {
       "points": [
        3,
        4,
-       4
+       4,
+       6
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -8857,9 +8826,10 @@ window.DATA = {
       "points": [
        4,
        5,
-       5
+       5,
+       7
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -8914,9 +8884,10 @@ window.DATA = {
        1,
        5,
        6,
-       6
+       6,
+       8
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -8971,9 +8942,10 @@ window.DATA = {
        2,
        6,
        7,
-       7
+       7,
+       9
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -9028,9 +9000,10 @@ window.DATA = {
        3,
        7,
        8,
-       8
+       8,
+       10
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -9085,9 +9058,10 @@ window.DATA = {
        4,
        8,
        9,
-       9
+       9,
+       11
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -9143,9 +9117,10 @@ window.DATA = {
        5,
        9,
        10,
-       10
+       10,
+       12
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -9201,9 +9176,10 @@ window.DATA = {
        6,
        10,
        11,
-       11
+       11,
+       13
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -9259,9 +9235,10 @@ window.DATA = {
        7,
        11,
        12,
-       12
+       12,
+       14
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -9317,9 +9294,10 @@ window.DATA = {
        8,
        12,
        13,
-       13
+       13,
+       15
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -9375,9 +9353,10 @@ window.DATA = {
        9,
        13,
        14,
-       14
+       14,
+       16
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -9433,9 +9412,10 @@ window.DATA = {
        10,
        14,
        15,
-       15
+       15,
+       17
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -9493,129 +9473,10 @@ window.DATA = {
        11,
        15,
        16,
-       16
-      ],
-      "observations": 7,
-      "first_seen": 1795841611
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 6
-     }
-    },
-    {
-     "title": "Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter",
-     "url": "https://cleantechnica.com/2026/11/27/why-european-households-are-rushing-to-buy-solar-panels-ahead-of-a-dark-cold-winter",
-     "time": "11-28 06:35",
-     "ts": 1795818921,
-     "summary": "Changes to solar incentives and long installation processes mean European homeowners could benefit from planning now. Winter is cold, dark, and grey. Yet for many Europeans, it’s a great time to switch to solar power. While many are focused",
-     "source": "CleanTechnica",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "b0425561a4c8",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b0425561a4c8",
-     "cluster_size": 1,
-     "sources": [
-      "CleanTechnica"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CleanTechnica",
-       "title": "Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter",
-       "url": "https://cleantechnica.com/2026/11/27/why-european-households-are-rushing-to-buy-solar-panels-ahead-of-a-dark-cold-winter"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       2,
-       3,
-       8,
-       12,
        16,
-       17,
-       17
-      ],
-      "observations": 7,
-      "first_seen": 1795841611
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 6
-     }
-    },
-    {
-     "title": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject",
-     "url": "https://oilprice.com/Energy/Energy-General/Georgia-Voters-to-Decide-Fate-of-17-Billion-Data-Center-Megaproject.html",
-     "time": "11-28 03:00",
-     "ts": 1795806000,
-     "summary": "Coweta County voters will decide in a Jan. 12 special election whether to repeal the rezoning for Project Sail, a $17 billion data center campus on more than 800 rural acres about 45 miles southwest of Atlanta that county commissioners appr",
-     "source": "OilPrice",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "92c20951eeee",
-     "keywords_zh": [
-      "数据中心"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:92c20951eeee",
-     "cluster_size": 1,
-     "sources": [
-      "OilPrice"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "OilPrice",
-       "title": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject",
-       "url": "https://oilprice.com/Energy/Energy-General/Georgia-Voters-to-Decide-Fate-of-17-Billion-Data-Center-Megaproject.html"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       6,
-       7,
-       12,
-       15,
-       18,
-       18,
        18
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -9667,16 +9528,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       5,
        12,
        13,
        18,
        19,
        19,
        19,
+       19,
        19
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -9728,16 +9589,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       11,
        15,
        16,
        20,
        20,
        20,
        20,
+       20,
        20
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -9789,16 +9650,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       15,
        19,
        20,
        21,
        21,
        21,
        21,
+       21,
        21
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -9850,8 +9711,8 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       17,
        21,
+       22,
        22,
        22,
        22,
@@ -9859,7 +9720,7 @@ window.DATA = {
        22,
        22
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -9911,8 +9772,8 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       18,
        22,
+       23,
        23,
        23,
        23,
@@ -9920,7 +9781,7 @@ window.DATA = {
        23,
        23
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -9972,8 +9833,8 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       19,
        23,
+       24,
        24,
        24,
        24,
@@ -9981,7 +9842,7 @@ window.DATA = {
        24,
        24
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -10033,7 +9894,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       21,
+       25,
        25,
        25,
        25,
@@ -10042,7 +9903,7 @@ window.DATA = {
        25,
        25
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -10094,7 +9955,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       22,
+       26,
        26,
        26,
        26,
@@ -10103,7 +9964,7 @@ window.DATA = {
        26,
        26
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -10155,7 +10016,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       23,
+       27,
        27,
        27,
        27,
@@ -10164,7 +10025,7 @@ window.DATA = {
        27,
        27
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -10216,7 +10077,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       24,
+       28,
        28,
        28,
        28,
@@ -10225,7 +10086,7 @@ window.DATA = {
        28,
        28
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -10277,7 +10138,7 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       25,
+       29,
        29,
        29,
        29,
@@ -10286,7 +10147,7 @@ window.DATA = {
        29,
        29
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -10347,7 +10208,7 @@ window.DATA = {
        30,
        30
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1795715141
      },
      "resonance": {
@@ -10408,7 +10269,7 @@ window.DATA = {
        31,
        31
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1795715141
      },
      "resonance": {
@@ -10469,7 +10330,7 @@ window.DATA = {
        32,
        32
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -10531,7 +10392,7 @@ window.DATA = {
        33,
        33
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -10592,7 +10453,7 @@ window.DATA = {
        34,
        34
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -10653,7 +10514,7 @@ window.DATA = {
        35,
        35
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -10714,7 +10575,7 @@ window.DATA = {
        36,
        36
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -10775,7 +10636,7 @@ window.DATA = {
        37,
        37
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -10836,7 +10697,7 @@ window.DATA = {
        38,
        38
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -10897,7 +10758,7 @@ window.DATA = {
        39,
        39
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -10958,7 +10819,7 @@ window.DATA = {
        40,
        40
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1795514400
      },
      "resonance": {
@@ -11019,7 +10880,7 @@ window.DATA = {
        41,
        41
       ],
-      "observations": 23,
+      "observations": 24,
       "first_seen": 1795503708
      },
      "resonance": {
@@ -11080,7 +10941,7 @@ window.DATA = {
        42,
        42
       ],
-      "observations": 23,
+      "observations": 24,
       "first_seen": 1795503708
      },
      "resonance": {
@@ -11151,7 +11012,7 @@ window.DATA = {
        1,
        1
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -11212,7 +11073,7 @@ window.DATA = {
        2,
        2
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -11273,7 +11134,7 @@ window.DATA = {
        3,
        3
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -11334,7 +11195,7 @@ window.DATA = {
        4,
        4
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -11395,7 +11256,7 @@ window.DATA = {
        5,
        5
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -11456,7 +11317,7 @@ window.DATA = {
        6,
        6
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -11517,7 +11378,7 @@ window.DATA = {
        7,
        7
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -11578,7 +11439,7 @@ window.DATA = {
        8,
        8
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -11639,7 +11500,7 @@ window.DATA = {
        9,
        9
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -11700,7 +11561,7 @@ window.DATA = {
        10,
        10
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -11761,7 +11622,7 @@ window.DATA = {
        11,
        11
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -11824,7 +11685,7 @@ window.DATA = {
        12,
        12
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -11885,7 +11746,7 @@ window.DATA = {
        13,
        13
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -11946,7 +11807,7 @@ window.DATA = {
        14,
        14
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -12007,7 +11868,7 @@ window.DATA = {
        15,
        15
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -12068,7 +11929,7 @@ window.DATA = {
        16,
        16
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -12131,7 +11992,7 @@ window.DATA = {
        17,
        17
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -12192,7 +12053,7 @@ window.DATA = {
        18,
        18
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -12253,7 +12114,7 @@ window.DATA = {
        19,
        19
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -12314,7 +12175,7 @@ window.DATA = {
        20,
        20
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -12377,7 +12238,7 @@ window.DATA = {
        21,
        21
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -12440,7 +12301,7 @@ window.DATA = {
        22,
        22
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -12501,7 +12362,7 @@ window.DATA = {
        23,
        23
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -12562,7 +12423,7 @@ window.DATA = {
        24,
        24
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1795529971
      },
      "resonance": {
@@ -12635,7 +12496,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     },
     {
@@ -12696,7 +12557,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -12708,22 +12569,22 @@ window.DATA = {
    "total": 6,
    "items": [
     {
-     "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-     "time": "11-29 19:00",
-     "ts": 1795950000,
-     "summary": "A SpaceX rocket will launch more than 5 tons of cargo toward the International Space Station today (Nov. 29), and you can watch the action live.Northrop Grumman's robotic Cygnus XL freighter is scheduled to lift off atop a Falcon 9 rocket f",
+     "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
+     "url": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
+     "time": "11-29 23:00",
+     "ts": 1795964400,
+     "summary": "When it comes to streaming science fiction, you're spoiled for choice. The problem is that streaming services raise their prices on a yearly and sometimes bi-yearly basis and if you're subscribed to more than one, it can really hurt your po",
      "source": "Space.com",
      "agenda_layer": "media",
      "language": "en",
-     "id": "50f9b0af62d6",
+     "id": "6f06285c3d31",
      "keywords_zh": [
-      "航天 / 太空"
+      "涨价"
      ],
-     "event_type": "",
+     "event_type": "涨价",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:50f9b0af62d6",
+     "topic_id": "story:6f06285c3d31",
      "cluster_size": 1,
      "sources": [
       "Space.com"
@@ -12737,8 +12598,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "Space.com",
-       "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
-       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+       "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
+       "url": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals"
       }
      ],
      "trajectory": {
@@ -12747,7 +12608,223 @@ window.DATA = {
        1
       ],
       "observations": 1,
-      "first_seen": 1795956146
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
+     "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
+     "time": "11-29 22:35",
+     "ts": 1795962932,
+     "summary": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite (WRESAT). The satellite lifted off from the Woomera Test Range in south Australia. It weighed almost 100 pounds, and circl",
+     "source": "Space.com",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "5ba151ccaf7c",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5ba151ccaf7c",
+     "cluster_size": 1,
+     "sources": [
+      "Space.com"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Space.com",
+       "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
+       "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
+     "url": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
+     "time": "11-29 22:00",
+     "ts": 1795960800,
+     "summary": "This spaceman-shaped device is one of the coolest items I've ever owned; I picked mine up after our expert awarded it four out of five stars in her Astronaut Starry Sky Projector review (this projector is sold under several brands, all with",
+     "source": "Space.com",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "65e964be7138",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:65e964be7138",
+     "cluster_size": 1,
+     "sources": [
+      "Space.com"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Space.com",
+       "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
+       "url": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
+     "url": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+     "time": "11-29 21:00",
+     "ts": 1795957200,
+     "summary": "Ever had your eye on a Black Friday deal only to have it disappear because you spent too long thinking about it? I know I have. I'm kicking myself for missing out on a deal on one of the best smart telescopes, so I've rounded up the best re",
+     "source": "Space.com",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "dcd825b40185",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:dcd825b40185",
+     "cluster_size": 1,
+     "sources": [
+      "Space.com"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Space.com",
+       "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
+       "url": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+     "url": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
+     "time": "11-29 21:00",
+     "ts": 1795957200,
+     "summary": "If you're up late Sunday night, Nov. 29 — or rather during the predawn hours of Monday, Nov. 30 — there will be two objects that will immediately catch your eye if the sky is clear. The first is the moon, a waning gibbous phase, 62% illumin",
+     "source": "Space.com",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "6b79ce036235",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6b79ce036235",
+     "cluster_size": 1,
+     "sources": [
+      "Space.com"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Space.com",
+       "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+       "url": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
      },
      "resonance": {
       "confirmed": false,
@@ -12796,11 +12873,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -12850,12 +12928,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        1,
-       3
+       3,
+       7
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -12871,22 +12950,22 @@ window.DATA = {
      }
     },
     {
-     "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
      "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch",
      "time": "11-29 05:44",
      "ts": 1795902273,
-     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo&#8230; The post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
+     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply&#8230; The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
      "source": "NASASpaceflight",
      "agenda_layer": "media",
      "language": "en",
-     "id": "077d43248659",
+     "id": "004e8061f1be",
      "keywords_zh": [
-      "航天 / 太空"
+      "产品发布"
      ],
-     "event_type": "",
+     "event_type": "产品发布",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:077d43248659",
+     "topic_id": "story:004e8061f1be",
      "cluster_size": 1,
      "sources": [
       "NASASpaceflight"
@@ -12900,19 +12979,17 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "NASASpaceflight",
-       "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+       "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
        "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch"
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "new",
       "points": [
-       1,
-       2,
-       4
+       8
       ],
-      "observations": 3,
-      "first_seen": 1795924417
+      "observations": 1,
+      "first_seen": 1795969221
      },
      "resonance": {
       "confirmed": false,
@@ -12923,63 +13000,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
-     "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
-     "time": "11-29 04:00",
-     "ts": 1795896000,
-     "summary": "Black Friday 2026 has some out-of-this-world savings on sci-fi Blu-rays, from TV series to movies. Some deals can see you save over 50%, with some of them rated by us as the best sci-fi movies of all time. Whether you want to get stuck into",
-     "source": "Space.com",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "758d76ae9669",
-     "keywords_zh": [
-      "亚马逊"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:758d76ae9669",
-     "cluster_size": 1,
-     "sources": [
-      "Space.com"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Space.com",
-       "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
-       "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       2,
-       3,
-       5
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
+      "time_windows": 1
      }
     },
     {
@@ -13017,184 +13038,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        3,
        4,
-       6
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
-     "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
-     "time": "11-29 01:35",
-     "ts": 1795887314,
-     "summary": "Hello Space fans! Are you tired of all the Black Friday deals or think that they just aren't cutting the mustard this year? We have the solution.Join Space+, our exclusive free membership, and you will enter our free members-only prize draw",
-     "source": "Space.com",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "eebe1ff1d0f6",
-     "keywords_zh": [
-      "航天 / 太空"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:eebe1ff1d0f6",
-     "cluster_size": 1,
-     "sources": [
-      "Space.com"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Space.com",
-       "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
-       "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       4,
-       5,
-       7
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
-     "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
-     "time": "11-28 23:52",
-     "ts": 1795881163,
-     "summary": "Whether you're new to drone flying or a seasoned flyer, Black Friday is your chance to save some serious money on the best drones. We've seen some major discounts on a host of high-flying gadgets, including several of our experts' favorites",
-     "source": "Space.com",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "e1008a2da750",
-     "keywords_zh": [
-      "航天 / 太空"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e1008a2da750",
-     "cluster_size": 1,
-     "sources": [
-      "Space.com"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Space.com",
-       "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
-       "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       1,
-       5,
        6,
-       8
-      ],
-      "observations": 4,
-      "first_seen": 1795882440
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
-     "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
-     "time": "11-28 23:00",
-     "ts": 1795878000,
-     "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface. Right now, lunar shipping runs about $544,000 per pound ($1.2 milli",
-     "source": "Space.com",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "4a0e0bd9554d",
-     "keywords_zh": [
-      "航天 / 太空"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4a0e0bd9554d",
-     "cluster_size": 1,
-     "sources": [
-      "Space.com"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Space.com",
-       "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
-       "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       2,
-       6,
-       7,
        9
       ],
       "observations": 4,
-      "first_seen": 1795882440
+      "first_seen": 1795924417
      },
      "resonance": {
       "confirmed": false,
@@ -13205,7 +13057,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 3
      }
     },
     {
@@ -13247,9 +13099,10 @@ window.DATA = {
       "points": [
        9,
        10,
+       10,
        10
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -13303,9 +13156,10 @@ window.DATA = {
       "points": [
        10,
        11,
+       11,
        11
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -13362,9 +13216,10 @@ window.DATA = {
        8,
        11,
        12,
+       12,
        12
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1795852613
      },
      "resonance": {
@@ -13416,16 +13271,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       5,
        7,
        8,
        8,
        9,
        12,
        13,
+       13,
        13
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -13477,16 +13332,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       7,
        8,
        9,
        9,
        10,
        13,
        14,
+       14,
        14
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -13543,9 +13398,10 @@ window.DATA = {
        11,
        14,
        15,
+       15,
        15
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -13597,16 +13453,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       9,
        10,
        10,
        11,
        12,
        15,
        16,
+       16,
        16
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -13658,16 +13514,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       10,
        11,
        11,
        12,
        13,
        16,
        17,
+       17,
        17
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -13719,16 +13575,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       11,
        12,
        12,
        13,
        14,
        17,
        18,
+       18,
        18
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -13780,16 +13636,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       12,
        13,
        13,
        14,
        15,
        18,
        19,
+       19,
        19
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -13841,16 +13697,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       1,
        5,
        14,
        15,
        16,
        19,
        20,
+       20,
        20
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -13902,16 +13758,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       13,
        15,
        14,
        16,
        17,
        20,
        21,
+       21,
        21
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -13963,16 +13819,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       16,
        18,
        16,
        18,
        19,
        22,
        22,
+       22,
        22
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -14025,16 +13881,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       17,
        19,
        17,
        19,
        20,
        23,
        23,
+       23,
        23
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -14086,16 +13942,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       18,
        20,
        18,
        20,
        21,
        24,
        24,
+       24,
        24
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -14147,16 +14003,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       18,
        19,
        21,
        21,
        22,
        25,
        25,
+       25,
        25
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -14208,16 +14064,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       19,
        20,
        22,
        22,
        23,
        26,
        26,
+       26,
        26
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -14269,16 +14125,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       20,
        21,
        23,
        23,
        24,
        27,
        27,
+       27,
        27
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795596240
      },
      "resonance": {
@@ -14330,16 +14186,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       19,
        24,
        19,
        24,
        25,
        28,
        28,
+       28,
        28
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -14391,16 +14247,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       20,
        25,
        20,
        25,
        26,
        29,
        29,
+       29,
        29
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1795529971
      },
      "resonance": {
@@ -14452,16 +14308,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       21,
        26,
        21,
        26,
        27,
        30,
        30,
+       30,
        30
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1795529971
      },
      "resonance": {
@@ -14513,16 +14369,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       22,
        28,
        22,
        28,
        29,
        31,
        31,
+       31,
        31
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795348905
      },
      "resonance": {
@@ -14575,16 +14431,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       23,
        29,
        23,
        29,
        30,
        32,
        32,
+       32,
        32
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1794325125
      },
      "resonance": {
@@ -14636,10 +14492,10 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       26,
        32,
        26,
        32,
+       33,
        33,
        33,
        33,
@@ -14657,7 +14513,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -14668,6 +14524,114 @@ window.DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records",
+     "time": "11-29 23:16",
+     "ts": 1795965402,
+     "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+     "source": "BleepingComputer",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "1808612ac9cc",
+     "keywords_zh": [
+      "网络安全"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1808612ac9cc",
+     "cluster_size": 1,
+     "sources": [
+      "BleepingComputer"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "BleepingComputer",
+       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+       "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+     "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits",
+     "time": "11-29 22:20",
+     "ts": 1795962029,
+     "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly cred",
+     "source": "BleepingComputer",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d48a39271f53",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d48a39271f53",
+     "cluster_size": 1,
+     "sources": [
+      "BleepingComputer"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "BleepingComputer",
+       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+       "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
@@ -14703,11 +14667,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       1
+       1,
+       3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -14761,9 +14726,10 @@ window.DATA = {
       "points": [
        1,
        1,
-       2
+       2,
+       4
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -14818,9 +14784,10 @@ window.DATA = {
        1,
        2,
        2,
-       3
+       3,
+       5
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -14876,9 +14843,10 @@ window.DATA = {
        2,
        3,
        3,
-       4
+       4,
+       6
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -14936,9 +14904,10 @@ window.DATA = {
        3,
        4,
        4,
-       5
+       5,
+       7
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -14996,9 +14965,10 @@ window.DATA = {
        4,
        5,
        5,
-       6
+       6,
+       8
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -15011,67 +14981,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 6
-     }
-    },
-    {
-     "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-     "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution",
-     "time": "11-28 01:06",
-     "ts": 1795799173,
-     "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-     "source": "BleepingComputer",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "0fb6506d5057",
-     "keywords_zh": [
-      "网络安全"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0fb6506d5057",
-     "cluster_size": 1,
-     "sources": [
-      "BleepingComputer"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BleepingComputer",
-       "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-       "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       1,
-       3,
-       3,
-       4,
-       5,
-       6,
-       6,
-       7
-      ],
-      "observations": 8,
-      "first_seen": 1795800616
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 7
      }
     },
     {
@@ -15111,16 +15020,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       2,
        4,
        4,
        5,
        6,
        7,
        7,
-       8
+       8,
+       9
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -15172,77 +15081,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       3,
        5,
        5,
        6,
        7,
        8,
        8,
-       9
-      ],
-      "observations": 8,
-      "first_seen": 1795800616
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 7
-     }
-    },
-    {
-     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-     "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach",
-     "time": "11-27 23:09",
-     "ts": 1795792180,
-     "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-     "source": "BleepingComputer",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "7a4ebed1dece",
-     "keywords_zh": [
-      "网络安全"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7a4ebed1dece",
-     "cluster_size": 1,
-     "sources": [
-      "BleepingComputer"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BleepingComputer",
-       "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-       "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       4,
-       6,
-       6,
-       7,
-       8,
-       9,
        9,
        10
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -15294,16 +15142,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       7,
        9,
        9,
        10,
        10,
        10,
        10,
+       11,
        11
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -15355,16 +15203,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       8,
        10,
        10,
        11,
        11,
        11,
        11,
+       12,
        12
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -15416,16 +15264,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       10,
        11,
        11,
        12,
        12,
        12,
        12,
+       13,
        13
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -15477,16 +15325,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       11,
        12,
        12,
        13,
        13,
        13,
        13,
+       14,
        14
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -15540,14 +15388,14 @@ window.DATA = {
       "points": [
        13,
        13,
-       13,
        14,
        14,
        14,
        14,
+       15,
        15
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -15601,14 +15449,14 @@ window.DATA = {
       "points": [
        14,
        14,
-       14,
        15,
        15,
        15,
        15,
+       16,
        16
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -15662,14 +15510,14 @@ window.DATA = {
       "points": [
        15,
        15,
-       15,
        16,
        16,
        16,
        16,
+       17,
        17
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -15723,14 +15571,14 @@ window.DATA = {
       "points": [
        16,
        16,
-       16,
        17,
        17,
        17,
        17,
+       18,
        18
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -15784,14 +15632,14 @@ window.DATA = {
       "points": [
        17,
        17,
-       17,
        18,
        18,
        18,
        18,
+       19,
        19
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -15849,10 +15697,10 @@ window.DATA = {
        19,
        19,
        19,
-       19,
+       20,
        20
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1795715141
      },
      "resonance": {
@@ -15913,7 +15761,7 @@ window.DATA = {
        21,
        21
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1795681750
      },
      "resonance": {
@@ -15974,7 +15822,7 @@ window.DATA = {
        22,
        22
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -16035,7 +15883,7 @@ window.DATA = {
        23,
        23
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -16096,7 +15944,7 @@ window.DATA = {
        24,
        24
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -16120,22 +15968,348 @@ window.DATA = {
    "total": 18,
    "items": [
     {
-     "title": "网易《逆水寒》手游藏品被全球最大计算机博物馆永久收藏",
-     "url": "https://www.ithome.com/1/034/212.htm",
-     "time": "11-29 20:35",
-     "ts": 1795955706,
-     "summary": "IT之家 11 月 29 日消息，网易《逆水寒》手游今日宣布，逆水寒出品的西周宣王五年青铜兮甲盘（复刻版）、携手国家非遗传承人周双喜还原打造的云锦织造技艺，以及诸多“电子影像原片”，将作为“首批收录藏品”，被全球最大计算机博物馆【CCF 计算机博物馆】永久收藏。今日（11 月 29 日），CCF 计算机博物馆在浙江横店开馆。作为全球规模最大的计算机博物馆，由全国一级学会、中国科学技术协会成员“中国计算机学会（CCF）”推动建设，收藏了超过一万件藏品。博物馆的“计算机游戏”展厅",
-     "source": "IT之家",
+     "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+     "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026",
+     "time": "11-30 00:12",
+     "ts": 1795968777,
+     "summary": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "f13561e31993",
+     "keywords_zh": [
+      "亚马逊"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f13561e31993",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+       "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "2026，环保企业的5种活法",
+     "url": "https://www.huxiu.com/article/4909349.html",
+     "time": "11-30 00:07",
+     "ts": 1795968441,
+     "summary": "本文来自微信公众号： 青山产业评论 ，作者：青山研究院今天，我想跟大家聊聊2026年的环保行业。这一年，我觉得有很多事情值得我们认真琢磨。如果只看新闻，可能感觉行业还是老样子：这家公司出了问题，那家公司又拿了订单，某家企业被收购，另外一家企业宣布转型。但如果把这些事情放到一起看，就会发现，今年的环保行业出现了一些非常有意思的反差。有的上市公司已经走到了退市边缘，有的正在通过重整寻找出路；有的环保民企准备把经营多年的核心资产卖掉，另一边却有国资愿意花十几亿元接手。还有一些企业更",
+     "source": "虎嗅",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "80e493122c54",
+     "id": "35955dab4739",
+     "keywords_zh": [
+      "并购"
+     ],
+     "event_type": "并购",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:35955dab4739",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "2026，环保企业的5种活法",
+       "url": "https://www.huxiu.com/article/4909349.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "How to block spam texts on iPhone and Android",
+     "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android",
+     "time": "11-30 00:00",
+     "ts": 1795968000,
+     "summary": "Tired of fake delivery alerts and job spam texts? Built-in filters and carrier reporting tools help block messages and protect your data.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "fbe3bfa77921",
+     "keywords_zh": [
+      "苹果",
+      "消费电子"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fbe3bfa77921",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "How to block spam texts on iPhone and Android",
+       "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "How to disable the suggestions in Messages feature for iPhone",
+     "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone",
+     "time": "11-29 23:45",
+     "ts": 1795967100,
+     "summary": "Apple Intelligence provides &#34;helpful&#34; suggestions for actions to take and what to type in messages, but they aren&#39;t mandatory.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "4206fd31a5ca",
+     "keywords_zh": [
+      "苹果",
+      "消费电子"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4206fd31a5ca",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "How to disable the suggestions in Messages feature for iPhone",
+       "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+     "time": "11-29 23:36",
+     "ts": 1795966560,
+     "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+     "source": "TechCrunch",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "7ed97f79adb0",
      "keywords_zh": [
       "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:80e493122c54",
+     "topic_id": "story:7ed97f79adb0",
+     "cluster_size": 1,
+     "sources": [
+      "TechCrunch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "TechCrunch",
+       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Don't throw away your old PC fans — Repurpose them instead",
+     "url": "https://www.engadget.com/2323043/dont-throw-away-your-old-pc-fans-repurpose-instead",
+     "time": "11-29 23:30",
+     "ts": 1795966200,
+     "summary": "If you&#39;re looking for a fun project, an old PC fan is a natural repurposing effort and doesn&#39;t require extensive additional components.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "475a41c67bf8",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:475a41c67bf8",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "Don't throw away your old PC fans — Repurpose them instead",
+       "url": "https://www.engadget.com/2323043/dont-throw-away-your-old-pc-fans-repurpose-instead"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+     "url": "https://www.ithome.com/1/034/244.htm",
+     "time": "11-29 23:16",
+     "ts": 1795965361,
+     "summary": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示，他们对这款游戏的开发进展感到满意。IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。”本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "0d89448cb88e",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:0d89448cb88e",
      "cluster_size": 1,
      "sources": [
       "IT之家"
@@ -16149,17 +16323,1281 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "IT之家",
-       "title": "网易《逆水寒》手游藏品被全球最大计算机博物馆永久收藏",
-       "url": "https://www.ithome.com/1/034/212.htm"
+       "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+       "url": "https://www.ithome.com/1/034/244.htm"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       1
+       7
       ],
       "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Why deep discounts on smart home gadgets can cost you in the long run",
+     "url": "https://www.engadget.com/2326102/deep-discounts-smart-home-gadgets-cost-you-later",
+     "time": "11-29 23:15",
+     "ts": 1795965300,
+     "summary": "It&#39;s possible to buy smart home devices for pretty cheap, but there are some things you should be aware of before buying from a no-name brand.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "25f6868ef022",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:25f6868ef022",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "Why deep discounts on smart home gadgets can cost you in the long run",
+       "url": "https://www.engadget.com/2326102/deep-discounts-smart-home-gadgets-cost-you-later"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The best Cyber Monday deals you can already shop",
+     "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+     "time": "11-29 23:14",
+     "ts": 1795965268,
+     "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that ",
+     "source": "The Verge",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "f4614971a73a",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f4614971a73a",
+     "cluster_size": 1,
+     "sources": [
+      "The Verge"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "The Verge",
+       "title": "The best Cyber Monday deals you can already shop",
+       "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       5,
+       9
+      ],
+      "observations": 2,
       "first_seen": 1795956146
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The best gadgets to gift the readers in your life this holiday season",
+     "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season",
+     "time": "11-29 23:04",
+     "ts": 1795964655,
+     "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+     "source": "TechCrunch",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "7759cb97f6cd",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7759cb97f6cd",
+     "cluster_size": 1,
+     "sources": [
+      "TechCrunch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "TechCrunch",
+       "title": "The best gadgets to gift the readers in your life this holiday season",
+       "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+     "url": "https://www.ithome.com/1/034/243.htm",
+     "time": "11-29 23:03",
+     "ts": 1795964607,
+     "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象，挨家挨户偷走内存，目标是提高 RAM Altman 每个季度的业绩。据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "9db9b22d2205",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9db9b22d2205",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+       "url": "https://www.ithome.com/1/034/243.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       11
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "7 things you should do first when you buy a new MacBook Pro",
+     "url": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do",
+     "time": "11-29 23:00",
+     "ts": 1795964400,
+     "summary": "Before you dive headfirst into using your shiny new MacBook Pro, there are a few settings and features you should look at and get familiar with.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d5725374cf90",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d5725374cf90",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "7 things you should do first when you buy a new MacBook Pro",
+       "url": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       12
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+     "url": "https://www.ithome.com/1/034/242.htm",
+     "time": "11-29 22:54",
+     "ts": 1795964068,
+     "summary": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。R 星主要将 PS5 Pro 多出来的 GPU 性能",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "ebe717b0fe16",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ebe717b0fe16",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+       "url": "https://www.ithome.com/1/034/242.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The best Cyber Monday deals on our favorite smart home gear",
+     "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+     "time": "11-29 22:50",
+     "ts": 1795963836,
+     "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Frid",
+     "source": "The Verge",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "060e5b8edf76",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:060e5b8edf76",
+     "cluster_size": 1,
+     "sources": [
+      "The Verge"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "The Verge",
+       "title": "The best Cyber Monday deals on our favorite smart home gear",
+       "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       14
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+     "url": "https://www.ithome.com/1/034/241.htm",
+     "time": "11-29 22:48",
+     "ts": 1795963718,
+     "summary": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。这次 V1.42",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "db9c2c9d7ebb",
+     "keywords_zh": [
+      "人工智能",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:1495d3aef045",
+     "cluster_size": 2,
+     "sources": [
+      "IT之家",
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+       "url": "https://www.ithome.com/1/034/241.htm"
+      },
+      {
+       "source": "钛媒体",
+       "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
+       "url": "https://www.tmtpost.com/8221620.html"
+      }
+     ],
+     "trajectory": {
+      "label": "surge",
+      "points": [
+       68,
+       9,
+       18,
+       8,
+       4,
+       10,
+       45,
+       15
+      ],
+      "observations": 24,
+      "first_seen": 1785807991
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 6,
+      "languages": [
+       "en",
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 19
+     }
+    },
+    {
+     "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+     "url": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026",
+     "time": "11-29 22:47",
+     "ts": 1795963660,
+     "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "f4e75e22cf63",
+     "keywords_zh": [
+      "苹果"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f4e75e22cf63",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+       "url": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       16
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "How to upgrade the graphics card in your PC",
+     "url": "https://www.engadget.com/2326095/how-to-upgrade-graphics-card-pc",
+     "time": "11-29 22:45",
+     "ts": 1795963500,
+     "summary": "Assess your existing hardware to avoid potential bottlenecks.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "4251e57f8a38",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4251e57f8a38",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "How to upgrade the graphics card in your PC",
+       "url": "https://www.engadget.com/2326095/how-to-upgrade-graphics-card-pc"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       17
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
+     "url": "https://www.ithome.com/1/034/240.htm",
+     "time": "11-29 22:27",
+     "ts": 1795962447,
+     "summary": "IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风，这种局面十分罕见。据报道，有观点认为，三星电机与该巨头在价格谈判中掌握主动权，属公司成立以来首次。三星电机内部认为，如果该公司不愿意提高采购价格，那么专门为其分配产能就没有实际意义。此次谈判的导火索是内存价格大幅上涨带来的",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "e55ee5c219f2",
+     "keywords_zh": [
+      "人工智能",
+      "MLCC",
+      "降价"
+     ],
+     "event_type": "降价",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:f51b57687f62",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
+       "url": "https://www.ithome.com/1/034/240.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       18
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米",
+     "url": "https://www.ithome.com/1/034/239.htm",
+     "time": "11-29 22:23",
+     "ts": 1795962228,
+     "summary": "IT之家 11 月 29 日消息，中国计算机学会（CCF）宣布，CCF 计算机博物馆（CCM）今日在浙江东阳横店正式开馆。博物馆占地约 120 亩，建筑面积约 6 万平方米，是目前全球规模最大的计算机专题博物馆。IT之家获悉，计算机博物馆首创性提出了历史馆（相当于美国计算机历史博物馆 CHM）、科普馆（相当于计算机科学中心）、未来馆（相当于计算机主题乐园）三馆合一的思路。历史馆位于博物馆最下层，展陈面积约 6000 平方米，以人类计算科学技术史上的伟大发现和发明为主线，按时间",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "b5fce5c5b6fc",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:b5fce5c5b6fc",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米",
+       "url": "https://www.ithome.com/1/034/239.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       19
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
+     "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026",
+     "time": "11-29 22:16",
+     "ts": 1795961770,
+     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "7352a5e6d265",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7352a5e6d265",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
+       "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       20
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Show HN: A free online PDF editor that runs in the browser",
+     "url": "https://pdfbop.com",
+     "time": "11-29 22:06",
+     "ts": 1795961186,
+     "summary": "Article URL: https://pdfbop.com/ Comments URL: https://news.ycombinator.com/item?id=50688015 Points: 21 # Comments: 14",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "bb67ca046784",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:bb67ca046784",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "Show HN: A free online PDF editor that runs in the browser",
+       "url": "https://pdfbop.com"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       21
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+     "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+     "time": "11-29 22:06",
+     "ts": 1795961182,
+     "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and f",
+     "source": "The Verge",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "532ad796992c",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:532ad796992c",
+     "cluster_size": 1,
+     "sources": [
+      "The Verge"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "The Verge",
+       "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+       "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       22
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Google account banned due to Gemini usage",
+     "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+     "time": "11-29 22:01",
+     "ts": 1795960867,
+     "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 306 # Comments: 181",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "80fdfbd9a60b",
+     "keywords_zh": [
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:80fdfbd9a60b",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "Google account banned due to Gemini usage",
+       "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       23
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+     "url": "https://pequalnp.com/pnp",
+     "time": "11-29 21:43",
+     "ts": 1795959784,
+     "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 69 # Comments: 64",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "c5099ee46764",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c5099ee46764",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+       "url": "https://pequalnp.com/pnp"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       24
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
+     "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26",
+     "time": "11-29 21:15",
+     "ts": 1795958104,
+     "summary": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "e310a92cd9e2",
+     "keywords_zh": [
+      "苹果",
+      "消费电子"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:e310a92cd9e2",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
+       "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       25
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+     "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26",
+     "time": "11-29 21:10",
+     "ts": 1795957828,
+     "summary": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "6fafd15fff08",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6fafd15fff08",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+       "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       29,
+       26
+      ],
+      "observations": 2,
+      "first_seen": 1795882440
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 2
+     }
+    },
+    {
+     "title": "Your family should have a shared two-factor authentication code",
+     "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code",
+     "time": "11-29 21:02",
+     "ts": 1795957320,
+     "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 84 # Comments: 25",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d08544f1f7fd",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d08544f1f7fd",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "Your family should have a shared two-factor authentication code",
+       "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       27
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
+     "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026",
+     "time": "11-29 20:57",
+     "ts": 1795957028,
+     "summary": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "937283e89049",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:937283e89049",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
+       "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       11,
+       10,
+       28
+      ],
+      "observations": 3,
+      "first_seen": 1795785139
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 3
+     }
+    },
+    {
+     "title": "Borland's DOS compilers, rebuilt from their own binaries",
+     "url": "https://github.com/abedegno/borland-reborn",
+     "time": "11-29 20:51",
+     "ts": 1795956699,
+     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 89 # Comments: 25",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "f4ddd61a6464",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f4ddd61a6464",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "Borland's DOS compilers, rebuilt from their own binaries",
+       "url": "https://github.com/abedegno/borland-reborn"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       29
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "天文学家在月球表面下发现巨大隧道证据",
+     "url": "https://www.solidot.org/story",
+     "time": "11-29 20:44",
+     "ts": 1795956248,
+     "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据",
+     "source": "Solidot",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "0a35db70a03c",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:0a35db70a03c",
+     "cluster_size": 1,
+     "sources": [
+      "Solidot"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Solidot",
+       "title": "天文学家在月球表面下发现巨大隧道证据",
+       "url": "https://www.solidot.org/story"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       30
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
      },
      "resonance": {
       "confirmed": false,
@@ -16208,13 +17646,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        34,
        41,
-       2
+       2,
+       31
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -16227,223 +17666,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 3
-     }
-    },
-    {
-     "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
-     "url": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026",
-     "time": "11-29 20:25",
-     "ts": 1795955108,
-     "summary": "Save on AirPods, iPads, MacBooks, and tons of accessories for Black Friday.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "2922ad868fb9",
-     "keywords_zh": [
-      "苹果"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2922ad868fb9",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
-       "url": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026"
-      }
-     ],
-     "trajectory": {
-      "label": "rebound",
-      "points": [
-       11,
-       3
-      ],
-      "observations": 2,
-      "first_seen": 1795800616
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "少数用户设备遭勒索病毒攻击：极空间私有云发布重要安全提醒，称务必检查并关闭 DMZ",
-     "url": "https://www.ithome.com/1/034/211.htm",
-     "time": "11-29 20:22",
-     "ts": 1795954950,
-     "summary": "IT之家 11 月 29 日消息，极空间私有云刚刚发布重要安全提醒：请务必检查并关闭 DMZ，切勿将设备直接暴露在公网！极空间私有云称，近期发现极少数用户设备遭勒索病毒攻击。排查后发现，出现问题的设备几乎 100% 都在路由器 / 光猫中开启了 DMZ，或者直接给设备配置了公网 IP，使整机直接暴露在了公网上。IT之家附自查流程、内容如下：设备直接暴露在公网极其危险，不仅会持续遭受各类暴力密码破解和 DDoS 攻击，更面临着未知漏洞带来的巨大潜在风险。请大家务必立刻自查：立即",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "613c536b270a",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:613c536b270a",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "少数用户设备遭勒索病毒攻击：极空间私有云发布重要安全提醒，称务必检查并关闭 DMZ",
-       "url": "https://www.ithome.com/1/034/211.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       4
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "The best Cyber Monday deals you can already shop",
-     "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-     "time": "11-29 20:21",
-     "ts": 1795954888,
-     "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that ",
-     "source": "The Verge",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "f4614971a73a",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f4614971a73a",
-     "cluster_size": 1,
-     "sources": [
-      "The Verge"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "The Verge",
-       "title": "The best Cyber Monday deals you can already shop",
-       "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       5
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "大部分Agent 公司，都将一文不值",
-     "url": "https://www.huxiu.com/article/4909332.html",
-     "time": "11-29 20:09",
-     "ts": 1795954148,
-     "summary": "本文来自微信公众号： ToB老人家 ，作者：王戴明，原文标题：《大部分 Agent 公司，都将一文不值》一位在Agent公司做合伙人的朋友，最近给我说了一个很悲观的判断：未来一两年，大部分Agent公司都将一文不值。其实，他的Agent公司已经跑通商业化，年化收入数千万，续费率也很可观。按道理说，他应该是Agent最坚定的支持者。但他看到的现实是，模型越来越强，需要工程化的地方越来越少。甚至一些头部客户已经放弃续费，转而选择自研。无独有偶，另一位Agent创业者也跟我说了一件",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "f5a42b450a99",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f5a42b450a99",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "大部分Agent 公司，都将一文不值",
-       "url": "https://www.huxiu.com/article/4909332.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       6
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
      }
     },
     {
@@ -16481,11 +17703,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       32
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -16501,724 +17724,22 @@ window.DATA = {
      }
     },
     {
-     "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
-     "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac",
-     "time": "11-29 20:00",
-     "ts": 1795953600,
-     "summary": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "b2ed32f41d8e",
-     "keywords_zh": [
-      "苹果"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b2ed32f41d8e",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
-       "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       8
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器",
-     "url": "https://www.ithome.com/1/034/210.htm",
-     "time": "11-29 19:58",
-     "ts": 1795953505,
-     "summary": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备天玑 9 系处理器、对称扬声器，内置 11000mAh 大电池。据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台 7 英寸大屏 + 万级大电池，包含有 2nm 旗舰机，预计明年上半年都能见到。当时，外界推测该系列机型为小米 REDMI 旗下。",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "9a0325e15f5f",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9a0325e15f5f",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器",
-       "url": "https://www.ithome.com/1/034/210.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "“巨星陨落”之后，轮到明星“公布病情”了",
-     "url": "https://www.huxiu.com/article/4909329.html",
-     "time": "11-29 19:57",
-     "ts": 1795953445,
-     "summary": "本文来自微信公众号： 娱乐硬糖 ，作者：李春晖我们出来上网的，原本就抱着“出门就上当，当当不一样”的觉悟。但第N次点开某某明星公布病情的内容，硬糖君还是是可忍孰不可忍了。如果说10月是属于“巨星陨落”的，11月就是属于“公布病情”的。在这个意义上，倒不能不称道咱媒体同行的从谏如流、打一枪换一个地方。硬糖君也是够迟钝，上个月频繁点开《xx去世，年仅xx岁》，还自作聪明地联想这初冬确实心脑血管问题高发，可得注意身体啊。这类讣告新闻的特点是普通人用真名，赌你想知道这是什么自己不认识",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "ff14629a7f9c",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ff14629a7f9c",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "“巨星陨落”之后，轮到明星“公布病情”了",
-       "url": "https://www.huxiu.com/article/4909329.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       10
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "国产全新奔驰 VLE MPV 车型明年 1 月上市，预计售价 40-60 万元",
-     "url": "https://www.ithome.com/1/034/209.htm",
-     "time": "11-29 19:45",
-     "ts": 1795952748,
-     "summary": "IT之家 11 月 29 日消息，据汽车之家今天报道，国产全新奔驰 VLE 将于 2027 年 1 月上市，预计售价 40-60 万元。该车基于奔驰新一代 VAN.EA 模块化架构打造，配备 800V 电气架构，拥有 5310mm 车长和 3340mm 轴距。外观方面，全新奔驰 VLE 基本沿用 Vision V 概念车设计，提供两种前脸版本。简约盾标版本搭配 AMG 夜色组件适合家用；经典立标版本搭配镀铬饰条，适配商务场景。发光格栅与双星辉造型前大灯，延续奔驰品牌特征。同时",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "35a27e93e2d3",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:35a27e93e2d3",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "国产全新奔驰 VLE MPV 车型明年 1 月上市，预计售价 40-60 万元",
-       "url": "https://www.ithome.com/1/034/209.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       11
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪",
-     "url": "https://www.ithome.com/1/034/207.htm",
-     "time": "11-29 19:44",
-     "ts": 1795952640,
-     "summary": "IT之家 11 月 29 日消息，据央视新闻报道，11 月 29 日，记者从酒泉卫星发射中心了解到，目前东风着陆场各项准备工作已经就绪，将于近日迎接张志远、黎家盈、穆罕默德 · 齐尚 · 阿里 3 名航天员乘神舟二十三号载人飞船返回。这将是东风着陆场首次迎回外籍航天员。“这次搜救处置工作主要是在暗夜低温条件下开展，需重点做好现场的照明保暖工作。”酒泉卫星发射中心毛永军介绍，着陆现场将采用“空地结合、一体照明”的保障方案，统筹优化点位布局与光源配置，整体照明亮度充足、视野清晰，",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "e0b4159a31ff",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e0b4159a31ff",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪",
-       "url": "https://www.ithome.com/1/034/207.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       12
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "长城猛龙家族上市：燃油、混动双动力选择，限时换新价 13.69 万元起",
-     "url": "https://www.ithome.com/1/034/206.htm",
-     "time": "11-29 19:39",
-     "ts": 1795952392,
-     "summary": "IT之家 11 月 29 日消息，11 月 27 日广州车展，长城猛龙家族在国内上市，燃油版与 HEV 混动版各推出两款配置，限时换新价分别为 13.69 万元起、14.19 万元起。官方介绍称，HEV 混动版延续猛龙家族的方盒子造型，车头为雄关方阵中网与榫卯方灯，车尾采用斗拱晶界尾灯。燃油版官方海报显示，该车同为方盒子造型，配有固定侧踏。官方页面显示，车系可选晶钻黄、敦煌绿、水墨江南灰、揽月白等车色，其中水墨江南灰磨砂为定制色，下订可免费选装（官方标注价值 4000 元）。",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "c65e6ef08d86",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c65e6ef08d86",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "长城猛龙家族上市：燃油、混动双动力选择，限时换新价 13.69 万元起",
-       "url": "https://www.ithome.com/1/034/206.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       13
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
-     "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of",
-     "time": "11-29 19:30",
-     "ts": 1795951800,
-     "summary": "Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "c34059a61c91",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c34059a61c91",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
-       "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       14
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "短剧到底有没有冲击游戏行业？",
-     "url": "https://www.huxiu.com/article/4909324.html",
-     "time": "11-29 19:22",
-     "ts": 1795951368,
-     "summary": "本文来自微信公众号： 互联网怪盗团 ，作者：怪盗团团长裴培在网易的第三季报低于预期之后，分析师询问管理层，游戏业务收入同比下滑的原因何在？丁磊回答：“短剧对用户注意力的吸引很大，短期内对游戏是会有影响的……短剧在用户时长上会对游戏形成竞争。”很快，“短剧冲击游戏行业”“AI短剧把游戏拉下吸金王座”等标题，充斥了各大财经媒体。至于丁磊后面的话，则被习惯性无视了：“从长期看，游戏和短剧满足的需求并不相同，游戏的核心乐趣来自反馈、控制和回应。”因为这样的新闻标题不容易传播，不如“短",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "76b4d6cea0e8",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:76b4d6cea0e8",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "短剧到底有没有冲击游戏行业？",
-       "url": "https://www.huxiu.com/article/4909324.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       15
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-     "url": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26",
-     "time": "11-29 19:22",
-     "ts": 1795951365,
-     "summary": "Why pay more? The best Black Friday tech deals offer deep discounts on great WIRED-tested gear.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "4d62f4a9d99a",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4d62f4a9d99a",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-       "url": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       16
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "闭店率31.8%，炸串品牌开始自救",
-     "url": "https://www.huxiu.com/article/4909322.html",
-     "time": "11-29 19:09",
-     "ts": 1795950592,
-     "summary": "本文来自微信公众号： 餐企老板内参 ，作者：内参君头部炸串集体升级向正餐“伸手”相比今年炸鸡的热闹，炸串要安静得多。没有新玩家的涌入，也少见头部品牌的造势，但这并不意味着赛道停下了脚步。恰恰相反，一些头部品牌正在悄悄调整经营方向。近日，中国食品报《品见》工作室刊出一篇夸父炸串的专访，文中提到品牌正“跳出炸串只做下午茶和夜宵的局限，用十几元一份的‘主食+炸串’组合切入午晚正餐，将街边解馋小店升级为覆盖一日三餐的快餐店。”这是夸父炸串正式将一日三餐加入品牌定位，但此前已经有所铺垫",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "f8aa40e842c4",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f8aa40e842c4",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "闭店率31.8%，炸串品牌开始自救",
-       "url": "https://www.huxiu.com/article/4909322.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       17
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "有一个事儿我一直没想好，想听听你们的意见",
-     "url": "https://www.huxiu.com/article/4909313.html",
-     "time": "11-29 19:00",
-     "ts": 1795950034,
-     "summary": "法律与人权",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "f9843a3bbce4",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f9843a3bbce4",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "有一个事儿我一直没想好，想听听你们的意见",
-       "url": "https://www.huxiu.com/article/4909313.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       18
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-     "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses",
-     "time": "11-29 19:00",
-     "ts": 1795950000,
-     "summary": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "c4821631b3b5",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c4821631b3b5",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-       "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       19
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Anthropic的代码，谁在签字",
-     "url": "https://www.huxiu.com/article/4909320.html",
-     "time": "11-29 18:59",
-     "ts": 1795949941,
-     "summary": "本文来自微信公众号： 爱中 谭 在Claude Ship的流程里，一个PR可以这样结束。CI全绿。Claude Approvals读完仓库里的policy，给出批准。几个小时后，PR合并。负责这个仓库的工程师，可能还没打开过那个diff。这套流程，Anthropic在11月23日上线。一、代码先合并，人后知道Claude Ship把PR拆成三个角色。Code Review只读diff，找问题；PR Steward负责改代码、修CI、解冲突；Claude Approvals按仓",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "52bc3c79c80b",
-     "keywords_zh": [
-      "并购"
-     ],
-     "event_type": "并购",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:52bc3c79c80b",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "Anthropic的代码，谁在签字",
-       "url": "https://www.huxiu.com/article/4909320.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       20
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "time": "11-29 18:46",
-     "ts": 1795949191,
-     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 99 # Comments: 31",
+     "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+     "url": "https://danilafe.com/blog/verifiable_language",
+     "time": "11-29 19:37",
+     "ts": 1795952244,
+     "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 38 # Comments: 14",
      "source": "Hacker News",
      "agenda_layer": "media",
      "language": "en",
-     "id": "2b95530dda9c",
+     "id": "0e134230d285",
      "keywords_zh": [
-      "谷歌"
+      "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:2b95530dda9c",
+     "topic_id": "story:0e134230d285",
      "cluster_size": 1,
      "sources": [
       "Hacker News"
@@ -17232,125 +17753,17 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "Hacker News",
-       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+       "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+       "url": "https://danilafe.com/blog/verifiable_language"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       21
+       33
       ],
       "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
-     "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare",
-     "time": "11-29 18:30",
-     "ts": 1795948200,
-     "summary": "For two months I have been trying, with the help of Apple, to set up and test the new kid controls in iOS 27. It’s been an ordeal.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "fa11bded3e4d",
-     "keywords_zh": [
-      "苹果"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fa11bded3e4d",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
-       "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       22
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Domes",
-     "url": "https://www.shelterpub.com/domes",
-     "time": "11-29 18:27",
-     "ts": 1795948066,
-     "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 7 # Comments: 1",
-     "source": "Hacker News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "41e283ef5ce6",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:41e283ef5ce6",
-     "cluster_size": 1,
-     "sources": [
-      "Hacker News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Hacker News",
-       "title": "Domes",
-       "url": "https://www.shelterpub.com/domes"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       23
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
+      "first_seen": 1795969221
      },
      "resonance": {
       "confirmed": false,
@@ -17399,11 +17812,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       24
+       24,
+       34
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17453,11 +17867,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       25
+       25,
+       35
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17507,11 +17922,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       26
+       26,
+       36
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17519,114 +17935,6 @@ window.DATA = {
       "source_count": 1,
       "languages": [
        "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-     "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-     "time": "11-29 16:41",
-     "ts": 1795941703,
-     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 185 # Comments: 94",
-     "source": "Hacker News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "a467ab1027aa",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:a467ab1027aa",
-     "cluster_size": 1,
-     "sources": [
-      "Hacker News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Hacker News",
-       "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-       "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       27
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Get a Cable Modem Go to Jail (1999)",
-     "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-     "time": "11-29 16:37",
-     "ts": 1795941469,
-     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 48 # Comments: 7",
-     "source": "Hacker News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "7db6ff44bfd0",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7db6ff44bfd0",
-     "cluster_size": 1,
-     "sources": [
-      "Hacker News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Hacker News",
-       "title": "Get a Cable Modem Go to Jail (1999)",
-       "url": "http://telecom.csail.mit.edu/judy-sammel.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       28
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
       ],
       "agenda_layers": [
        "media"
@@ -17669,11 +17977,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       29
+       29,
+       37
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17723,11 +18032,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       30
+       30,
+       38
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17777,11 +18087,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       31
+       31,
+       39
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17831,11 +18142,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       32
+       32,
+       40
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17885,11 +18197,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       33
+       33,
+       41
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17939,11 +18252,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       34
+       8,
+       42
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -17993,11 +18307,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       35
+       35,
+       43
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -18050,9 +18365,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        12,
-       36
+       36,
+       44
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -18065,60 +18381,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 2
-     }
-    },
-    {
-     "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-     "url": "https://arxiv.org/abs/2609.37693",
-     "time": "11-29 14:58",
-     "ts": 1795935505,
-     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 122 # Comments: 41",
-     "source": "Hacker News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "0cf7f83252e0",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0cf7f83252e0",
-     "cluster_size": 1,
-     "sources": [
-      "Hacker News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Hacker News",
-       "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-       "url": "https://arxiv.org/abs/2609.37693"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       37
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
      }
     },
     {
@@ -18159,9 +18421,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        13,
-       38
+       38,
+       45
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -18214,9 +18477,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        17,
-       39
+       39,
+       46
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -18269,9 +18533,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        19,
-       40
+       40,
+       47
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -18324,9 +18589,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        20,
-       41
+       41,
+       48
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -18379,64 +18645,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        21,
-       42
+       42,
+       49
       ],
-      "observations": 2,
-      "first_seen": 1795937795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-     "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-     "time": "11-29 13:43",
-     "ts": 1795931008,
-     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 62 # Comments: 21",
-     "source": "Hacker News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "9e18db87b9f4",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9e18db87b9f4",
-     "cluster_size": 1,
-     "sources": [
-      "Hacker News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Hacker News",
-       "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-       "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       24,
-       43
-      ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -18489,9 +18701,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        26,
-       44
+       44,
+       50
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -18504,405 +18717,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 2
-     }
-    },
-    {
-     "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
-     "url": "https://www.tmtpost.com/8221620.html",
-     "time": "11-29 13:15",
-     "ts": 1795929315,
-     "summary": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
-     "source": "钛媒体",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "4f81699a9f4b",
-     "keywords_zh": [
-      "人工智能",
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "topic:1495d3aef045",
-     "cluster_size": 1,
-     "sources": [
-      "钛媒体"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "钛媒体",
-       "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
-       "url": "https://www.tmtpost.com/8221620.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       61,
-       68,
-       9,
-       18,
-       8,
-       4,
-       10,
-       45
-      ],
-      "observations": 24,
-      "first_seen": 1785807991
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 6,
-      "languages": [
-       "en",
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 20
-     }
-    },
-    {
-     "title": "5 charging mistakes that could ruin your phone's battery life",
-     "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life",
-     "time": "11-29 09:30",
-     "ts": 1795915800,
-     "summary": "Avoid these habits to get the most out of your phone&#39;s battery.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "fac7f5f15df6",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fac7f5f15df6",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "5 charging mistakes that could ruin your phone's battery life",
-       "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       2,
-       3,
-       46
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "The pros and cons of using mechanical vs. membrane keyboards",
-     "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons",
-     "time": "11-29 09:00",
-     "ts": 1795914000,
-     "summary": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "c63f2a0bd057",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c63f2a0bd057",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "The pros and cons of using mechanical vs. membrane keyboards",
-       "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       3,
-       4,
-       47
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "How long is a new smart TV actually supposed to last?",
-     "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan",
-     "time": "11-29 08:45",
-     "ts": 1795913100,
-     "summary": "If you&#39;re spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "ca6c16c87786",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ca6c16c87786",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "How long is a new smart TV actually supposed to last?",
-       "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       4,
-       5,
-       48
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Are Intel Arc GPUs still worth buying in 2026?",
-     "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026",
-     "time": "11-29 08:30",
-     "ts": 1795912200,
-     "summary": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "f592baea827e",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f592baea827e",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "Are Intel Arc GPUs still worth buying in 2026?",
-       "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       5,
-       6,
-       49
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "11 handy ways you can reuse your old iPad",
-     "url": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad",
-     "time": "11-29 08:15",
-     "ts": 1795911300,
-     "summary": "An old iPad can do a lot more than collect dust and play a game every once in a while. It can even stand in for other costly gadgets.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "fa0278c5a6f7",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fa0278c5a6f7",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "11 handy ways you can reuse your old iPad",
-       "url": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       6,
-       7,
-       50
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
-     "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro",
-     "time": "11-29 08:00",
-     "ts": 1795910400,
-     "summary": "The PlayStation 5 Pro isn&#39;t exactly cheap, so you may be wondering if building a comparable gaming PC would be cheaper. Let&#39;s find out.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "419d85d92203",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:419d85d92203",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
-       "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       9,
-       10,
-       51
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
      }
     },
     {
@@ -18940,13 +18754,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        42,
        47,
-       52
+       52,
+       51
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -18996,181 +18811,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        47,
        50,
-       53
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "A tech girlie’s Black Friday guide to fabulous nails",
-     "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-     "time": "11-29 04:31",
-     "ts": 1795897913,
-     "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopp",
-     "source": "The Verge",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "4c9f95b5b248",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4c9f95b5b248",
-     "cluster_size": 1,
-     "sources": [
-      "The Verge"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "The Verge",
-       "title": "A tech girlie’s Black Friday guide to fabulous nails",
-       "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       48,
-       51,
-       54
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "People are pissed about Shrek 5’s new look",
-     "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-     "time": "11-29 04:04",
-     "ts": 1795896297,
-     "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But t",
-     "source": "The Verge",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "9b393bfb74bf",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9b393bfb74bf",
-     "cluster_size": 1,
-     "sources": [
-      "The Verge"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "The Verge",
-       "title": "People are pissed about Shrek 5’s new look",
-       "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       49,
-       52,
-       55
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-     "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-     "time": "11-29 03:15",
-     "ts": 1795893337,
-     "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, ",
-     "source": "The Verge",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "ca3a215aee15",
-     "keywords_zh": [
-      "亚马逊"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ca3a215aee15",
-     "cluster_size": 1,
-     "sources": [
-      "The Verge"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "The Verge",
-       "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-       "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       51,
        53,
-       56
+       52
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -19220,132 +18868,21 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
        53,
        55,
-       57
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-     "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-     "time": "11-29 00:51",
-     "ts": 1795884680,
-     "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have",
-     "source": "The Verge",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "fdf461031c91",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fdf461031c91",
-     "cluster_size": 1,
-     "sources": [
-      "The Verge"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "The Verge",
-       "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-       "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       54,
-       56,
-       58
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "图书作者指控英伟达做种盗版电子书",
-     "url": "https://www.solidot.org/story",
-     "time": "11-28 23:37",
-     "ts": 1795880227,
-     "summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF",
-     "source": "Solidot",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "e7e16003c936",
-     "keywords_zh": [
-      "英伟达"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e7e16003c936",
-     "cluster_size": 1,
-     "sources": [
-      "Solidot"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Solidot",
-       "title": "图书作者指控英伟达做种盗版电子书",
-       "url": "https://www.solidot.org/story"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       56,
        57,
-       59
+       53
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
-       "zh"
+       "en"
       ],
       "agenda_layers": [
        "media"
@@ -19388,14 +18925,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
        21,
        58,
        58,
-       60
+       60,
+       54
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -19445,15 +18983,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
        3,
        34,
        60,
        59,
-       61
+       61,
+       55
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -19511,9 +19050,10 @@ window.DATA = {
        24,
        31,
        31,
-       62
+       33,
+       56
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -19571,9 +19111,10 @@ window.DATA = {
        26,
        32,
        32,
-       63
+       34,
+       57
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -19586,6 +19127,60 @@ window.DATA = {
        "media"
       ],
       "time_windows": 6
+     }
+    },
+    {
+     "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+     "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+     "time": "11-28 01:14",
+     "ts": 1795799673,
+     "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of",
+     "source": "The Verge",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "9c071f257fac",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9c071f257fac",
+     "cluster_size": 1,
+     "sources": [
+      "The Verge"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "The Verge",
+       "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+       "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       58
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
      }
     },
     {
@@ -19623,18 +19218,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       3,
        55,
        53,
        54,
        51,
        63,
        62,
-       64
+       64,
+       59
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -19684,18 +19279,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       39,
        58,
        56,
        57,
        52,
        64,
        63,
-       65
+       65,
+       60
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -19745,18 +19340,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       41,
        59,
        57,
        58,
        53,
        65,
        64,
-       66
+       66,
+       61
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -19808,16 +19403,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       29,
        34,
        34,
        33,
        34,
        35,
        35,
-       67
+       36,
+       62
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -19867,18 +19462,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       54,
        61,
        59,
        60,
        55,
        67,
        66,
-       68
+       68,
+       63
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1795769020
      },
      "resonance": {
@@ -19930,16 +19525,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       30,
        35,
        35,
        34,
        35,
        36,
        36,
-       69
+       37,
+       64
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -19991,16 +19586,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       31,
        36,
        36,
        35,
        36,
        37,
        37,
-       70
+       38,
+       65
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -20008,129 +19603,6 @@ window.DATA = {
       "source_count": 1,
       "languages": [
        "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 9
-     }
-    },
-    {
-     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-     "time": "11-27 04:03",
-     "ts": 1795723434,
-     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-     "source": "TechCrunch",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "9f5ff84d82c0",
-     "keywords_zh": [
-      "英伟达",
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9f5ff84d82c0",
-     "cluster_size": 1,
-     "sources": [
-      "TechCrunch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "TechCrunch",
-       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       59,
-       64,
-       62,
-       63,
-       58,
-       70,
-       69,
-       71
-      ],
-      "observations": 11,
-      "first_seen": 1795756549
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 2,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 9
-     }
-    },
-    {
-     "title": "Is Alice Huang a spy or not?",
-     "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not",
-     "time": "11-27 04:00",
-     "ts": 1795723200,
-     "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-     "source": "TechCrunch",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "c8c7e6d1b662",
-     "keywords_zh": [
-      "英伟达"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c8c7e6d1b662",
-     "cluster_size": 1,
-     "sources": [
-      "TechCrunch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "TechCrunch",
-       "title": "Is Alice Huang a spy or not?",
-       "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       60,
-       65,
-       63,
-       64,
-       59,
-       71,
-       70,
-       72
-      ],
-      "observations": 11,
-      "first_seen": 1795756549
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
       ],
       "agenda_layers": [
        "media"
@@ -20173,18 +19645,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       63,
        67,
        65,
        66,
        61,
        72,
        71,
-       73
+       73,
+       66
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -20197,6 +19669,60 @@ window.DATA = {
        "media"
       ],
       "time_windows": 9
+     }
+    },
+    {
+     "title": "The AO3 outage that threw the fanfic world into chaos",
+     "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+     "time": "11-26 03:08",
+     "ts": 1795633729,
+     "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here",
+     "source": "The Verge",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "8e3f47651a39",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8e3f47651a39",
+     "cluster_size": 1,
+     "sources": [
+      "The Verge"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "The Verge",
+       "title": "The AO3 outage that threw the fanfic world into chaos",
+       "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       67
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
      }
     },
     {
@@ -20234,18 +19760,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       73,
        73,
        71,
        71,
        66,
        74,
        73,
-       74
+       74,
+       68
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -20295,18 +19821,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       74,
        74,
        72,
        72,
        67,
        75,
        74,
-       75
+       75,
+       69
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -20356,18 +19882,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       75,
        75,
        73,
        73,
        68,
        76,
        75,
-       76
+       76,
+       70
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -20417,18 +19943,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       76,
        76,
        74,
        74,
        69,
        77,
        76,
-       77
+       77,
+       71
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1795529971
      },
      "resonance": {
@@ -20478,16 +20004,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "surge",
       "points": [
-       77,
        77,
        75,
        75,
        70,
        78,
        77,
-       78
+       78,
+       72
       ],
       "observations": 24,
       "first_seen": 1795441411
@@ -20501,7 +20027,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -20512,6 +20038,767 @@ window.DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to block spam texts on iPhone and Android",
+     "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android",
+     "time": "11-30 00:00",
+     "ts": 1795968000,
+     "summary": "Tired of fake delivery alerts and job spam texts? Built-in filters and carrier reporting tools help block messages and protect your data.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "fbe3bfa77921",
+     "keywords_zh": [
+      "苹果",
+      "消费电子"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fbe3bfa77921",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "How to block spam texts on iPhone and Android",
+       "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "How to disable the suggestions in Messages feature for iPhone",
+     "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone",
+     "time": "11-29 23:45",
+     "ts": 1795967100,
+     "summary": "Apple Intelligence provides &#34;helpful&#34; suggestions for actions to take and what to type in messages, but they aren&#39;t mandatory.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "4206fd31a5ca",
+     "keywords_zh": [
+      "苹果",
+      "消费电子"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4206fd31a5ca",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "How to disable the suggestions in Messages feature for iPhone",
+       "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Don't throw away your old PC fans — Repurpose them instead",
+     "url": "https://www.engadget.com/2323043/dont-throw-away-your-old-pc-fans-repurpose-instead",
+     "time": "11-29 23:30",
+     "ts": 1795966200,
+     "summary": "If you&#39;re looking for a fun project, an old PC fan is a natural repurposing effort and doesn&#39;t require extensive additional components.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "475a41c67bf8",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:475a41c67bf8",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "Don't throw away your old PC fans — Repurpose them instead",
+       "url": "https://www.engadget.com/2323043/dont-throw-away-your-old-pc-fans-repurpose-instead"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Why deep discounts on smart home gadgets can cost you in the long run",
+     "url": "https://www.engadget.com/2326102/deep-discounts-smart-home-gadgets-cost-you-later",
+     "time": "11-29 23:15",
+     "ts": 1795965300,
+     "summary": "It&#39;s possible to buy smart home devices for pretty cheap, but there are some things you should be aware of before buying from a no-name brand.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "25f6868ef022",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:25f6868ef022",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "Why deep discounts on smart home gadgets can cost you in the long run",
+       "url": "https://www.engadget.com/2326102/deep-discounts-smart-home-gadgets-cost-you-later"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK",
+     "url": "https://www.gsmarena.com/deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683.php",
+     "time": "11-29 23:03",
+     "ts": 1795964582,
+     "summary": "Google’s Pixel foldables may not be the most sought after foldable phones in the market, but they’re a good buy when discounted. The latest Pixel 11 Pro Fold is a premium foldable that offers an IP68 rating and has good screens inside and o",
+     "source": "GSMArena",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "377ea62ef99c",
+     "keywords_zh": [
+      "亚马逊",
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:377ea62ef99c",
+     "cluster_size": 1,
+     "sources": [
+      "GSMArena"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "GSMArena",
+       "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK",
+       "url": "https://www.gsmarena.com/deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683.php"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "7 things you should do first when you buy a new MacBook Pro",
+     "url": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do",
+     "time": "11-29 23:00",
+     "ts": 1795964400,
+     "summary": "Before you dive headfirst into using your shiny new MacBook Pro, there are a few settings and features you should look at and get familiar with.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d5725374cf90",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d5725374cf90",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "7 things you should do first when you buy a new MacBook Pro",
+       "url": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "What was your most memorable photo taken in 2026?",
+     "url": "https://www.dpreview.com/articles/what-was-your-most-memorable-photo-taken-in-2026",
+     "time": "11-29 23:00",
+     "ts": 1795964400,
+     "summary": "As photographers, we often take hundreds, if not thousands, of photos every year. Most are discarded, but some are diamonds in the rough. Share your favorite hidden gems.",
+     "source": "DPReview",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "babe0242a970",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:babe0242a970",
+     "cluster_size": 1,
+     "sources": [
+      "DPReview"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "DPReview",
+       "title": "What was your most memorable photo taken in 2026?",
+       "url": "https://www.dpreview.com/articles/what-was-your-most-memorable-photo-taken-in-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "How to upgrade the graphics card in your PC",
+     "url": "https://www.engadget.com/2326095/how-to-upgrade-graphics-card-pc",
+     "time": "11-29 22:45",
+     "ts": 1795963500,
+     "summary": "Assess your existing hardware to avoid potential bottlenecks.",
+     "source": "Engadget",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "4251e57f8a38",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4251e57f8a38",
+     "cluster_size": 1,
+     "sources": [
+      "Engadget"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Engadget",
+       "title": "How to upgrade the graphics card in your PC",
+       "url": "https://www.engadget.com/2326095/how-to-upgrade-graphics-card-pc"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Roku’s first OLED TV is $400 off for Black Friday",
+     "url": "https://www.androidauthority.com/roku-pro-series-oled-tv-deal-3740956",
+     "time": "11-29 22:42",
+     "ts": 1795963350,
+     "summary": "The 65-inch Roku Pro Series OLED TV is down to $799.99, with Dolby Vision, 120Hz gaming, and Roku's Voice Remote Pro.",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "bbe19c7dd8cf",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:bbe19c7dd8cf",
+     "cluster_size": 1,
+     "sources": [
+      "Android Authority"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Android Authority",
+       "title": "Roku’s first OLED TV is $400 off for Black Friday",
+       "url": "https://www.androidauthority.com/roku-pro-series-oled-tv-deal-3740956"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       9
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "These are the best AirPods deals for Black Friday",
+     "url": "https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces",
+     "time": "11-29 22:40",
+     "ts": 1795963200,
+     "summary": "Update November 29, 2026: Amazon has now updated its Cyber Monday sale with an even better deal on AirPods Max 2 – all five colors are now $150 off to match the lowest price ever. The AirPods Pro 3 deal at $100 off is still live. The massiv",
+     "source": "9to5Mac",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "983fd5ba8215",
+     "keywords_zh": [
+      "亚马逊"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:983fd5ba8215",
+     "cluster_size": 1,
+     "sources": [
+      "9to5Mac"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "9to5Mac",
+       "title": "These are the best AirPods deals for Black Friday",
+       "url": "https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Android phones just can’t stop copying iOS as Motorola is the latest to succumb",
+     "url": "https://9to5google.com/2026/11/29/android-ios-copy-motorola",
+     "time": "11-29 22:00",
+     "ts": 1795960800,
+     "summary": "Android and iPhone are two distinct experiences, but 2026 has had a frustrating trend where, more than ever, it feels like every Android phone just wants to copy iOS. The latest culprit? Motorola. 9to5Google Weekender by Ben Schoon is a par",
+     "source": "9to5Google",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "44ae02527169",
+     "keywords_zh": [
+      "苹果",
+      "消费电子"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:44ae02527169",
+     "cluster_size": 1,
+     "sources": [
+      "9to5Google"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "9to5Google",
+       "title": "Android phones just can’t stop copying iOS as Motorola is the latest to succumb",
+       "url": "https://9to5google.com/2026/11/29/android-ios-copy-motorola"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       11
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Samsung’s 13.1-inch Galaxy Tab S10 FE Plus is $200 off until tomorrow",
+     "url": "https://www.androidauthority.com/galaxy-tab-s10-fe-plus-black-friday-deal-3740624",
+     "time": "11-29 21:44",
+     "ts": 1795959872,
+     "summary": "The Galaxy Tab S10 FE Plus drops to $499.99 for Black Friday, its lowest price in three months, with an S Pen in the box.",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "59b827f68e04",
+     "keywords_zh": [
+      "三星电子"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:59b827f68e04",
+     "cluster_size": 1,
+     "sources": [
+      "Android Authority"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Android Authority",
+       "title": "Samsung’s 13.1-inch Galaxy Tab S10 FE Plus is $200 off until tomorrow",
+       "url": "https://www.androidauthority.com/galaxy-tab-s10-fe-plus-black-friday-deal-3740624"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       12
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Amazon’s Alexa Tablets are the biggest Android surprise of 2026, and the deals are phenomenal",
+     "url": "https://9to5google.com/2026/11/29/amazon-alexa-tablet-black-friday-2026-deals",
+     "time": "11-29 21:30",
+     "ts": 1795959000,
+     "summary": "Like most people, you probably wrote off Amazon’s Android-powered Fire Tablets years ago. Sure, they were as cheap as could be, but you really got what you paid for: poor hardware, sluggish software, and a total lack of Google apps, includi",
+     "source": "9to5Google",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "3380a792e291",
+     "keywords_zh": [
+      "亚马逊",
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3380a792e291",
+     "cluster_size": 1,
+     "sources": [
+      "9to5Google"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "9to5Google",
+       "title": "Amazon’s Alexa Tablets are the biggest Android surprise of 2026, and the deals are phenomenal",
+       "url": "https://9to5google.com/2026/11/29/amazon-alexa-tablet-black-friday-2026-deals"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Save 35% on the 512GB SanDisk Extreme microSD card",
+     "url": "https://www.androidauthority.com/sandisk-extreme-512gb-microsd-deal-3741057",
+     "time": "11-29 21:07",
+     "ts": 1795957669,
+     "summary": "The 512GB SanDisk Extreme microSD card with 245MB/s read speeds is down to $119.99, $65 off and its best price in six months.",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "40dfc7aef91e",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:40dfc7aef91e",
+     "cluster_size": 1,
+     "sources": [
+      "Android Authority"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Android Authority",
+       "title": "Save 35% on the 512GB SanDisk Extreme microSD card",
+       "url": "https://www.androidauthority.com/sandisk-extreme-512gb-microsd-deal-3741057"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       14
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Amazon’s Alexa Tablet 11 drops to a new low of $219.99",
      "url": "https://www.androidauthority.com/amazon-alexa-tablet-11-record-low-deal-3741041",
@@ -20548,11 +20835,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       15
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -20602,11 +20890,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       16
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -20656,11 +20945,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       17
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -20710,11 +21000,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       18
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -20765,65 +21056,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       5
+       5,
+       19
       ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "These are the best new emulators for Android in 2026",
-     "url": "https://www.androidauthority.com/best-new-emulators-for-android-in-2026-3738319",
-     "time": "11-29 19:00",
-     "ts": 1795950053,
-     "summary": "From original Xbox and PS2 to PS3 and PC, there was no shortage of quality apps released this year.",
-     "source": "Android Authority",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "6a5889aff1cb",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:6a5889aff1cb",
-     "cluster_size": 1,
-     "sources": [
-      "Android Authority"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Android Authority",
-       "title": "These are the best new emulators for Android in 2026",
-       "url": "https://www.androidauthority.com/best-new-emulators-for-android-in-2026-3738319"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       6
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -20873,11 +21111,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       20
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -20927,11 +21166,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       21
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -20985,16 +21225,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       12,
        13,
        18,
        25,
        12,
        8,
        1,
-       9
+       9,
+       22
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1794711478
      },
      "resonance": {
@@ -21048,289 +21288,10 @@ window.DATA = {
       "points": [
        1,
        2,
-       10
+       10,
+       23
       ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "5 charging mistakes that could ruin your phone's battery life",
-     "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life",
-     "time": "11-29 09:30",
-     "ts": 1795915800,
-     "summary": "Avoid these habits to get the most out of your phone&#39;s battery.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "fac7f5f15df6",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fac7f5f15df6",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "5 charging mistakes that could ruin your phone's battery life",
-       "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       2,
-       3,
-       11
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "The pros and cons of using mechanical vs. membrane keyboards",
-     "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons",
-     "time": "11-29 09:00",
-     "ts": 1795914000,
-     "summary": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "c63f2a0bd057",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c63f2a0bd057",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "The pros and cons of using mechanical vs. membrane keyboards",
-       "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       3,
-       4,
-       12
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "How long is a new smart TV actually supposed to last?",
-     "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan",
-     "time": "11-29 08:45",
-     "ts": 1795913100,
-     "summary": "If you&#39;re spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "ca6c16c87786",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ca6c16c87786",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "How long is a new smart TV actually supposed to last?",
-       "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       4,
-       5,
-       13
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Are Intel Arc GPUs still worth buying in 2026?",
-     "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026",
-     "time": "11-29 08:30",
-     "ts": 1795912200,
-     "summary": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "f592baea827e",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f592baea827e",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "Are Intel Arc GPUs still worth buying in 2026?",
-       "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       5,
-       6,
-       14
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "11 handy ways you can reuse your old iPad",
-     "url": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad",
-     "time": "11-29 08:15",
-     "ts": 1795911300,
-     "summary": "An old iPad can do a lot more than collect dust and play a game every once in a while. It can even stand in for other costly gadgets.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "fa0278c5a6f7",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fa0278c5a6f7",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "11 handy ways you can reuse your old iPad",
-       "url": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       6,
-       7,
-       15
-      ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -21385,9 +21346,10 @@ window.DATA = {
       "points": [
        7,
        8,
-       16
+       16,
+       24
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -21441,65 +21403,10 @@ window.DATA = {
       "points": [
        8,
        9,
-       17
+       17,
+       25
       ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
-     "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro",
-     "time": "11-29 08:00",
-     "ts": 1795910400,
-     "summary": "The PlayStation 5 Pro isn&#39;t exactly cheap, so you may be wondering if building a comparable gaming PC would be cheaper. Let&#39;s find out.",
-     "source": "Engadget",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "419d85d92203",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:419d85d92203",
-     "cluster_size": 1,
-     "sources": [
-      "Engadget"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Engadget",
-       "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
-       "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       9,
-       10,
-       18
-      ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -21553,9 +21460,10 @@ window.DATA = {
       "points": [
        10,
        11,
-       19
+       19,
+       26
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -21609,65 +21517,10 @@ window.DATA = {
       "points": [
        11,
        12,
-       20
+       20,
+       27
       ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
-     "url": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php",
-     "time": "11-29 05:09",
-     "ts": 1795900142,
-     "summary": "As part of our coverage of Amazon’s Black Friday week, we already looked at the Galaxy Z Fold8 Ultra and S26 Ultra and the Galaxy Z Fold8. Now we have to take another look at the two foldables since their discounts just increased. Originall",
-     "source": "GSMArena",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "0e56aca19400",
-     "keywords_zh": [
-      "亚马逊"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0e56aca19400",
-     "cluster_size": 1,
-     "sources": [
-      "GSMArena"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "GSMArena",
-       "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
-       "url": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       12,
-       13,
-       21
-      ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -21721,9 +21574,10 @@ window.DATA = {
       "points": [
        13,
        14,
-       22
+       22,
+       28
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -21779,9 +21633,10 @@ window.DATA = {
       "points": [
        14,
        15,
-       23
+       23,
+       29
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -21835,9 +21690,10 @@ window.DATA = {
       "points": [
        16,
        17,
-       24
+       24,
+       30
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -21891,122 +21747,10 @@ window.DATA = {
       "points": [
        17,
        18,
-       25
+       25,
+       31
       ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
-     "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more",
-     "time": "11-29 00:51",
-     "ts": 1795884663,
-     "summary": "November 28, 2026: CardPointers is on sale for Black Friday right now. That brings the annual subscription to $50 per year (Reg. $100) and the lifetime purchase to $150 (Reg. $300). I’ve covered CardPointers before at 9to5Mac, highlighting ",
-     "source": "9to5Mac",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "59a55289480d",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:59a55289480d",
-     "cluster_size": 1,
-     "sources": [
-      "9to5Mac"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "9to5Mac",
-       "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
-       "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       18,
-       19,
-       26
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon",
-     "url": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049",
-     "time": "11-29 00:43",
-     "ts": 1795884205,
-     "summary": "The unlocked Galaxy S26 Ultra with 512GB of storage is down to $1,149.99, with its 200MP camera, S Pen, and Privacy Display.",
-     "source": "Android Authority",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "c6d42d41c248",
-     "keywords_zh": [
-      "亚马逊",
-      "三星电子"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c6d42d41c248",
-     "cluster_size": 1,
-     "sources": [
-      "Android Authority"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Android Authority",
-       "title": "Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon",
-       "url": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       19,
-       20,
-       27
-      ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -22060,9 +21804,10 @@ window.DATA = {
       "points": [
        20,
        21,
-       28
+       28,
+       32
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -22075,63 +21820,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 3
-     }
-    },
-    {
-     "title": "Save $420 on the Roomba Plus 415X Combo for Black Friday",
-     "url": "https://www.androidauthority.com/irobot-roomba-plus-415x-combo-deal-3740958",
-     "time": "11-28 23:33",
-     "ts": 1795880023,
-     "summary": "iRobot's vacuum and mop with an AutoWash dock is 53% off, its lowest price yet on Amazon.",
-     "source": "Android Authority",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "ef6fa0004558",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ef6fa0004558",
-     "cluster_size": 1,
-     "sources": [
-      "Android Authority"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Android Authority",
-       "title": "Save $420 on the Roomba Plus 415X Combo for Black Friday",
-       "url": "https://www.androidauthority.com/irobot-roomba-plus-415x-combo-deal-3740958"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       3,
-       21,
-       22,
-       29
-      ],
-      "observations": 4,
-      "first_seen": 1795882440
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
      }
     },
     {
@@ -22174,123 +21862,10 @@ window.DATA = {
        5,
        22,
        23,
-       30
+       30,
+       33
       ],
-      "observations": 4,
-      "first_seen": 1795882440
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again",
-     "url": "https://9to5google.com/2026/11/28/samsung-galaxy-tab-s11-black-friday-deal-2026",
-     "time": "11-28 22:17",
-     "ts": 1795875461,
-     "summary": "This Samsung tablet Black Friday deal drops the price by $300, bringing it down below the original launch price. more…",
-     "source": "9to5Google",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "34e794fa7be7",
-     "keywords_zh": [
-      "三星电子"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:34e794fa7be7",
-     "cluster_size": 1,
-     "sources": [
-      "9to5Google"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "9to5Google",
-       "title": "With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again",
-       "url": "https://9to5google.com/2026/11/28/samsung-galaxy-tab-s11-black-friday-deal-2026"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       13,
-       24,
-       25,
-       31
-      ],
-      "observations": 4,
-      "first_seen": 1795882440
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better",
-     "url": "https://9to5google.com/2026/11/28/narwal-freo-20-robot-vacuum-review",
-     "time": "11-28 21:00",
-     "ts": 1795870800,
-     "summary": "Robot vacuums and mops have come a long way from that old Roomba you’ve been using, and having tested a lot of different options, the Narwal Freo 20 lands the title of my favorite options this year thanks to its thoughtful design, excellent",
-     "source": "9to5Google",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "55e47fe5c193",
-     "keywords_zh": [
-      "机器人"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:55e47fe5c193",
-     "cluster_size": 1,
-     "sources": [
-      "9to5Google"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "9to5Google",
-       "title": "Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better",
-       "url": "https://9to5google.com/2026/11/28/narwal-freo-20-robot-vacuum-review"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       17,
-       27,
-       28,
-       32
-      ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -22348,9 +21923,10 @@ window.DATA = {
        24,
        31,
        31,
-       33
+       33,
+       34
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -22408,9 +21984,10 @@ window.DATA = {
        26,
        32,
        32,
-       34
+       34,
+       35
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -22462,16 +22039,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       39,
        28,
        29,
        31,
        33,
        34,
        34,
-       35
+       35,
+       36
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -22523,16 +22100,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       29,
        34,
        34,
        33,
        34,
        35,
        35,
-       36
+       36,
+       37
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -22584,16 +22161,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       30,
        35,
        35,
        34,
        35,
        36,
        36,
-       37
+       37,
+       38
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -22645,16 +22222,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       31,
        36,
        36,
        35,
        36,
        37,
        37,
-       38
+       38,
+       39
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -22706,16 +22283,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       34,
        37,
        37,
        36,
        37,
        38,
        38,
-       39
+       39,
+       40
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -22767,16 +22344,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       35,
        38,
        38,
        37,
        38,
        39,
        39,
-       40
+       40,
+       41
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1795715141
      },
      "resonance": {
@@ -22830,14 +22407,14 @@ window.DATA = {
       "points": [
        40,
        40,
-       40,
        39,
        40,
        41,
        41,
-       41
+       41,
+       42
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -22851,67 +22428,6 @@ window.DATA = {
       ],
       "time_windows": 12
      }
-    },
-    {
-     "title": "The photos that inspired you most in 2026",
-     "url": "https://www.dpreview.com/articles/the-photos-that-inspired-you-most-in-2026",
-     "time": "11-25 23:29",
-     "ts": 1795620590,
-     "summary": "From photos shot by strangers to a friend's favorite, here are the stories and photos that inspired the DPReview community in 2026.",
-     "source": "DPReview",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "5ec55968af87",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:5ec55968af87",
-     "cluster_size": 1,
-     "sources": [
-      "DPReview"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "DPReview",
-       "title": "The photos that inspired you most in 2026",
-       "url": "https://www.dpreview.com/articles/the-photos-that-inspired-you-most-in-2026"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       41,
-       41,
-       41,
-       40,
-       41,
-       42,
-       42,
-       42
-      ],
-      "observations": 16,
-      "first_seen": 1795629604
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 13
-     }
     }
    ]
   },
@@ -22921,6 +22437,1440 @@ window.DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+     "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040",
+     "time": "11-30 00:01",
+     "ts": 1795968060,
+     "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "4e49c97c1d60",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4e49c97c1d60",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+       "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       43,
+       44,
+       17,
+       24,
+       24,
+       25,
+       13,
+       1
+      ],
+      "observations": 11,
+      "first_seen": 1795529971
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 10
+     }
+    },
+    {
+     "title": "伊朗外长：谈判方面没有新进展",
+     "url": "http://finance.eastmoney.com/news/1351,202611293942534354.html",
+     "time": "11-29 23:58",
+     "ts": 1795967908,
+     "summary": "伊朗外长：谈判方面没有新进展。（文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "625f8a4e747c",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:625f8a4e747c",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "伊朗外长：谈判方面没有新进展",
+       "url": "http://finance.eastmoney.com/news/1351,202611293942534354.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "伊朗外长：伊朗的两天方案仍在讨论中，该方案平衡兼顾，涵盖了我们的诉求与预期",
+     "url": "http://finance.eastmoney.com/news/1351,202611293942534231.html",
+     "time": "11-29 23:58",
+     "ts": 1795967907,
+     "summary": "伊朗外长：伊朗的两天方案仍在讨论中，该方案平衡兼顾，涵盖了我们的诉求与预期。（文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "463aab51e0a0",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:463aab51e0a0",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "伊朗外长：伊朗的两天方案仍在讨论中，该方案平衡兼顾，涵盖了我们的诉求与预期",
+       "url": "http://finance.eastmoney.com/news/1351,202611293942534231.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "伊朗外长：为期两天的谈判计划仍然有效",
+     "url": "http://finance.eastmoney.com/news/1351,202611293942534198.html",
+     "time": "11-29 23:56",
+     "ts": 1795967767,
+     "summary": "伊朗外长：为期两天的谈判计划仍然有效。（文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "8b6f830fd2b4",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8b6f830fd2b4",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "伊朗外长：为期两天的谈判计划仍然有效",
+       "url": "http://finance.eastmoney.com/news/1351,202611293942534198.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "白宫国家经济委员会主任哈塞特：通货膨胀已经大幅下降",
+     "url": "http://finance.eastmoney.com/news/1351,202611293942534028.html",
+     "time": "11-29 23:56",
+     "ts": 1795967766,
+     "summary": "白宫国家经济委员会主任哈塞特：通货膨胀已经大幅下降。（文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "e7955305cfdb",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:e7955305cfdb",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "白宫国家经济委员会主任哈塞特：通货膨胀已经大幅下降",
+       "url": "http://finance.eastmoney.com/news/1351,202611293942534028.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
+     "url": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e",
+     "time": "11-29 23:52",
+     "ts": 1795967537,
+     "summary": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
+     "source": "Financial Times",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "661548eda687",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:661548eda687",
+     "cluster_size": 1,
+     "sources": [
+      "Financial Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Financial Times",
+       "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
+       "url": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "白宫国家经济委员会主任哈塞特：经济数据中的“党派模式”值得调查",
+     "url": "http://finance.eastmoney.com/news/1351,202611293942533966.html",
+     "time": "11-29 23:51",
+     "ts": 1795967461,
+     "summary": "白宫国家经济委员会主任哈塞特：经济数据中的“党派模式”值得调查。（文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "62daa2d66994",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:62daa2d66994",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "白宫国家经济委员会主任哈塞特：经济数据中的“党派模式”值得调查",
+       "url": "http://finance.eastmoney.com/news/1351,202611293942533966.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "欧佩克+将继续磋商以决定产量水平",
+     "url": "http://finance.eastmoney.com/news/1351,202611293942533841.html",
+     "time": "11-29 23:51",
+     "ts": 1795967461,
+     "summary": "欧佩克+将继续磋商以决定产量水平。（文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "e937901b5c5a",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:e937901b5c5a",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "欧佩克+将继续磋商以决定产量水平",
+       "url": "http://finance.eastmoney.com/news/1351,202611293942533841.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+     "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd",
+     "time": "11-29 23:45",
+     "ts": 1795967100,
+     "summary": "“Retirement is a financial status, not an age.”",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "f9235e883870",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f9235e883870",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+       "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd"
+      }
+     ],
+     "trajectory": {
+      "label": "surge",
+      "points": [
+       24,
+       42,
+       43,
+       17,
+       32,
+       36,
+       34,
+       9
+      ],
+      "observations": 8,
+      "first_seen": 1795546575
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 7
+     }
+    },
+    {
+     "title": "California’s incoming insurance chief proposes public wildfire coverage",
+     "url": "https://seekingalpha.com/news/4677135-california-s-incoming-insurance-chief-proposes-public-wildfire-coverage",
+     "time": "11-29 23:34",
+     "ts": 1795966486,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "96ddb77e757a",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:96ddb77e757a",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "California’s incoming insurance chief proposes public wildfire coverage",
+       "url": "https://seekingalpha.com/news/4677135-california-s-incoming-insurance-chief-proposes-public-wildfire-coverage"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+     "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a",
+     "time": "11-29 23:15",
+     "ts": 1795965300,
+     "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "5a4d8d2ca624",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5a4d8d2ca624",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+       "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       43,
+       39,
+       25,
+       21,
+       19,
+       11
+      ],
+      "observations": 6,
+      "first_seen": 1795584985
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 6
+     }
+    },
+    {
+     "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+     "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303",
+     "time": "11-29 23:00",
+     "ts": 1795964400,
+     "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "32ecf14bfbf4",
+     "keywords_zh": [
+      "英伟达"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:32ecf14bfbf4",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+       "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       15,
+       34,
+       32,
+       25,
+       25,
+       26,
+       24,
+       12
+      ],
+      "observations": 10,
+      "first_seen": 1795629604
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 9
+     }
+    },
+    {
+     "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+     "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804",
+     "time": "11-29 22:37",
+     "ts": 1795963020,
+     "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "13c1aaab386b",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:13c1aaab386b",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+       "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       26,
+       26,
+       27,
+       13
+      ],
+      "observations": 4,
+      "first_seen": 1795841611
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 4
+     }
+    },
+    {
+     "title": "Global markets rise as AI stocks rebound",
+     "url": "https://seekingalpha.com/news/4677127-global-markets-rise-as-ai-stocks-rebound",
+     "time": "11-29 22:35",
+     "ts": 1795962900,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "2bf13df2cbee",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2bf13df2cbee",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "Global markets rise as AI stocks rebound",
+       "url": "https://seekingalpha.com/news/4677127-global-markets-rise-as-ai-stocks-rebound"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       14
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+     "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+     "time": "11-29 22:28",
+     "ts": 1795962525,
+     "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
+     "source": "CNBC",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "fe863d59ec3b",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fe863d59ec3b",
+     "cluster_size": 1,
+     "sources": [
+      "CNBC"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CNBC",
+       "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+       "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       15
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张",
+     "url": "http://www.eeo.com.cn/2026/1129/1107733.shtml",
+     "time": "11-29 22:26",
+     "ts": 1795962372,
+     "summary": "近日，多家媒体报道，番茄小说背后的影视主体番茄好故事（北京）影视有限公司（以下简称“番茄好故事”）11月份在海南、四川、浙江新设3家全资影视子公司。公开信息显示，截至目前，番茄好故事旗下存续区域影视主体共6家，分布于江苏南京、湖北武汉、海南、上海、四川成都、浙江杭州，叠加北京总部，覆盖华北、长三角、华中、西南及海南自贸港，基本完成国内核心影视文创产业带布局。值得一提的是，番茄好故事与...",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "b081a1e80954",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:b081a1e80954",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张",
+       "url": "http://www.eeo.com.cn/2026/1129/1107733.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       16
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "AI’s drug discovery boom faces new test: Proving its medicines work",
+     "url": "https://seekingalpha.com/news/4677133-ai-s-drug-discovery-boom-faces-new-test-proving-its-medicines-work",
+     "time": "11-29 22:13",
+     "ts": 1795961600,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "ce16ed69a109",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ce16ed69a109",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "AI’s drug discovery boom faces new test: Proving its medicines work",
+       "url": "https://seekingalpha.com/news/4677133-ai-s-drug-discovery-boom-faces-new-test-proving-its-medicines-work"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       17
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Notable healthcare headlines for the week: Sanofi, Bayer, and Medtronic in focus",
+     "url": "https://seekingalpha.com/news/4677089-notable-healthcare-headlines-for-the-week-sanofi-bayer-and-medtronic-in-focus",
+     "time": "11-29 22:05",
+     "ts": 1795961136,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "db02f48c4253",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:db02f48c4253",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "Notable healthcare headlines for the week: Sanofi, Bayer, and Medtronic in focus",
+       "url": "https://seekingalpha.com/news/4677089-notable-healthcare-headlines-for-the-week-sanofi-bayer-and-medtronic-in-focus"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       18
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+     "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8",
+     "time": "11-29 22:00",
+     "ts": 1795960800,
+     "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "00eeb5fcf518",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:00eeb5fcf518",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+       "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       19
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？",
+     "url": "http://finance.eastmoney.com/news/1345,202611293942510231.html",
+     "time": "11-29 21:18",
+     "ts": 1795958336,
+     "summary": "近日，弘信电子（300657.SZ）公告称，控股子公司无锡燧弘华创科技有限公司与Z公司签署《算力技术服务协议》，合同含税总金额为7.45亿元，无锡燧弘将向Z公司提供算力技术服务。 值得注意的是，客户Z公司经营主要涉及具身智能及物理AI，近几年A股上市公司频繁签下的算力大单中，明确指向具身智能及物理AI领域客户的并不多见。 本周举行的2026物理AI产业峰会上，财联社记者获悉，AI基础设施及智算云服务商九章云极与深圳市龙华区工业和信息化局、北京清程智汇有限公司、怡亚通（0021",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "fcbdc494f03c",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fcbdc494f03c",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？",
+       "url": "http://finance.eastmoney.com/news/1345,202611293942510231.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       20
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Reported Iranian use of Starlink raises oversight risks for SpaceX",
+     "url": "https://seekingalpha.com/news/4677126-reported-iranian-use-of-starlink-raises-oversight-risks-for-spacex",
+     "time": "11-29 21:16",
+     "ts": 1795958201,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "06e004c213cb",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:06e004c213cb",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "Reported Iranian use of Starlink raises oversight risks for SpaceX",
+       "url": "https://seekingalpha.com/news/4677126-reported-iranian-use-of-starlink-raises-oversight-risks-for-spacex"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       21
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "美联储加息大消息！重大节点即将来袭！",
+     "url": "http://finance.eastmoney.com/news/1345,202611293942507828.html",
+     "time": "11-29 21:08",
+     "ts": 1795957701,
+     "summary": "上周，AI相关个股剧烈波动，牵动着全球投资者情绪。进入本周，市场焦点转向美国月度就业报告，以及该数据对美联储加息路径的潜在影响。 北京时间周五（12月4日）晚间，美国将公布11月非农就业报告。这份报告将是美联储12月8日至9日政策会议前最受关注的经济数据。若数据显示经济日益过热，可能促使美联储更偏鹰派，从而给本已受挫的股市再添压力。 非农数据成关键变量 Wealth Enhancement高级投资策略师Ayako Yoshioka表示，强劲的增长背景只会给美联储另一个更有信心",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "4037b02a99e3",
+     "keywords_zh": [
+      "人工智能",
+      "美联储"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4037b02a99e3",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "美联储加息大消息！重大节点即将来袭！",
+       "url": "http://finance.eastmoney.com/news/1345,202611293942507828.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       22
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Air Force cloud breach is said to disrupt systems, raise contractor risks",
+     "url": "https://seekingalpha.com/news/4677125-air-force-cloud-breach-is-said-to-disrupt-systems-raise-contractor-risks",
+     "time": "11-29 21:01",
+     "ts": 1795957316,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "cabf1b86f02d",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:cabf1b86f02d",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "Air Force cloud breach is said to disrupt systems, raise contractor risks",
+       "url": "https://seekingalpha.com/news/4677125-air-force-cloud-breach-is-said-to-disrupt-systems-raise-contractor-risks"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       23
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+     "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+     "time": "11-29 21:00",
+     "ts": 1795957201,
+     "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+     "source": "CNBC",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "75af51473876",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:75af51473876",
+     "cluster_size": 1,
+     "sources": [
+      "CNBC"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CNBC",
+       "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+       "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       24
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Europe needs to learn to choose greed over fear",
+     "url": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214",
+     "time": "11-29 21:00",
+     "ts": 1795957200,
+     "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
+     "source": "Financial Times",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "4c13dabb3ce3",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4c13dabb3ce3",
+     "cluster_size": 1,
+     "sources": [
+      "Financial Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Financial Times",
+       "title": "Europe needs to learn to choose greed over fear",
+       "url": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       25
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "第八届粤港澳大湾区金融发展论坛举办",
+     "url": "http://www.eeo.com.cn/2026/1129/1107728.shtml",
+     "time": "11-29 20:52",
+     "ts": 1795956731,
+     "summary": "本报讯 （记者李冰）2026年11月28日，第八届粤港澳大湾区金融发展论坛在广东佛山举办。论坛围绕“开创‘十五五’粤港澳大湾区金融高质量发展新局面”主题，多位与会专家发表观点。中国人民银行原副行长李东荣表示，要推动大湾区金融向更高质量发展。一是金融为民，持续夯实湾区民生金融服务体系。二是赋能科创企业，不断构建适配湾区特征的科技金融支撑体系。三是以数字技术为支撑，提升跨境要素（如资金、信用、商贸等...",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "8052434e75bf",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8052434e75bf",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "第八届粤港澳大湾区金融发展论坛举办",
+       "url": "http://www.eeo.com.cn/2026/1129/1107728.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       26
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连",
      "url": "https://wallstreetcn.com/articles/3786940",
@@ -22956,119 +23906,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       27
       ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-     "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d",
-     "time": "11-29 20:36",
-     "ts": 1795955760,
-     "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "67173c03d1c4",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:67173c03d1c4",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-       "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       2
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "日本拟重新定义“老年人” 或将门槛提升至70岁",
-     "url": "http://finance.eastmoney.com/news/1351,202611293942505042.html",
-     "time": "11-29 20:34",
-     "ts": 1795955645,
-     "summary": "据日本媒体29日报道，日本执政党自民党近期拟向政府提议，修改老年人最低年龄标准，以应对人口减少和老龄化相关问题。自民党方面建议将老年人最低年龄门槛提升至70岁或75岁。 这一提议由自民党下属的人口战略本部提出，预计下月提交给日本政府。现阶段，日本老年人最低年龄标准为65岁。 自民党方面表示，在日本人口减少背景下，应重新审视老年人的定义，讨论将老年人的最低年龄标准提升至70岁或75岁。自民党希望上述提议能写入日本政府年底前发布的“人口综合战略”中。 2023年9月18日，两位老",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "71b2ee12b535",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:71b2ee12b535",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富股票"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富股票",
-       "title": "日本拟重新定义“老年人” 或将门槛提升至70岁",
-       "url": "http://finance.eastmoney.com/news/1351,202611293942505042.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       3
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -23089,7 +23932,7 @@ window.DATA = {
      "time": "11-29 20:28",
      "ts": 1795955334,
      "summary": "同样是100万元保证金，明日起，投资者最多可以多融资买入25万元证券。 11月30日，沪深北交易所将融资保证金比例下限由100%调回80%，100万元可用保证金对应的最高融资买入额将从100万元增至125万元。目前，各家证券公司已做好准备，包括中信证券、广发证券、银河证券等已发布相关公告。 11月以来稳市政策接连出台，11月2日部署优化两项结构性货币政策工具，到6日国常会定调“完善稳市机制”，再到22日三大举措落地，27日国常会研究深化资本市场投融资综合改革，要求落实存量政策",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "agenda_layer": "market",
      "language": "zh",
      "id": "45764740562e",
@@ -23102,7 +23945,7 @@ window.DATA = {
      "topic_id": "story:45764740562e",
      "cluster_size": 1,
      "sources": [
-      "东方财富股票"
+      "东方财富资讯"
      ],
      "languages": [
       "zh"
@@ -23112,22 +23955,23 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "东方财富股票",
+       "source": "东方财富资讯",
        "title": "明日起 两融账户融资空间多出25% 投资者该如何用好“稳市组合拳”？",
        "url": "http://finance.eastmoney.com/news/1345,202611293942504052.html"
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       28
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 2,
       "languages": [
        "zh"
       ],
@@ -23138,79 +23982,28 @@ window.DATA = {
      }
     },
     {
-     "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-     "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871",
-     "time": "11-29 20:26",
-     "ts": 1795955160,
-     "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-     "source": "MarketWatch",
+     "title": "AI化产能溢出 中国短剧“席卷”海外市场 头部企业生态初建下步谋盈利",
+     "url": "http://stock.eastmoney.com/news/11215,202611293942508866.html",
+     "time": "11-29 20:19",
+     "ts": 1795954740,
+     "summary": "中国短剧的工业化产能正外溢至全球市场。新加坡研究机构Media Partners Asia（MPA）预计，2026年中国以外微短剧市场规模约36亿美元，到2031年预计进一步达到95亿美元，五年复合增速约21%。这其中，中国厂商拿走了绝大多数市场份额。 但这背后，一个更现实的问题浮出水面：AI把制作成本打了下来，投流获客却越来越贵；App端流水在涨，钱却没赚到。出海下半场，盈利拐点何时出现？增量空间在哪里？行业格局将如何演变？ 财联社采访多位业内人士获悉，目前国内短剧出海虽未",
+     "source": "东方财富资讯",
      "agenda_layer": "market",
-     "language": "en",
-     "id": "6d78fa0225a3",
+     "language": "zh",
+     "id": "fd8e9b57fbd4",
      "keywords_zh": [
       "人工智能"
      ],
      "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:6d78fa0225a3",
+     "related_assets": [
+      "国投白银LOF",
+      "黄金ETF华安"
+     ],
+     "relevance_score": 3,
+     "topic_id": "story:fd8e9b57fbd4",
      "cluster_size": 1,
      "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-       "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       5
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "伊朗原子能组织主席伊斯拉米：国际原子能机构在未谴责军事袭击的情况下 无权要求对遭袭核设施进行检查",
-     "url": "http://finance.eastmoney.com/news/1959,202611293942502583.html",
-     "time": "11-29 20:12",
-     "ts": 1795954323,
-     "summary": "伊朗原子能组织主席伊斯拉米表示，国际原子能机构（IAEA）在未谴责军事袭击的情况下，无权要求对遭袭核设施进行检查。（文章来源：财联社）",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "c2acef55da4e",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c2acef55da4e",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富股票"
+      "东方财富资讯"
      ],
      "languages": [
       "zh"
@@ -23220,72 +24013,18 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "东方财富股票",
-       "title": "伊朗原子能组织主席伊斯拉米：国际原子能机构在未谴责军事袭击的情况下 无权要求对遭袭核设施进行检查",
-       "url": "http://finance.eastmoney.com/news/1959,202611293942502583.html"
+       "source": "东方财富资讯",
+       "title": "AI化产能溢出 中国短剧“席卷”海外市场 头部企业生态初建下步谋盈利",
+       "url": "http://stock.eastmoney.com/news/11215,202611293942508866.html"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       6
+       29
       ],
       "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "刚果（金）埃博拉疫情已造成6000多人死亡",
-     "url": "http://finance.eastmoney.com/news/1351,202611293942502349.html",
-     "time": "11-29 20:11",
-     "ts": 1795954260,
-     "summary": "刚果（金）埃博拉疫情已造成6000多人死亡。（文章来源：财联社）",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "4b030f8a6fe5",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4b030f8a6fe5",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富股票"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富股票",
-       "title": "刚果（金）埃博拉疫情已造成6000多人死亡",
-       "url": "http://finance.eastmoney.com/news/1351,202611293942502349.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       7
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
+      "first_seen": 1795969221
      },
      "resonance": {
       "confirmed": false,
@@ -23334,11 +24073,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       30
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -23354,66 +24094,12 @@ window.DATA = {
      }
     },
     {
-     "title": "开源证券：春季躁动抢跑的国内条件已基本具备 海外风险是最大的制约",
-     "url": "http://stock.eastmoney.com/news/11215,202611293942502275.html",
-     "time": "11-29 20:01",
-     "ts": 1795953690,
-     "summary": "开源证券发布研报称，复盘了历史上五次年末政策催化下的春季躁动抢跑行情，2012年、2014年抢跑成功，2008年、2018年、2023年则呈现两段式演绎。 抢跑成功需要关注三个条件：政策能够直接作用于流动性或风险偏好、前期市场调整充分、外部环境及其他不利因素不再持续恶化。 站在当下，前期市场充分调整、本次稳市政策开启、12月政治局会议及中央经济工作会议渐近，如果不是海外风险及不确定性仍然较大，仅从国内因素来看，基本已经可以确认春季躁动提前开启。当前可以明显提高配置的积极性，重",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "39f23604f984",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:39f23604f984",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富股票"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富股票",
-       "title": "开源证券：春季躁动抢跑的国内条件已基本具备 海外风险是最大的制约",
-       "url": "http://stock.eastmoney.com/news/11215,202611293942502275.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
      "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
-     "url": "http://stock.eastmoney.com/news/1768,202611293942503882.html",
+     "url": "https://wallstreetcn.com/articles/3786939",
      "time": "11-29 19:56",
-     "ts": 1795953388,
+     "ts": 1795953381,
      "summary": "随着韩国股市经历剧烈波动，韩国金融业正考虑大幅增加资金承诺，韩国股市救市基金规模有望翻倍至约20万亿韩元（约合150亿美元）。 据彭博社11月29日报道，韩联社援引行业消息人士报道，韩国五大金融集团正考虑将各自对稳定基金的承诺出资额度提高至最高2万亿韩元。加上其他贷款机构、保险公司和证券公司的资金承诺，这一举措将使该基金目前10.76万亿韩元的承诺资本规模接近翻倍。 这一救市举措的酝酿背景是韩国基准股指Kospi在2026年经历了罕见的暴涨与暴跌。在创纪录的1540亿美元外资",
-     "source": "东方财富股票",
+     "source": "华尔街见闻",
      "agenda_layer": "market",
      "language": "zh",
      "id": "c954d70db4b1",
@@ -23429,7 +24115,7 @@ window.DATA = {
      "topic_id": "story:c954d70db4b1",
      "cluster_size": 1,
      "sources": [
-      "东方财富股票"
+      "华尔街见闻"
      ],
      "languages": [
       "zh"
@@ -23439,22 +24125,23 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "东方财富股票",
+       "source": "华尔街见闻",
        "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
-       "url": "http://stock.eastmoney.com/news/1768,202611293942503882.html"
+       "url": "https://wallstreetcn.com/articles/3786939"
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       10
+       10,
+       31
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 2,
       "languages": [
        "zh"
       ],
@@ -23499,11 +24186,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       11
+       11,
+       32
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -23553,18 +24241,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       12,
        10,
        21,
        4,
        26,
        9,
        23,
-       12
+       12,
+       33
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1794711478
      },
      "resonance": {
@@ -23616,12 +24304,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        23,
-       13
+       13,
+       34
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -23674,9 +24363,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        6,
-       14
+       14,
+       35
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795924417
      },
      "resonance": {
@@ -23697,7 +24387,7 @@ window.DATA = {
      "url": "http://finance.eastmoney.com/news/1345,202611293942492457.html",
      "time": "11-29 18:53",
      "ts": 1795949593,
-     "summary": "据报道，韩国金融业已就缴纳此前承诺的10.76万亿韩元股市稳定基金（证券市场稳定基金）出资款达成共识，并正加快基金启动准备工作。韩国股市稳定基金出资机构的投资管理委员会29日在首尔召开会议，决定对原定10.76万亿韩元的出资承诺启动资本催缴（Capital Call），要求相关机构实际缴纳资金。会议还讨论了调整基金启动条件。该基金此前在2020年新冠疫情期间制定的投资指引规定，韩国综合股价指数（KOSPI）跌破1500点时启动。由于目前KOSPI指数水平较当时明显提高，启动门",
+     "summary": "韩国金融机构紧急掏钱稳市！ 11月29日，据韩国联合通讯社报道，韩国金融业已就缴纳此前承诺的10.76万亿韩元证券市场稳定基金出资款达成共识，并正加快基金启动准备工作。 证券市场稳定基金的投资管理委员会29日在首尔举行会议，决定对原定10.76万亿韩元的出资承诺启动资本催缴，要求相关机构实际缴纳资金。约有20人参加了会议，其中包括韩国五大金融控股公司、未来资产证券以及三星生命保险的代表。会议还讨论了调整基金启动条件。 证券市场稳定基金是证券、银行等金融公司和相关机构为股价暴跌",
      "source": "东方财富资讯",
      "agenda_layer": "market",
      "language": "zh",
@@ -23727,173 +24417,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       15
+       15,
+       36
       ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "抄底！杠杆资金涌入这些科技股",
-     "url": "http://finance.eastmoney.com/news/1345,202611293942492133.html",
-     "time": "11-29 18:43",
-     "ts": 1795949010,
-     "summary": "近一周（11月20日至26日），A股融资余额持续走低，最新值已降至21055.79亿元，融资资金呈现净偿还态势，金额合计867.81亿元。 31个申万一级行业均呈现融资净偿还态势。电子高居榜首，净偿还额高达210亿元；电力设备随后，净偿还额91.59亿元；计算机、有色金属、机械设备净偿还额超过60亿元；医药生物、基础化工净偿还额超过50亿元。 融资资金加码CPO龙头股 个股方面，9股融资净买入额超过1亿元。新易盛、华虹宏力、中际旭创、大族数控排名前四，净买入额依次为5.56亿",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "51f96c641d9d",
-     "keywords_zh": [
-      "光模块"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:51f96c641d9d",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "抄底！杠杆资金涌入这些科技股",
-       "url": "http://finance.eastmoney.com/news/1345,202611293942492133.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       16
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "*ST瑞茂被证监会立案！此前股价4连涨停",
-     "url": "http://finance.eastmoney.com/news/1345,202611293942490758.html",
-     "time": "11-29 18:37",
-     "ts": 1795948660,
-     "summary": "又有A股上市公司被立案。 *ST瑞茂（600180）11月29日晚间公告称，公司当天收到中国证监会出具的《立案告知书》。因涉嫌信息披露违法违规，中国证监会决定对公司立案。 *ST瑞茂表示，立案调查期间，公司将积极配合中国证监会的调查工作，并严格按照相关法律法规及监管要求履行信息披露义务。 二级市场上，11月27日收盘*ST瑞茂再度涨停，已连收4个涨停板，收报0.74元/股，总市值约8亿元。 尽管短期股价连续拉升，公司仍未脱离面值退市险境。自11月12日收盘价首次跌破1元以来，",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "214c2d24ca89",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:214c2d24ca89",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "*ST瑞茂被证监会立案！此前股价4连涨停",
-       "url": "http://finance.eastmoney.com/news/1345,202611293942490758.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       17
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "国产GPU龙头拟回购不超10亿元 回购价不超511元！A股公司密集公告",
-     "url": "http://finance.eastmoney.com/news/1345,202611293942490670.html",
-     "time": "11-29 18:35",
-     "ts": 1795948549,
-     "summary": "11月29日晚间，摩尔线程（688795）披露股份回购报告书，拟通过集中竞价交易方式回购公司股份，回购金额为5亿元至10亿元，回购价格不超过511元/股，所回购股份拟用于员工持股计划或股权激励。该方案由公司实际控制人、董事长兼总经理张建中于11月20日提议，11月23日获董事会审议通过，无需提交股东会审议，实施期限为董事会审议通过之日起12个月内。 本次回购资金来源为公司自有资金和/或自筹资金，包括但不限于股票回购专项贷款。摩尔线程已取得中国银行北京市分行出具的贷款承诺函，贷",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "384e925167bc",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:384e925167bc",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "国产GPU龙头拟回购不超10亿元 回购价不超511元！A股公司密集公告",
-       "url": "http://finance.eastmoney.com/news/1345,202611293942490670.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       18
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -23943,11 +24472,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       19
+       19,
+       37
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -23997,11 +24527,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       20
+       20,
+       38
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -24051,11 +24582,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       21
+       21,
+       39
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -24105,11 +24637,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       22
+       22,
+       40
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -24159,65 +24692,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       23
+       23,
+       41
       ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率",
-     "url": "http://www.eeo.com.cn/2026/1129/1107417.shtml",
-     "time": "11-29 15:38",
-     "ts": 1795937880,
-     "summary": "年轻人如果有六个月失业期，其影响在15年后仍然可以看到，包括影响他们的就业机会和工资水平。我认为，国家承受不起这样的损失，应该尽可能帮助年轻人顺利进入劳动力市场，并且不只是让他们进入外卖配送等灵活就业平台工作，更应帮助他们获得更稳定就业。",
-     "source": "经济观察网",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "b694cc2180cc",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b694cc2180cc",
-     "cluster_size": 1,
-     "sources": [
-      "经济观察网"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "经济观察网",
-       "title": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率",
-       "url": "http://www.eeo.com.cn/2026/1129/1107417.shtml"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       24
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -24267,11 +24747,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       25
+       25,
+       42
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -24324,9 +24805,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        14,
-       26
+       26,
+       43
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -24339,60 +24821,6 @@ window.DATA = {
        "market"
       ],
       "time_windows": 2
-     }
-    },
-    {
-     "title": "Spain’s far right edges towards power as voters go to the polls",
-     "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8",
-     "time": "11-29 13:00",
-     "ts": 1795928418,
-     "summary": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
-     "source": "Financial Times",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "311a1ac01733",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:311a1ac01733",
-     "cluster_size": 1,
-     "sources": [
-      "Financial Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Financial Times",
-       "title": "Spain’s far right edges towards power as voters go to the polls",
-       "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       27
-      ],
-      "observations": 1,
-      "first_seen": 1795956146
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
      }
     },
     {
@@ -24433,9 +24861,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        16,
-       28
+       28,
+       44
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -24489,9 +24918,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        18,
-       29
+       29,
+       45
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -24504,359 +24934,6 @@ window.DATA = {
        "market"
       ],
       "time_windows": 2
-     }
-    },
-    {
-     "title": "China’s green energy trading revolution",
-     "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217",
-     "time": "11-29 09:16",
-     "ts": 1795915000,
-     "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
-     "source": "Financial Times",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "5e01df83c7ea",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:5e01df83c7ea",
-     "cluster_size": 1,
-     "sources": [
-      "Financial Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Financial Times",
-       "title": "China’s green energy trading revolution",
-       "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       20,
-       29,
-       30
-      ],
-      "observations": 3,
-      "first_seen": 1795924417
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-     "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123",
-     "time": "11-29 06:30",
-     "ts": 1795905000,
-     "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "cd26bd228101",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:cd26bd228101",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-       "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       31,
-       32,
-       31,
-       39,
-       37,
-       26,
-       31,
-       31
-      ],
-      "observations": 11,
-      "first_seen": 1795004404
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 11
-     }
-    },
-    {
-     "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-     "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240",
-     "time": "11-29 06:15",
-     "ts": 1795904100,
-     "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "f6b6de9682da",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f6b6de9682da",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-       "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240"
-      }
-     ],
-     "trajectory": {
-      "label": "zombie",
-      "points": [
-       37,
-       29,
-       2,
-       40,
-       38,
-       27,
-       32,
-       32
-      ],
-      "observations": 9,
-      "first_seen": 1795147883
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 9
-     }
-    },
-    {
-     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-     "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a",
-     "time": "11-29 02:15",
-     "ts": 1795889700,
-     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "954bb96bc704",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:954bb96bc704",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-       "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a"
-      }
-     ],
-     "trajectory": {
-      "label": "zombie",
-      "points": [
-       35,
-       9,
-       31,
-       35,
-       33
-      ],
-      "observations": 5,
-      "first_seen": 1795176852
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 5
-     }
-    },
-    {
-     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-     "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd",
-     "time": "11-29 02:03",
-     "ts": 1795888980,
-     "summary": "“Retirement is a financial status, not an age.”",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "f9235e883870",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f9235e883870",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-       "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       24,
-       42,
-       43,
-       17,
-       32,
-       36,
-       34
-      ],
-      "observations": 7,
-      "first_seen": 1795546575
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 7
-     }
-    },
-    {
-     "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-     "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-     "time": "11-28 22:34",
-     "ts": 1795876491,
-     "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-     "source": "CNBC",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "95037d8be6e6",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:95037d8be6e6",
-     "cluster_size": 1,
-     "sources": [
-      "CNBC"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CNBC",
-       "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-       "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
-      }
-     ],
-     "trajectory": {
-      "label": "surge",
-      "points": [
-       16,
-       38,
-       42,
-       35
-      ],
-      "observations": 4,
-      "first_seen": 1795882440
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 4
      }
     },
     {
@@ -24895,14 +24972,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        20,
        40,
        44,
-       36
+       36,
+       46
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -24915,62 +24993,6 @@ window.DATA = {
        "market"
       ],
       "time_windows": 4
-     }
-    },
-    {
-     "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-     "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-     "time": "11-28 14:00",
-     "ts": 1795845601,
-     "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-     "source": "CNBC",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "f506f8656cb5",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f506f8656cb5",
-     "cluster_size": 1,
-     "sources": [
-      "CNBC"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CNBC",
-       "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-       "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
-      }
-     ],
-     "trajectory": {
-      "label": "rebound",
-      "points": [
-       17,
-       19,
-       37
-      ],
-      "observations": 3,
-      "first_seen": 1795852613
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 3
      }
     },
     {
@@ -25008,18 +25030,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       29,
        27,
        27,
        28,
        43,
        47,
        46,
-       38
+       38,
+       47
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -25069,7 +25091,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        41,
        37,
@@ -25077,9 +25099,10 @@ window.DATA = {
        45,
        48,
        47,
-       39
+       39,
+       48
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -25129,18 +25152,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       28,
        44,
        40,
        41,
        48,
        50,
        49,
-       40
+       40,
+       49
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -25190,18 +25213,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       36,
        45,
        41,
        42,
        49,
        51,
        50,
-       41
+       41,
+       50
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -25251,18 +25274,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       43,
        47,
        43,
        44,
        51,
        52,
        51,
-       42
+       42,
+       51
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -25312,18 +25335,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       47,
        49,
        44,
        45,
        52,
        53,
        52,
-       43
+       43,
+       52
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -25373,18 +25396,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       51,
        51,
        45,
        46,
        53,
        54,
        53,
-       44
+       44,
+       53
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1795756549
      },
      "resonance": {
@@ -25434,18 +25457,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       53,
        53,
        47,
        48,
        54,
        55,
        54,
-       45
+       45,
+       54
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -25495,18 +25518,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       54,
        54,
        48,
        49,
        55,
        56,
        55,
-       46
+       46,
+       55
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -25556,18 +25579,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       55,
        55,
        49,
        50,
        56,
        57,
        56,
-       47
+       47,
+       56
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -25617,18 +25640,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       56,
        56,
        50,
        51,
        57,
        58,
        57,
-       48
+       48,
+       57
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -25651,6 +25674,60 @@ window.DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+     "time": "11-29 21:37",
+     "ts": 1795959424,
+     "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, s",
+     "source": "ScienceDaily",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "c573b4b94ebf",
+     "keywords_zh": [
+      "科学 / 前沿"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c573b4b94ebf",
+     "cluster_size": 1,
+     "sources": [
+      "ScienceDaily"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "ScienceDaily",
+       "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1795969221
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission",
      "url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
@@ -25686,11 +25763,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       1
+       1,
+       2
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1795956146
      },
      "resonance": {
@@ -25740,12 +25818,67 @@ window.DATA = {
       }
      ],
      "trajectory": {
+      "label": "steady",
+      "points": [
+       2,
+       3
+      ],
+      "observations": 2,
+      "first_seen": 1795956146
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+     "time": "11-29 17:13",
+     "ts": 1795943623,
+     "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each d",
+     "source": "ScienceDaily",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "c1fd59be08db",
+     "keywords_zh": [
+      "科学 / 前沿"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c1fd59be08db",
+     "cluster_size": 1,
+     "sources": [
+      "ScienceDaily"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "ScienceDaily",
+       "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+      }
+     ],
+     "trajectory": {
       "label": "new",
       "points": [
-       2
+       4
       ],
       "observations": 1,
-      "first_seen": 1795956146
+      "first_seen": 1795969221
      },
      "resonance": {
       "confirmed": false,
@@ -25797,64 +25930,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        1,
-       3
+       3,
+       5
       ],
-      "observations": 2,
-      "first_seen": 1795937795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Why damaged nerves struggle to heal may come down to a single protein",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-     "time": "11-29 08:58",
-     "ts": 1795913899,
-     "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spina",
-     "source": "ScienceDaily",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "e03192f35c45",
-     "keywords_zh": [
-      "科学 / 前沿"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e03192f35c45",
-     "cluster_size": 1,
-     "sources": [
-      "ScienceDaily"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "ScienceDaily",
-       "title": "Why damaged nerves struggle to heal may come down to a single protein",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       2,
-       4
-      ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1795937795
      },
      "resonance": {
@@ -25909,9 +25988,10 @@ window.DATA = {
        1,
        1,
        3,
-       5
+       5,
+       6
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -25966,66 +26046,10 @@ window.DATA = {
        2,
        2,
        4,
-       6
-      ],
-      "observations": 4,
-      "first_seen": 1795882440
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "Scientists create stunning, non-fading paint without a single pigment",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
-     "time": "11-28 21:34",
-     "ts": 1795872857,
-     "summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to produce durable colors tha",
-     "source": "ScienceDaily",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "7f87d8badeff",
-     "keywords_zh": [
-      "科学 / 前沿"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7f87d8badeff",
-     "cluster_size": 1,
-     "sources": [
-      "ScienceDaily"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "ScienceDaily",
-       "title": "Scientists create stunning, non-fading paint without a single pigment",
-       "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       3,
-       3,
-       5,
+       6,
        7
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -26081,9 +26105,10 @@ window.DATA = {
        4,
        4,
        6,
+       8,
        8
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -26139,9 +26164,10 @@ window.DATA = {
        5,
        5,
        7,
+       9,
        9
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -26196,9 +26222,10 @@ window.DATA = {
        6,
        6,
        8,
+       10,
        10
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1795882440
      },
      "resonance": {
@@ -26254,9 +26281,10 @@ window.DATA = {
        7,
        7,
        9,
+       11,
        11
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1795868863
      },
      "resonance": {
@@ -26310,14 +26338,14 @@ window.DATA = {
       "points": [
        1,
        1,
-       1,
        4,
        10,
        10,
        10,
+       12,
        12
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -26371,14 +26399,14 @@ window.DATA = {
       "points": [
        2,
        2,
-       2,
        5,
        11,
        11,
        11,
+       13,
        13
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1795800616
      },
      "resonance": {
@@ -26432,14 +26460,14 @@ window.DATA = {
       "points": [
        3,
        3,
-       3,
        6,
        12,
        12,
        12,
+       14,
        14
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -26493,14 +26521,14 @@ window.DATA = {
       "points": [
        6,
        6,
-       6,
        9,
        14,
        14,
        14,
+       15,
        15
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -26554,14 +26582,14 @@ window.DATA = {
       "points": [
        8,
        8,
-       8,
        11,
        15,
        15,
        15,
+       16,
        16
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -26615,14 +26643,14 @@ window.DATA = {
       "points": [
        9,
        9,
-       9,
        12,
        16,
        16,
        16,
+       17,
        17
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -26676,14 +26704,14 @@ window.DATA = {
       "points": [
        10,
        10,
-       10,
        13,
        17,
        17,
        17,
+       18,
        18
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -26737,14 +26765,14 @@ window.DATA = {
       "points": [
        14,
        14,
-       14,
        17,
        18,
        18,
        18,
+       19,
        19
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -26798,14 +26826,14 @@ window.DATA = {
       "points": [
        15,
        15,
-       15,
        18,
        19,
        19,
        19,
+       20,
        20
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -26859,14 +26887,14 @@ window.DATA = {
       "points": [
        16,
        16,
-       16,
        19,
        20,
        20,
        20,
+       21,
        21
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1795785139
      },
      "resonance": {
@@ -26924,9 +26952,10 @@ window.DATA = {
        21,
        21,
        21,
+       22,
        22
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -26984,9 +27013,10 @@ window.DATA = {
        22,
        22,
        22,
+       23,
        23
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -27044,9 +27074,10 @@ window.DATA = {
        23,
        23,
        23,
+       24,
        24
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1795841611
      },
      "resonance": {
@@ -27098,16 +27129,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       22,
        23,
        23,
        24,
        25,
        25,
        25,
+       25,
        25
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1795698913
      },
      "resonance": {
@@ -27159,16 +27190,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       23,
        24,
        24,
        25,
        26,
        26,
        26,
+       26,
        26
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1795698913
      },
      "resonance": {
@@ -27229,7 +27260,7 @@ window.DATA = {
        27,
        27
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1795670360
      },
      "resonance": {
@@ -27290,7 +27321,7 @@ window.DATA = {
        28,
        28
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -27351,7 +27382,7 @@ window.DATA = {
        29,
        29
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -27412,7 +27443,7 @@ window.DATA = {
        30,
        30
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -27473,7 +27504,7 @@ window.DATA = {
        31,
        31
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1795629604
      },
      "resonance": {
@@ -27534,7 +27565,7 @@ window.DATA = {
        32,
        32
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1795613906
      },
      "resonance": {
@@ -27595,7 +27626,7 @@ window.DATA = {
        33,
        33
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -27656,7 +27687,7 @@ window.DATA = {
        34,
        34
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -27717,7 +27748,7 @@ window.DATA = {
        35,
        35
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -27778,7 +27809,7 @@ window.DATA = {
        36,
        36
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1795584985
      },
      "resonance": {
@@ -27839,7 +27870,7 @@ window.DATA = {
        37,
        37
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -27900,7 +27931,7 @@ window.DATA = {
        38,
        38
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -27961,7 +27992,7 @@ window.DATA = {
        39,
        39
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -28022,7 +28053,7 @@ window.DATA = {
        40,
        40
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1795546575
      },
      "resonance": {
@@ -28083,7 +28114,7 @@ window.DATA = {
        41,
        41
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1795529971
      },
      "resonance": {
@@ -28144,7 +28175,7 @@ window.DATA = {
        42,
        42
       ],
-      "observations": 23,
+      "observations": 24,
       "first_seen": 1795503708
      },
      "resonance": {
@@ -28205,7 +28236,7 @@ window.DATA = {
        43,
        43
       ],
-      "observations": 23,
+      "observations": 24,
       "first_seen": 1795503708
      },
      "resonance": {
@@ -28278,7 +28309,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -28572,7 +28603,7 @@ window.DATA = {
     "银价上涨时场内溢价未继续扩大",
     "基金公告未新增交易限制"
    ],
-   "news_hits": 1
+   "news_hits": 2
   },
   {
    "code": "518880",
@@ -28613,7 +28644,7 @@ window.DATA = {
     "ETF成交量与价格同步确认",
     "结合人民币汇率判断内外盘差异"
    ],
-   "news_hits": 1
+   "news_hits": 2
   },
   {
    "code": "517380",
@@ -28683,17 +28714,17 @@ window.DATA = {
   "industries": 12,
   "total_sources": 108,
   "raw_items": 503,
-  "unique_items": 479,
+  "unique_items": 481,
   "failed_sources": 8,
-  "event_cards": 479,
+  "event_cards": 480,
   "trajectory_signals": 0,
   "history": {
-   "updated_at": "2026-11-29 20:42",
-   "sampling_windows": 191,
-   "previous_sample_at": "2026-11-29 15:36",
-   "latest_sample_at": "2026-11-29 20:42",
-   "tracked_topics": 8653,
-   "comparable_topics": 4263,
+   "updated_at": "2026-11-30 00:20",
+   "sampling_windows": 192,
+   "previous_sample_at": "2026-11-29 20:42",
+   "latest_sample_at": "2026-11-30 00:20",
+   "tracked_topics": 8593,
+   "comparable_topics": 4222,
    "coalesce_minutes": 30
   }
  }
