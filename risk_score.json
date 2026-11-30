@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T16:46:52+08:00",
-  "score": 40.0,
+  "generated_at": "2026-11-30T21:59:36+08:00",
+  "score": 39.2,
   "label": "balanced",
   "coverage": 100.0,
   "available_weight": 100,
@@ -19,10 +19,10 @@
       "evidence": "risk_on；上涨占比 96.5%"
     },
     "trend": {
-      "score": 73.0,
+      "score": 69.0,
       "weight": 20,
       "available": true,
-      "evidence": "MA60 below/falling；MACD bullish；RSI neutral"
+      "evidence": "MA60 below/falling；MACD bullish；RSI strong"
     },
     "leverage": {
       "score": 18.9,
@@ -40,14 +40,14 @@
       "score": 30.0,
       "weight": 10,
       "available": true,
-      "evidence": "regime=risk_on；指数均值 7.26% / 上涨占比 96.5%"
+      "evidence": "regime=risk_on；指数均值 2.74% / 上涨占比 96.5%"
     }
   },
   "drivers": [
     {
       "component": "trend",
-      "score": 73.0,
-      "evidence": "MA60 below/falling；MACD bullish；RSI neutral"
+      "score": 69.0,
+      "evidence": "MA60 below/falling；MACD bullish；RSI strong"
     },
     {
       "component": "overseas",

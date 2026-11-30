@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T16:46:52+08:00",
+  "generated_at": "2026-11-30T21:59:36+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
     "confirmed": 0,
-    "supported": 2,
+    "supported": 3,
     "contradicted": 0,
-    "conflicted": 3,
-    "emerging": 1,
-    "insufficient": 2,
+    "conflicted": 1,
+    "emerging": 0,
+    "insufficient": 9,
     "top_attention": [
       "600667",
-      "517380",
-      "002384",
+      "161226",
       "603986",
-      "161226"
+      "518880",
+      "001309"
     ]
   },
   "assets": {
@@ -28,15 +28,15 @@
       "as_of": "2026-11-30",
       "base_bias": "neutral",
       "matrix_direction": "bearish",
-      "composite_score": -20.5,
-      "coverage": 75.0,
-      "confluence": 66.8,
-      "available_layers": 4,
-      "opposing_weight_share": 13.3,
-      "evidence_state": "partial_confirmation",
-      "thesis_state": "emerging",
-      "attention_score": 70.5,
-      "research_focus": "出现新方向，但先等待事件或行业证据确认。",
+      "composite_score": -20.4,
+      "coverage": 50.0,
+      "confluence": 76.1,
+      "available_layers": 2,
+      "opposing_weight_share": 0.0,
+      "evidence_state": "insufficient",
+      "thesis_state": "no_directional_thesis",
+      "attention_score": 66.1,
+      "research_focus": "数据或证据覆盖不足，先补齐关键层。",
       "layers": {
         "event": {
           "available": false,
@@ -52,48 +52,40 @@
         },
         "relative_strength": {
           "available": true,
-          "score": -20.2,
+          "score": -20.9,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.078135；20日相对强弱 -0.123986。"
+          "evidence": "5日相对强弱 0.074203；20日相对强弱 -0.124114。"
         },
         "industry": {
-          "available": true,
-          "score": -76.0,
-          "confidence": "low",
-          "evidence": "半导体 涨跌-3.33%/净流-127.4亿",
-          "matches": [
-            "半导体"
-          ],
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。",
+          "matches": [],
           "configured_sectors": [
             "半导体"
           ],
           "mapping_mode": "explicit"
         },
         "market_context": {
-          "available": true,
-          "score": 60.7,
-          "confidence": "medium",
-          "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "市场广度或核心指数非 fresh；环境层暂不参与当前矩阵。"
         }
       },
       "contributors": {
-        "positive": [
-          {
-            "layer": "market_context",
-            "score": 60.7,
-            "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
-          }
-        ],
+        "positive": [],
         "negative": [
-          {
-            "layer": "industry",
-            "score": -76.0,
-            "evidence": "半导体 涨跌-3.33%/净流-127.4亿"
-          },
           {
             "layer": "technical",
             "score": -20.0,
             "evidence": "MA60 below/falling；MACD bullish；RSI 48.16 (neutral)；量能 expansion；20日结构 inside_range。"
+          },
+          {
+            "layer": "relative_strength",
+            "score": -20.9,
+            "evidence": "5日相对强弱 0.074203；20日相对强弱 -0.124114。"
           }
         ]
       },
@@ -105,10 +97,15 @@
         "存储价格下行",
         "库存恶化"
       ],
-      "excluded_layers": [],
-      "positive_direction_mass": 6.1,
-      "negative_direction_mass": 21.4,
-      "conflict_score": 44.1
+      "excluded_layers": [
+        {
+          "layer": "industry",
+          "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
+        }
+      ],
+      "positive_direction_mass": 0.0,
+      "negative_direction_mass": 10.2,
+      "conflict_score": 0.0
     },
     "001309": {
       "code": "001309",
@@ -119,15 +116,15 @@
       "as_of": "2026-11-30",
       "base_bias": "neutral",
       "matrix_direction": "neutral",
-      "composite_score": -17.7,
-      "coverage": 75.0,
-      "confluence": 26.5,
-      "available_layers": 4,
+      "composite_score": -19.4,
+      "coverage": 50.0,
+      "confluence": 29.2,
+      "available_layers": 2,
       "opposing_weight_share": 0.0,
-      "evidence_state": "noise_or_no_edge",
+      "evidence_state": "insufficient",
       "thesis_state": "no_directional_thesis",
-      "attention_score": 42.8,
-      "research_focus": "当前缺少足够方向性证据，维持低优先级观察。",
+      "attention_score": 62.9,
+      "research_focus": "数据或证据覆盖不足，先补齐关键层。",
       "layers": {
         "event": {
           "available": false,
@@ -143,19 +140,16 @@
         },
         "relative_strength": {
           "available": true,
-          "score": -17.7,
+          "score": -18.6,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.066942；20日相对强弱 -0.105728。"
+          "evidence": "5日相对强弱 0.063009；20日相对强弱 -0.105856。"
         },
         "industry": {
-          "available": true,
-          "score": -65.2,
-          "confidence": "medium",
-          "evidence": "半导体 涨跌-3.33%/净流-127.4亿；消费电子 涨跌-3.01%/净流-34.9亿",
-          "matches": [
-            "半导体",
-            "消费电子"
-          ],
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。",
+          "matches": [],
           "configured_sectors": [
             "半导体",
             "消费电子"
@@ -163,30 +157,24 @@
           "mapping_mode": "explicit"
         },
         "market_context": {
-          "available": true,
-          "score": 60.7,
-          "confidence": "medium",
-          "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "市场广度或核心指数非 fresh；环境层暂不参与当前矩阵。"
         }
       },
       "contributors": {
-        "positive": [
-          {
-            "layer": "market_context",
-            "score": 60.7,
-            "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
-          }
-        ],
+        "positive": [],
         "negative": [
-          {
-            "layer": "industry",
-            "score": -65.2,
-            "evidence": "半导体 涨跌-3.33%/净流-127.4亿；消费电子 涨跌-3.01%/净流-34.9亿"
-          },
           {
             "layer": "technical",
             "score": -20.0,
             "evidence": "MA60 below/falling；MACD bullish；RSI 48.59 (neutral)；量能 expansion；20日结构 inside_range。"
+          },
+          {
+            "layer": "relative_strength",
+            "score": -18.6,
+            "evidence": "5日相对强弱 0.063009；20日相对强弱 -0.105856。"
           }
         ]
       },
@@ -198,10 +186,15 @@
         "NAND跌价",
         "渠道库存上升"
       ],
-      "excluded_layers": [],
-      "positive_direction_mass": 6.1,
-      "negative_direction_mass": 19.3,
-      "conflict_score": 47.8
+      "excluded_layers": [
+        {
+          "layer": "industry",
+          "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
+        }
+      ],
+      "positive_direction_mass": 0.0,
+      "negative_direction_mass": 9.7,
+      "conflict_score": 0.0
     },
     "300308": {
       "code": "300308",
@@ -212,15 +205,15 @@
       "as_of": "2026-11-30",
       "base_bias": "neutral",
       "matrix_direction": "neutral",
-      "composite_score": -11.9,
-      "coverage": 75.0,
-      "confluence": 17.8,
-      "available_layers": 4,
+      "composite_score": -9.4,
+      "coverage": 50.0,
+      "confluence": 14.1,
+      "available_layers": 2,
       "opposing_weight_share": 0.0,
-      "evidence_state": "noise_or_no_edge",
+      "evidence_state": "insufficient",
       "thesis_state": "no_directional_thesis",
-      "attention_score": 40.2,
-      "research_focus": "当前缺少足够方向性证据，维持低优先级观察。",
+      "attention_score": 59.9,
+      "research_focus": "数据或证据覆盖不足，先补齐关键层。",
       "layers": {
         "event": {
           "available": false,
@@ -236,49 +229,37 @@
         },
         "relative_strength": {
           "available": true,
-          "score": 6.6,
+          "score": 6.5,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.239784；20日相对强弱 -0.056244。"
+          "evidence": "5日相对强弱 0.235852；20日相对强弱 -0.056372。"
         },
         "industry": {
-          "available": true,
-          "score": -68.7,
-          "confidence": "low",
-          "evidence": "通信设备 涨跌-3.31%/净流-92.3亿",
-          "matches": [
-            "通信设备"
-          ],
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。",
+          "matches": [],
           "configured_sectors": [
             "通信设备"
           ],
           "mapping_mode": "explicit"
         },
         "market_context": {
-          "available": true,
-          "score": 60.7,
-          "confidence": "medium",
-          "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "市场广度或核心指数非 fresh；环境层暂不参与当前矩阵。"
         }
       },
       "contributors": {
         "positive": [
           {
-            "layer": "market_context",
-            "score": 60.7,
-            "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
-          },
-          {
             "layer": "relative_strength",
-            "score": 6.6,
-            "evidence": "5日相对强弱 0.239784；20日相对强弱 -0.056244。"
+            "score": 6.5,
+            "evidence": "5日相对强弱 0.235852；20日相对强弱 -0.056372。"
           }
         ],
         "negative": [
-          {
-            "layer": "industry",
-            "score": -68.7,
-            "evidence": "通信设备 涨跌-3.31%/净流-92.3亿"
-          },
           {
             "layer": "technical",
             "score": -20.0,
@@ -294,10 +275,15 @@
         "AI资本开支下修",
         "客户延迟采购"
       ],
-      "excluded_layers": [],
-      "positive_direction_mass": 6.1,
-      "negative_direction_mass": 16.3,
-      "conflict_score": 54.3
+      "excluded_layers": [
+        {
+          "layer": "industry",
+          "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
+        }
+      ],
+      "positive_direction_mass": 0.0,
+      "negative_direction_mass": 6.0,
+      "conflict_score": 0.0
     },
     "002384": {
       "code": "002384",
@@ -308,15 +294,15 @@
       "as_of": "2026-11-30",
       "base_bias": "neutral",
       "matrix_direction": "neutral",
-      "composite_score": -12.7,
-      "coverage": 75.0,
-      "confluence": 19.1,
-      "available_layers": 4,
+      "composite_score": -12.0,
+      "coverage": 50.0,
+      "confluence": 18.1,
+      "available_layers": 2,
       "opposing_weight_share": 0.0,
-      "evidence_state": "conflict",
-      "thesis_state": "conflicted",
-      "attention_score": 88.1,
-      "research_focus": "正负证据正在相互抵消，优先识别哪一层先失效或被确认。",
+      "evidence_state": "insufficient",
+      "thesis_state": "no_directional_thesis",
+      "attention_score": 58.2,
+      "research_focus": "数据或证据覆盖不足，先补齐关键层。",
       "layers": {
         "event": {
           "available": false,
@@ -334,17 +320,14 @@
           "available": true,
           "score": -0.1,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.191949；20日相对强弱 -0.072127。"
+          "evidence": "5日相对强弱 0.188017；20日相对强弱 -0.072255。"
         },
         "industry": {
-          "available": true,
-          "score": -63.9,
-          "confidence": "medium",
-          "evidence": "元件 涨跌-6.29%/净流-113.4亿；消费电子 涨跌-3.01%/净流-34.9亿",
-          "matches": [
-            "元件",
-            "消费电子"
-          ],
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。",
+          "matches": [],
           "configured_sectors": [
             "元件",
             "消费电子"
@@ -352,30 +335,24 @@
           "mapping_mode": "explicit"
         },
         "market_context": {
-          "available": true,
-          "score": 60.7,
-          "confidence": "medium",
-          "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "市场广度或核心指数非 fresh；环境层暂不参与当前矩阵。"
         }
       },
       "contributors": {
-        "positive": [
-          {
-            "layer": "market_context",
-            "score": 60.7,
-            "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
-          }
-        ],
+        "positive": [],
         "negative": [
-          {
-            "layer": "industry",
-            "score": -63.9,
-            "evidence": "元件 涨跌-6.29%/净流-113.4亿；消费电子 涨跌-3.01%/净流-34.9亿"
-          },
           {
             "layer": "technical",
             "score": -20.0,
             "evidence": "MA60 below/falling；MACD bullish；RSI 47.85 (neutral)；量能 normal；20日结构 inside_range。"
+          },
+          {
+            "layer": "relative_strength",
+            "score": -0.1,
+            "evidence": "5日相对强弱 0.188017；20日相对强弱 -0.072255。"
           }
         ]
       },
@@ -387,10 +364,15 @@
         "终端需求下修",
         "价格竞争"
       ],
-      "excluded_layers": [],
-      "positive_direction_mass": 6.1,
-      "negative_direction_mass": 15.6,
-      "conflict_score": 56.1
+      "excluded_layers": [
+        {
+          "layer": "industry",
+          "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
+        }
+      ],
+      "positive_direction_mass": 0.0,
+      "negative_direction_mass": 6.0,
+      "conflict_score": 0.0
     },
     "600667": {
       "code": "600667",
@@ -401,15 +383,15 @@
       "as_of": "2026-11-30",
       "base_bias": "bullish",
       "matrix_direction": "neutral",
-      "composite_score": -9.7,
-      "coverage": 75.0,
-      "confluence": 14.5,
-      "available_layers": 4,
+      "composite_score": -4.1,
+      "coverage": 50.0,
+      "confluence": 6.2,
+      "available_layers": 2,
       "opposing_weight_share": 0.0,
-      "evidence_state": "conflict",
-      "thesis_state": "conflicted",
-      "attention_score": 88.6,
-      "research_focus": "正负证据正在相互抵消，优先识别哪一层先失效或被确认。",
+      "evidence_state": "insufficient",
+      "thesis_state": "under_test",
+      "attention_score": 70.4,
+      "research_focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。",
       "layers": {
         "event": {
           "available": false,
@@ -425,49 +407,37 @@
         },
         "relative_strength": {
           "available": true,
-          "score": 20.3,
+          "score": 19.7,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.084436；20日相对强弱 -0.020013。"
+          "evidence": "5日相对强弱 0.080504；20日相对强弱 -0.020141。"
         },
         "industry": {
-          "available": true,
-          "score": -76.0,
-          "confidence": "low",
-          "evidence": "半导体 涨跌-3.33%/净流-127.4亿",
-          "matches": [
-            "半导体"
-          ],
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。",
+          "matches": [],
           "configured_sectors": [
             "半导体"
           ],
           "mapping_mode": "explicit"
         },
         "market_context": {
-          "available": true,
-          "score": 60.7,
-          "confidence": "medium",
-          "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "市场广度或核心指数非 fresh；环境层暂不参与当前矩阵。"
         }
       },
       "contributors": {
         "positive": [
           {
-            "layer": "market_context",
-            "score": 60.7,
-            "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
-          },
-          {
             "layer": "relative_strength",
-            "score": 20.3,
-            "evidence": "5日相对强弱 0.084436；20日相对强弱 -0.020013。"
+            "score": 19.7,
+            "evidence": "5日相对强弱 0.080504；20日相对强弱 -0.020141。"
           }
         ],
         "negative": [
-          {
-            "layer": "industry",
-            "score": -76.0,
-            "evidence": "半导体 涨跌-3.33%/净流-127.4亿"
-          },
           {
             "layer": "technical",
             "score": -20.0,
@@ -483,10 +453,15 @@
         "资本开支延迟",
         "项目回款承压"
       ],
-      "excluded_layers": [],
-      "positive_direction_mass": 10.1,
-      "negative_direction_mass": 17.4,
-      "conflict_score": 73.6
+      "excluded_layers": [
+        {
+          "layer": "industry",
+          "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
+        }
+      ],
+      "positive_direction_mass": 3.9,
+      "negative_direction_mass": 6.0,
+      "conflict_score": 79.3
     },
     "000636": {
       "code": "000636",
@@ -497,15 +472,15 @@
       "as_of": "2026-11-30",
       "base_bias": "neutral",
       "matrix_direction": "neutral",
-      "composite_score": -11.9,
-      "coverage": 75.0,
-      "confluence": 17.9,
-      "available_layers": 4,
+      "composite_score": -8.3,
+      "coverage": 50.0,
+      "confluence": 12.4,
+      "available_layers": 2,
       "opposing_weight_share": 0.0,
-      "evidence_state": "noise_or_no_edge",
+      "evidence_state": "insufficient",
       "thesis_state": "no_directional_thesis",
-      "attention_score": 38.2,
-      "research_focus": "当前缺少足够方向性证据，维持低优先级观察。",
+      "attention_score": 57.8,
+      "research_focus": "数据或证据覆盖不足，先补齐关键层。",
       "layers": {
         "event": {
           "available": false,
@@ -521,49 +496,37 @@
         },
         "relative_strength": {
           "available": true,
-          "score": 9.9,
+          "score": 9.3,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.078684；20日相对强弱 -0.038801。"
+          "evidence": "5日相对强弱 0.074751；20日相对强弱 -0.038929。"
         },
         "industry": {
-          "available": true,
-          "score": -73.2,
-          "confidence": "low",
-          "evidence": "元件 涨跌-6.29%/净流-113.4亿",
-          "matches": [
-            "元件"
-          ],
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。",
+          "matches": [],
           "configured_sectors": [
             "元件"
           ],
           "mapping_mode": "explicit"
         },
         "market_context": {
-          "available": true,
-          "score": 60.7,
-          "confidence": "medium",
-          "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "市场广度或核心指数非 fresh；环境层暂不参与当前矩阵。"
         }
       },
       "contributors": {
         "positive": [
           {
-            "layer": "market_context",
-            "score": 60.7,
-            "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
-          },
-          {
             "layer": "relative_strength",
-            "score": 9.9,
-            "evidence": "5日相对强弱 0.078684；20日相对强弱 -0.038801。"
+            "score": 9.3,
+            "evidence": "5日相对强弱 0.074751；20日相对强弱 -0.038929。"
           }
         ],
         "negative": [
-          {
-            "layer": "industry",
-            "score": -73.2,
-            "evidence": "元件 涨跌-6.29%/净流-113.4亿"
-          },
           {
             "layer": "technical",
             "score": -20.0,
@@ -579,10 +542,15 @@
         "价格下跌",
         "库存去化不及预期"
       ],
-      "excluded_layers": [],
-      "positive_direction_mass": 6.1,
-      "negative_direction_mass": 17.0,
-      "conflict_score": 52.7
+      "excluded_layers": [
+        {
+          "layer": "industry",
+          "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
+        }
+      ],
+      "positive_direction_mass": 0.0,
+      "negative_direction_mass": 6.0,
+      "conflict_score": 0.0
     },
     "161226": {
       "code": "161226",
@@ -590,17 +558,17 @@
       "group": "贵金属对冲",
       "role": "高波动商品仓观察",
       "priority": 5,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -73.7,
+      "composite_score": -44.5,
       "coverage": 50.0,
-      "confluence": 92.1,
+      "confluence": 83.3,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 67.1,
+      "attention_score": 66.6,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -611,15 +579,15 @@
         },
         "technical": {
           "available": true,
-          "score": -82.0,
+          "score": -34.0,
           "confidence": "high",
-          "evidence": "MA60 below/falling；MACD bearish；RSI 33.88 (weak)；量能 expansion；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bullish；RSI 35.95 (weak)；量能 normal；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": -61.3,
+          "score": -60.2,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.011196；20日相对强弱 -0.148183。"
+          "evidence": "5日相对强弱 -0.019427；20日相对强弱 -0.119063。"
         },
         "industry": {
           "available": false,
@@ -640,14 +608,14 @@
         "positive": [],
         "negative": [
           {
-            "layer": "technical",
-            "score": -82.0,
-            "evidence": "MA60 below/falling；MACD bearish；RSI 33.88 (weak)；量能 expansion；20日结构 inside_range。"
+            "layer": "relative_strength",
+            "score": -60.2,
+            "evidence": "5日相对强弱 -0.019427；20日相对强弱 -0.119063。"
           },
           {
-            "layer": "relative_strength",
-            "score": -61.3,
-            "evidence": "5日相对强弱 -0.011196；20日相对强弱 -0.148183。"
+            "layer": "technical",
+            "score": -34.0,
+            "evidence": "MA60 below/falling；MACD bullish；RSI 35.95 (weak)；量能 normal；20日结构 inside_range。"
           }
         ]
       },
@@ -661,7 +629,7 @@
       ],
       "excluded_layers": [],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 36.9,
+      "negative_direction_mass": 22.2,
       "conflict_score": 0.0
     },
     "518880": {
@@ -670,12 +638,12 @@
       "group": "贵金属对冲",
       "role": "低波动避险映射",
       "priority": 3,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -70.9,
+      "composite_score": -72.4,
       "coverage": 50.0,
-      "confluence": 91.3,
+      "confluence": 91.7,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -693,13 +661,13 @@
           "available": true,
           "score": -82.0,
           "confidence": "high",
-          "evidence": "MA60 below/falling；MACD bearish；RSI 36.4 (weak)；量能 expansion；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bearish；RSI 36.44 (weak)；量能 normal；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": -54.3,
+          "score": -58.0,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.014004；20日相对强弱 -0.106918。"
+          "evidence": "5日相对强弱 -0.033552；20日相对强弱 -0.086829。"
         },
         "industry": {
           "available": false,
@@ -722,12 +690,12 @@
           {
             "layer": "technical",
             "score": -82.0,
-            "evidence": "MA60 below/falling；MACD bearish；RSI 36.4 (weak)；量能 expansion；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bearish；RSI 36.44 (weak)；量能 normal；20日结构 inside_range。"
           },
           {
             "layer": "relative_strength",
-            "score": -54.3,
-            "evidence": "5日相对强弱 -0.014004；20日相对强弱 -0.106918。"
+            "score": -58.0,
+            "evidence": "5日相对强弱 -0.033552；20日相对强弱 -0.086829。"
           }
         ]
       },
@@ -741,7 +709,7 @@
       ],
       "excluded_layers": [],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 35.5,
+      "negative_direction_mass": 36.2,
       "conflict_score": 0.0
     },
     "517380": {
@@ -750,18 +718,18 @@
       "group": "医疗成长",
       "role": "创新药分散配置",
       "priority": 3,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "base_bias": "bullish",
-      "matrix_direction": "neutral",
-      "composite_score": 11.8,
-      "coverage": 60.0,
-      "confluence": 17.6,
-      "available_layers": 3,
+      "matrix_direction": "bullish",
+      "composite_score": 36.6,
+      "coverage": 50.0,
+      "confluence": 81.0,
+      "available_layers": 2,
       "opposing_weight_share": 0.0,
-      "evidence_state": "conflict",
-      "thesis_state": "conflicted",
-      "attention_score": 88.5,
-      "research_focus": "正负证据正在相互抵消，优先识别哪一层先失效或被确认。",
+      "evidence_state": "insufficient",
+      "thesis_state": "supported",
+      "attention_score": 62.4,
+      "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
           "available": false,
@@ -771,15 +739,15 @@
         },
         "technical": {
           "available": true,
-          "score": -24.0,
+          "score": 38.0,
           "confidence": "high",
-          "evidence": "MA60 above/falling；MACD bearish；RSI 54.93 (neutral)；量能 normal；20日结构 inside_range。"
+          "evidence": "MA60 above/falling；MACD bullish；RSI 56.72 (strong)；量能 expansion；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 40.9,
+          "score": 34.4,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.058156；20日相对强弱 0.027581。"
+          "evidence": "5日相对强弱 0.022964；20日相对强弱 0.041419。"
         },
         "industry": {
           "available": false,
@@ -794,32 +762,26 @@
           "mapping_mode": "explicit"
         },
         "market_context": {
-          "available": true,
-          "score": 60.7,
-          "confidence": "medium",
-          "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
+          "available": false,
+          "score": null,
+          "confidence": "none",
+          "evidence": "市场广度或核心指数非 fresh；环境层暂不参与当前矩阵。"
         }
       },
       "contributors": {
         "positive": [
           {
-            "layer": "relative_strength",
-            "score": 40.9,
-            "evidence": "5日相对强弱 0.058156；20日相对强弱 0.027581。"
+            "layer": "technical",
+            "score": 38.0,
+            "evidence": "MA60 above/falling；MACD bullish；RSI 56.72 (strong)；量能 expansion；20日结构 inside_range。"
           },
           {
-            "layer": "market_context",
-            "score": 60.7,
-            "evidence": "regime=risk_on；上涨占比=0.9649；风险温度=40.0。"
+            "layer": "relative_strength",
+            "score": 34.4,
+            "evidence": "5日相对强弱 0.022964；20日相对强弱 0.041419。"
           }
         ],
-        "negative": [
-          {
-            "layer": "technical",
-            "score": -24.0,
-            "evidence": "MA60 above/falling；MACD bearish；RSI 54.93 (neutral)；量能 normal；20日结构 inside_range。"
-          }
-        ]
+        "negative": []
       },
       "confirmation": [
         "A股与港股创新药板块形成联动",
@@ -830,23 +792,108 @@
         "监管或支付政策收紧"
       ],
       "excluded_layers": [],
-      "positive_direction_mass": 14.2,
-      "negative_direction_mass": 7.2,
-      "conflict_score": 67.1
+      "positive_direction_mass": 18.3,
+      "negative_direction_mass": 0.0,
+      "conflict_score": 0.0
     }
   },
   "ranking": [
     "600667",
-    "517380",
-    "002384",
-    "603986",
     "161226",
+    "603986",
     "518880",
     "001309",
+    "517380",
     "300308",
+    "002384",
     "000636"
   ],
-  "state_changes": [],
+  "state_changes": [
+    {
+      "code": "603986",
+      "name": "兆易创新",
+      "field": "evidence_state",
+      "from": "partial_confirmation",
+      "to": "insufficient"
+    },
+    {
+      "code": "603986",
+      "name": "兆易创新",
+      "field": "thesis_state",
+      "from": "emerging",
+      "to": "no_directional_thesis"
+    },
+    {
+      "code": "001309",
+      "name": "德明利",
+      "field": "evidence_state",
+      "from": "noise_or_no_edge",
+      "to": "insufficient"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "field": "evidence_state",
+      "from": "noise_or_no_edge",
+      "to": "insufficient"
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "field": "evidence_state",
+      "from": "conflict",
+      "to": "insufficient"
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "field": "thesis_state",
+      "from": "conflicted",
+      "to": "no_directional_thesis"
+    },
+    {
+      "code": "600667",
+      "name": "太极实业",
+      "field": "evidence_state",
+      "from": "conflict",
+      "to": "insufficient"
+    },
+    {
+      "code": "600667",
+      "name": "太极实业",
+      "field": "thesis_state",
+      "from": "conflicted",
+      "to": "under_test"
+    },
+    {
+      "code": "000636",
+      "name": "风华高科",
+      "field": "evidence_state",
+      "from": "noise_or_no_edge",
+      "to": "insufficient"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "matrix_direction",
+      "from": "neutral",
+      "to": "bullish"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "evidence_state",
+      "from": "conflict",
+      "to": "insufficient"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "thesis_state",
+      "from": "conflicted",
+      "to": "supported"
+    }
+  ],
   "methodology": {
     "weights": {
       "event": 25,
@@ -874,11 +921,7 @@
       "configured_sectors": [
         "半导体"
       ],
-      "before_matches": [
-        "半导体",
-        "元件",
-        "消费电子"
-      ],
+      "before_matches": [],
       "after_matches": [
         "半导体"
       ]
@@ -890,11 +933,7 @@
         "半导体",
         "消费电子"
       ],
-      "before_matches": [
-        "半导体",
-        "元件",
-        "消费电子"
-      ],
+      "before_matches": [],
       "after_matches": [
         "半导体",
         "消费电子"
@@ -906,13 +945,7 @@
       "configured_sectors": [
         "通信设备"
       ],
-      "before_matches": [
-        "通信设备",
-        "通信服务",
-        "半导体",
-        "消费电子",
-        "元件"
-      ],
+      "before_matches": [],
       "after_matches": [
         "通信设备"
       ]
@@ -924,14 +957,7 @@
         "元件",
         "消费电子"
       ],
-      "before_matches": [
-        "消费电子",
-        "元件",
-        "汽车零部件",
-        "通信设备",
-        "通信服务",
-        "半导体"
-      ],
+      "before_matches": [],
       "after_matches": [
         "元件",
         "消费电子"
@@ -943,10 +969,7 @@
       "configured_sectors": [
         "半导体"
       ],
-      "before_matches": [
-        "半导体",
-        "元件"
-      ],
+      "before_matches": [],
       "after_matches": [
         "半导体"
       ]
@@ -957,12 +980,7 @@
       "configured_sectors": [
         "元件"
       ],
-      "before_matches": [
-        "消费电子",
-        "元件",
-        "汽车零部件",
-        "半导体"
-      ],
+      "before_matches": [],
       "after_matches": [
         "元件"
       ]
