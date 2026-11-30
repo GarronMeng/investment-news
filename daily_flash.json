@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T22:39:32+08:00",
+  "generated_at": "2026-12-01T00:58:08+08:00",
   "timezone": "Asia/Shanghai",
   "title": "Daily Flash · 每日投资驾驶舱",
   "core_conclusion": "A股状态为 Risk-on，上涨家数占比 96.5%，风险温度 39/100（balanced）。沪深300 PE-TTM 13.14；10年分位 49.1%；强势：半导体设备、半导体材料、集成电路制造；弱势：水产养殖、国有大型银行Ⅲ、电信运营商。研究复核优先关注 太极实业、国投白银LOF、兆易创新；该排序代表证据变化与复核优先级，不代表交易优先级。资金/期指：融资余额20986亿元，5日-3.98%；南向成交净买额+53.0亿元。 主线财报已确认披露 21/21 个研究样本。",
@@ -365,10 +365,10 @@
       "symbol": "^GSPC",
       "group": "美股",
       "unit": "index",
-      "value": 7337.3501,
-      "raw_value": 7337.3501,
+      "value": 7333.71,
+      "raw_value": 7333.71,
       "previous_close": 7297.4902,
-      "change_pct": 0.55,
+      "change_pct": 0.5,
       "as_of": "2026-11-30T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -379,8 +379,8 @@
       "symbol": "^IXIC",
       "group": "美股",
       "unit": "index",
-      "value": 24370.4316,
-      "raw_value": 24370.4316,
+      "value": 24370.6895,
+      "raw_value": 24370.6895,
       "previous_close": 24129.5,
       "change_pct": 1.0,
       "as_of": "2026-11-30T22:30:00+08:00",
@@ -393,10 +393,10 @@
       "symbol": "^SOX",
       "group": "美股",
       "unit": "index",
-      "value": 9427.2812,
-      "raw_value": 9427.2812,
+      "value": 9495.7578,
+      "raw_value": 9495.7578,
       "previous_close": 9186.71,
-      "change_pct": 2.62,
+      "change_pct": 3.36,
       "as_of": "2026-11-30T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -407,11 +407,11 @@
       "symbol": "^HSI",
       "group": "港股",
       "unit": "index",
-      "value": 22902.4297,
-      "raw_value": 22902.4297,
-      "previous_close": 22694.7695,
-      "change_pct": 0.92,
-      "as_of": "2026-11-30T09:30:00+08:00",
+      "value": 22694.7695,
+      "raw_value": 22694.7695,
+      "previous_close": 22226.8809,
+      "change_pct": 2.11,
+      "as_of": "2026-11-27T09:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -421,11 +421,11 @@
       "symbol": "^N225",
       "group": "亚洲",
       "unit": "index",
-      "value": 60070.75,
-      "raw_value": 60070.75,
-      "previous_close": 58711.1094,
-      "change_pct": 2.32,
-      "as_of": "2026-11-30T08:00:00+08:00",
+      "value": 58711.1094,
+      "raw_value": 58711.1094,
+      "previous_close": 57499.1602,
+      "change_pct": 2.11,
+      "as_of": "2026-11-27T08:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -435,11 +435,11 @@
       "symbol": "^KS11",
       "group": "亚洲",
       "unit": "index",
-      "value": 5221.1699,
-      "raw_value": 5221.1699,
-      "previous_close": 4915.6802,
-      "change_pct": 6.21,
-      "as_of": "2026-11-30T08:00:00+08:00",
+      "value": 4915.6802,
+      "raw_value": 4915.6802,
+      "previous_close": 4711.21,
+      "change_pct": 4.34,
+      "as_of": "2026-11-27T08:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -449,10 +449,10 @@
       "symbol": "^VIX",
       "group": "风险",
       "unit": "index",
-      "value": 23.66,
-      "raw_value": 23.66,
+      "value": 22.97,
+      "raw_value": 22.97,
       "previous_close": 23.81,
-      "change_pct": -0.63,
+      "change_pct": -3.53,
       "as_of": "2026-11-30T16:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -463,10 +463,10 @@
       "symbol": "^TNX",
       "group": "利率",
       "unit": "yield",
-      "value": 4.944,
-      "raw_value": 4.944,
+      "value": 4.976,
+      "raw_value": 4.976,
       "previous_close": 4.936,
-      "change_pct": 0.16,
+      "change_pct": 0.81,
       "as_of": "2026-11-30T21:20:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -477,10 +477,10 @@
       "symbol": "DX-Y.NYB",
       "group": "汇率",
       "unit": "index",
-      "value": 104.451,
-      "raw_value": 104.451,
+      "value": 104.576,
+      "raw_value": 104.576,
       "previous_close": 104.01,
-      "change_pct": 0.42,
+      "change_pct": 0.54,
       "as_of": "2026-11-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -491,11 +491,11 @@
       "symbol": "CNH=X",
       "group": "汇率",
       "unit": "fx",
-      "value": 6.6544,
-      "raw_value": 6.6544,
+      "value": 6.6533,
+      "raw_value": 6.6533,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-11-30T22:38:19+08:00",
+      "as_of": "2026-12-01T00:58:01+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -505,10 +505,10 @@
       "symbol": "GC=F",
       "group": "商品",
       "unit": "usd",
-      "value": 3640.1001,
-      "raw_value": 3640.1001,
+      "value": 3652.3999,
+      "raw_value": 3652.3999,
       "previous_close": 3639.6001,
-      "change_pct": 0.01,
+      "change_pct": 0.35,
       "as_of": "2026-11-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -519,10 +519,10 @@
       "symbol": "SI=F",
       "group": "商品",
       "unit": "usd",
-      "value": 43.02,
-      "raw_value": 43.02,
+      "value": 43.135,
+      "raw_value": 43.135,
       "previous_close": 43.167,
-      "change_pct": -0.34,
+      "change_pct": -0.07,
       "as_of": "2026-11-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -533,10 +533,10 @@
       "symbol": "CL=F",
       "group": "商品",
       "unit": "usd",
-      "value": 84.76,
-      "raw_value": 84.76,
+      "value": 83.93,
+      "raw_value": 83.93,
       "previous_close": 83.08,
-      "change_pct": 2.02,
+      "change_pct": 1.02,
       "as_of": "2026-11-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -547,10 +547,10 @@
       "symbol": "BZ=F",
       "group": "商品",
       "unit": "usd",
-      "value": 89.54,
-      "raw_value": 89.54,
+      "value": 88.96,
+      "raw_value": 88.96,
       "previous_close": 95.44,
-      "change_pct": -6.18,
+      "change_pct": -6.79,
       "as_of": "2026-11-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -629,21 +629,21 @@
     },
     {
       "name": "美股隔夜",
-      "score": 27.8,
+      "score": 32.4,
       "label": "偏多",
       "weight": 4,
       "evidence": "标普/纳指/费半平均涨跌"
     },
     {
       "name": "美债 / 美元",
-      "score": -5.4,
+      "score": -11.5,
       "label": "中性",
       "weight": 5,
       "evidence": "收益率与美元上行对长久期风险资产偏压制"
     },
     {
       "name": "商品避险",
-      "score": -16.8,
+      "score": -20.6,
       "label": "偏空",
       "weight": 3,
       "evidence": "黄金/白银/原油组合变化"
@@ -861,17 +861,17 @@
     }
   ],
   "sources": {
-    "market_state": "2026-11-30T21:58:35+08:00",
+    "market_state": "2026-12-01T00:57:19+08:00",
     "risk": "2026-11-30T22:37:37+08:00",
     "valuation": "2026-11-30T22:37:37+08:00",
     "decision_matrix": "2026-11-30T22:37:37+08:00",
-    "global_markets": "2026-11-30T22:38:20+08:00",
-    "catalysts": "2026-11-30T22:38:50+08:00",
+    "global_markets": "2026-12-01T00:58:01+08:00",
+    "catalysts": "2026-12-01T00:58:05+08:00",
     "ai_signals": "2026-08-26 13:33",
     "sentiment": "2026-11-30T16:07:19+08:00",
-    "market_extras": "2026-11-30T22:38:20+08:00",
-    "macro_calendar": "2026-11-30T22:38:50+08:00",
-    "theme_earnings": "2026-11-30T22:39:32+08:00"
+    "market_extras": "2026-12-01T00:58:02+08:00",
+    "macro_calendar": "2026-12-01T00:58:06+08:00",
+    "theme_earnings": "2026-12-01T00:58:08+08:00"
   },
   "boundary": "Daily Flash用于信息压缩、研究排序与条件验证；缺失数据保持缺失，不生成无条件买卖、仓位或止损指令。",
   "integrity": {
@@ -918,7 +918,8 @@
           "earnings_signal": "strong_growth",
           "industry": "半导体",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "001309",
@@ -934,7 +935,8 @@
           "earnings_signal": "strong_growth",
           "industry": "半导体",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "301308",
@@ -950,7 +952,8 @@
           "earnings_signal": "strong_growth",
           "industry": "半导体",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "688525",
@@ -966,7 +969,8 @@
           "earnings_signal": "strong_growth",
           "industry": "半导体",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "688008",
@@ -982,7 +986,8 @@
           "earnings_signal": "strong_growth",
           "industry": "半导体",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         }
       ]
     },
@@ -1014,7 +1019,8 @@
           "earnings_signal": "strong_growth",
           "industry": "通信设备",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "300502",
@@ -1030,7 +1036,8 @@
           "earnings_signal": "strong_growth",
           "industry": "通信设备",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "300394",
@@ -1046,7 +1053,8 @@
           "earnings_signal": "strong_growth",
           "industry": "通信设备",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         }
       ]
     },
@@ -1078,7 +1086,8 @@
           "earnings_signal": "strong_growth",
           "industry": "元件",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "002463",
@@ -1094,7 +1103,8 @@
           "earnings_signal": "strong_growth",
           "industry": "元件",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "002916",
@@ -1110,7 +1120,8 @@
           "earnings_signal": "strong_growth",
           "industry": "元件",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "600183",
@@ -1126,7 +1137,8 @@
           "earnings_signal": "strong_growth",
           "industry": "元件",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         }
       ]
     },
@@ -1158,7 +1170,8 @@
           "earnings_signal": "weak_growth",
           "industry": "工程咨询服务Ⅱ",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "600584",
@@ -1174,7 +1187,8 @@
           "earnings_signal": "positive_growth",
           "industry": "半导体",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "002156",
@@ -1190,7 +1204,8 @@
           "earnings_signal": "strong_growth",
           "industry": "半导体",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         }
       ]
     },
@@ -1222,7 +1237,8 @@
           "earnings_signal": "strong_growth",
           "industry": "元件",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "300408",
@@ -1238,7 +1254,8 @@
           "earnings_signal": "strong_growth",
           "industry": "元件",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "002138",
@@ -1254,7 +1271,8 @@
           "earnings_signal": "positive_growth",
           "industry": "元件",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         }
       ]
     },
@@ -1286,7 +1304,8 @@
           "earnings_signal": "positive_growth",
           "industry": "化学制药",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "688235",
@@ -1302,7 +1321,8 @@
           "earnings_signal": "strong_growth",
           "industry": "化学制药",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         },
         {
           "code": "688506",
@@ -1318,7 +1338,8 @@
           "earnings_signal": "mixed",
           "industry": "生物制品",
           "source": "东方财富 via AKShare + 公告确认",
-          "reason": null
+          "reason": null,
+          "data_status": "stale"
         }
       ]
     }
@@ -1337,7 +1358,7 @@
       "horizon_days": 10
     },
     "theme_earnings": {
-      "status": "fresh",
+      "status": "stale",
       "reported": 21,
       "companies": 21
     }
