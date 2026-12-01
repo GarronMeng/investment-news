@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T23:59:43+08:00",
-  "source_generated_at": "2026-12-01T23:59:43+08:00",
+  "generated_at": "2026-12-02T06:00:04+08:00",
+  "source_generated_at": "2026-12-02T06:00:04+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -86,8 +86,8 @@
         "cross_age": 2
       },
       "volume": {
-        "ratio20": 1.363,
-        "state": "expansion"
+        "ratio20": 1.349,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -146,7 +146,7 @@
         "cross_age": 15
       },
       "volume": {
-        "ratio20": 1.118,
+        "ratio20": 1.111,
         "state": "normal"
       },
       "breakout_20d": "inside_range",
@@ -206,7 +206,7 @@
         "cross_age": 15
       },
       "volume": {
-        "ratio20": 2.518,
+        "ratio20": 2.494,
         "state": "expansion"
       },
       "breakout_20d": "inside_range",
@@ -306,32 +306,11 @@
   },
   "state_changes": [
     {
-      "code": "600667",
-      "name": "太极实业",
+      "code": "001309",
+      "name": "德明利",
       "field": "volume",
       "from": "expansion",
       "to": "normal"
-    },
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "ma60_direction",
-      "from": "falling",
-      "to": "flat"
-    },
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "rsi_zone",
-      "from": "strong",
-      "to": "neutral"
-    },
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "volume",
-      "from": "expansion",
-      "to": "contraction"
     }
   ],
   "methodology": {
