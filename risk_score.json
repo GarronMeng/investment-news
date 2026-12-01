@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T22:37:37+08:00",
-  "score": 39.2,
+  "generated_at": "2026-12-01T23:59:44+08:00",
+  "score": 38.1,
   "label": "balanced",
   "coverage": 100.0,
   "available_weight": 100,
@@ -19,10 +19,10 @@
       "evidence": "risk_on；上涨占比 96.5%"
     },
     "trend": {
-      "score": 69.0,
+      "score": 73.0,
       "weight": 20,
       "available": true,
-      "evidence": "MA60 below/falling；MACD bullish；RSI strong"
+      "evidence": "MA60 below/falling；MACD bullish；RSI neutral"
     },
     "leverage": {
       "score": 18.9,
@@ -31,10 +31,10 @@
       "evidence": "两融20日Z -1.73"
     },
     "overseas": {
-      "score": 49.3,
+      "score": 30.3,
       "weight": 10,
       "available": true,
-      "evidence": "VIX 23.81；20日分位 50.0%"
+      "evidence": "VIX 19.82；20日分位 30.0%"
     },
     "concentration": {
       "score": 30.0,
@@ -46,18 +46,18 @@
   "drivers": [
     {
       "component": "trend",
-      "score": 69.0,
-      "evidence": "MA60 below/falling；MACD bullish；RSI strong"
-    },
-    {
-      "component": "overseas",
-      "score": 49.3,
-      "evidence": "VIX 23.81；20日分位 50.0%"
+      "score": 73.0,
+      "evidence": "MA60 below/falling；MACD bullish；RSI neutral"
     },
     {
       "component": "valuation",
       "score": 49.1,
       "evidence": "沪深300滚动PE十年分位 49.1%"
+    },
+    {
+      "component": "overseas",
+      "score": 30.3,
+      "evidence": "VIX 19.82；20日分位 30.0%"
     }
   ],
   "state_changes": [],
