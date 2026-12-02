@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T12:26:18+08:00",
+  "generated_at": "2026-12-02T12:36:27+08:00",
   "source": {
-    "data_generated_at": "2026-12-02 05:59",
+    "data_generated_at": "2026-12-02 12:35",
     "ai_generated_at": "2026-08-26 13:33",
     "ai_source_generated_at": "2026-08-26 12:26",
-    "features_generated_at": "2026-12-02T12:26:17+08:00",
+    "features_generated_at": "2026-12-02T12:36:26+08:00",
     "fresh_ai": false
   },
   "decisions": [
@@ -156,7 +156,7 @@
     {
       "asset": "161226",
       "name": "国投白银LOF",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-01",
       "bias": "bearish",
       "status": "market_watch",
       "event_score": 50.0,
@@ -166,7 +166,7 @@
       "evidence_mode": "market_only",
       "event_count": 0,
       "trend_state": "bearish",
-      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.180275",
+      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.108953",
       "confirmation": [
         "同时核对基金净值、场内价格和溢价率",
         "银价上涨时场内溢价未继续扩大"

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T12:26:18+08:00",
+  "generated_at": "2026-12-02T12:36:27+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -559,12 +559,12 @@
       "group": "贵金属对冲",
       "role": "高波动商品仓观察",
       "priority": 5,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-01",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -41.4,
+      "composite_score": -42.3,
       "coverage": 50.0,
-      "confluence": 82.4,
+      "confluence": 82.7,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -581,14 +581,14 @@
         "technical": {
           "available": true,
           "score": -34.0,
-          "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 32.58 (weak)；量能 contraction；20日结构 inside_range。"
+          "confidence": "high",
+          "evidence": "MA60 below/falling；MACD bullish；RSI 34.4 (weak)；量能 normal；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": -52.5,
+          "score": -54.7,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.010941；20日相对强弱 -0.180275。"
+          "evidence": "5日相对强弱 -0.01381；20日相对强弱 -0.108953。"
         },
         "industry": {
           "available": false,
@@ -610,13 +610,13 @@
         "negative": [
           {
             "layer": "relative_strength",
-            "score": -52.5,
-            "evidence": "5日相对强弱 0.010941；20日相对强弱 -0.180275。"
+            "score": -54.7,
+            "evidence": "5日相对强弱 -0.01381；20日相对强弱 -0.108953。"
           },
           {
             "layer": "technical",
             "score": -34.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 32.58 (weak)；量能 contraction；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 34.4 (weak)；量能 normal；20日结构 inside_range。"
           }
         ]
       },
@@ -630,7 +630,7 @@
       ],
       "excluded_layers": [],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 20.7,
+      "negative_direction_mass": 21.1,
       "conflict_score": 0.0
     },
     "518880": {
@@ -809,50 +809,7 @@
     "002384",
     "600667"
   ],
-  "state_changes": [
-    {
-      "code": "001309",
-      "name": "德明利",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "no_directional_thesis"
-    },
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "no_directional_thesis"
-    },
-    {
-      "code": "002384",
-      "name": "东山精密",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "no_directional_thesis"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "no_directional_thesis"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "matrix_direction",
-      "from": "bullish",
-      "to": "neutral"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "thesis_state",
-      "from": "supported",
-      "to": "under_test"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,

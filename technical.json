@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T12:26:17+08:00",
-  "source_generated_at": "2026-12-02T12:26:17+08:00",
+  "generated_at": "2026-12-02T12:36:26+08:00",
+  "source_generated_at": "2026-12-02T12:36:26+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -216,28 +216,28 @@
     "161226": {
       "code": "161226",
       "name": "国投白银LOF",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-01",
       "source_status": "fresh",
       "observations": 140,
-      "close": 1.26,
+      "close": 1.284,
       "ma60": {
-        "value": 1.6421,
+        "value": 1.6541,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.007225
+        "slope_pct": -0.007004
       },
-      "rsi14": 32.58,
+      "rsi14": 34.4,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -0.09456,
-        "dea": -0.10043,
-        "hist": 0.01175,
+        "dif": -0.09744,
+        "dea": -0.1019,
+        "hist": 0.00891,
         "state": "bullish",
-        "cross_age": 2
+        "cross_age": 1
       },
       "volume": {
-        "ratio20": 0.553,
-        "state": "contraction"
+        "ratio20": 0.969,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -306,81 +306,11 @@
   },
   "state_changes": [
     {
-      "code": "603986",
-      "name": "兆易创新",
-      "field": "volume",
-      "from": "expansion",
-      "to": "contraction"
-    },
-    {
-      "code": "603986",
-      "name": "兆易创新",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
-      "code": "001309",
-      "name": "德明利",
-      "field": "volume",
-      "from": "normal",
-      "to": "contraction"
-    },
-    {
-      "code": "001309",
-      "name": "德明利",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "field": "volume",
-      "from": "normal",
-      "to": "contraction"
-    },
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
-      "code": "002384",
-      "name": "东山精密",
-      "field": "volume",
-      "from": "normal",
-      "to": "contraction"
-    },
-    {
-      "code": "002384",
-      "name": "东山精密",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "volume",
-      "from": "normal",
-      "to": "contraction"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
       "code": "161226",
       "name": "国投白银LOF",
       "field": "volume",
-      "from": "normal",
-      "to": "contraction"
+      "from": "contraction",
+      "to": "normal"
     }
   ],
   "methodology": {
