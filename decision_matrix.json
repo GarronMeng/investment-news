@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T17:00:21+08:00",
+  "generated_at": "2026-12-03T17:08:26+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -810,15 +810,7 @@
     "300308",
     "600667"
   ],
-  "state_changes": [
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "no_directional_thesis"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
