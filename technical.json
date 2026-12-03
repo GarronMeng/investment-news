@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T11:13:52+08:00",
-  "source_generated_at": "2026-12-03T11:13:52+08:00",
+  "generated_at": "2026-12-03T17:00:21+08:00",
+  "source_generated_at": "2026-12-03T17:00:20+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -39,29 +39,29 @@
       "as_of": "2026-12-03",
       "source_status": "fresh",
       "observations": 140,
-      "close": 241.6,
+      "close": 240.92,
       "ma60": {
-        "value": 295.2998,
+        "value": 295.2885,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.008243
+        "slope_pct": -0.008281
       },
-      "rsi14": 48.97,
+      "rsi14": 48.72,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -12.33783,
-        "dea": -19.2461,
-        "hist": 13.81654,
+        "dif": -12.39208,
+        "dea": -19.25695,
+        "hist": 13.72974,
         "state": "bullish",
         "cross_age": 4
       },
       "volume": {
-        "ratio20": 0.425,
-        "state": "contraction"
+        "ratio20": 0.783,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
-      "condition_state": "conditions_not_met"
+      "condition_state": "partial_conditions"
     },
     "001309": {
       "code": "001309",
@@ -69,24 +69,24 @@
       "as_of": "2026-12-03",
       "source_status": "fresh",
       "observations": 140,
-      "close": 194.03,
+      "close": 191.56,
       "ma60": {
-        "value": 229.0922,
+        "value": 229.051,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.007289
+        "slope_pct": -0.007467
       },
-      "rsi14": 50.03,
+      "rsi14": 48.87,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -8.68806,
-        "dea": -13.52871,
-        "hist": 9.68131,
+        "dif": -8.8851,
+        "dea": -13.56812,
+        "hist": 9.36605,
         "state": "bullish",
         "cross_age": 4
       },
       "volume": {
-        "ratio20": 0.327,
+        "ratio20": 0.705,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -99,24 +99,24 @@
       "as_of": "2026-12-03",
       "source_status": "fresh",
       "observations": 140,
-      "close": 485.3,
+      "close": 484.13,
       "ma60": {
-        "value": 650.3918,
+        "value": 650.3723,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.008564
+        "slope_pct": -0.008594
       },
-      "rsi14": 47.21,
+      "rsi14": 47.06,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -28.15878,
-        "dea": -48.02251,
-        "hist": 39.72747,
+        "dif": -28.25211,
+        "dea": -48.04118,
+        "hist": 39.57814,
         "state": "bullish",
         "cross_age": 8
       },
       "volume": {
-        "ratio20": 0.33,
+        "ratio20": 0.615,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -129,29 +129,29 @@
       "as_of": "2026-12-03",
       "source_status": "fresh",
       "observations": 140,
-      "close": 90.06,
+      "close": 89.09,
       "ma60": {
-        "value": 125.7272,
+        "value": 125.711,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.012226
+        "slope_pct": -0.012353
       },
-      "rsi14": 49.91,
+      "rsi14": 49.02,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -6.72204,
-        "dea": -11.31049,
-        "hist": 9.1769,
+        "dif": -6.79942,
+        "dea": -11.32597,
+        "hist": 9.05309,
         "state": "bullish",
         "cross_age": 17
       },
       "volume": {
-        "ratio20": 0.51,
-        "state": "contraction"
+        "ratio20": 0.801,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
-      "condition_state": "conditions_not_met"
+      "condition_state": "partial_conditions"
     },
     "600667": {
       "code": "600667",
@@ -159,29 +159,29 @@
       "as_of": "2026-12-03",
       "source_status": "fresh",
       "observations": 140,
-      "close": 13.17,
+      "close": 13.01,
       "ma60": {
-        "value": 15.1482,
+        "value": 15.1455,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.005536
+        "slope_pct": -0.005711
       },
-      "rsi14": 52.23,
+      "rsi14": 51.01,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -0.43506,
-        "dea": -0.76761,
-        "hist": 0.66511,
+        "dif": -0.44782,
+        "dea": -0.77017,
+        "hist": 0.64469,
         "state": "bullish",
         "cross_age": 4
       },
       "volume": {
-        "ratio20": 0.431,
-        "state": "contraction"
+        "ratio20": 0.811,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
-      "condition_state": "conditions_not_met"
+      "condition_state": "partial_conditions"
     },
     "000636": {
       "code": "000636",
@@ -189,29 +189,29 @@
       "as_of": "2026-12-03",
       "source_status": "fresh",
       "observations": 140,
-      "close": 35.08,
+      "close": 34.65,
       "ma60": {
-        "value": 40.8872,
+        "value": 40.88,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.005956
+        "slope_pct": -0.006131
       },
-      "rsi14": 56.1,
+      "rsi14": 55.11,
       "rsi_zone": "strong",
       "macd": {
-        "dif": -1.22128,
-        "dea": -2.64352,
-        "hist": 2.84449,
+        "dif": -1.25558,
+        "dea": -2.65038,
+        "hist": 2.7896,
         "state": "bullish",
         "cross_age": 17
       },
       "volume": {
-        "ratio20": 0.719,
-        "state": "contraction"
+        "ratio20": 1.222,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
-      "condition_state": "conditions_not_met"
+      "condition_state": "partial_conditions"
     },
     "161226": {
       "code": "161226",
@@ -309,78 +309,57 @@
       "code": "603986",
       "name": "兆易创新",
       "field": "volume",
-      "from": "normal",
-      "to": "contraction"
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "603986",
       "name": "兆易创新",
       "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
-      "code": "001309",
-      "name": "德明利",
-      "field": "volume",
-      "from": "normal",
-      "to": "contraction"
-    },
-    {
-      "code": "001309",
-      "name": "德明利",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
+      "from": "conditions_not_met",
+      "to": "partial_conditions"
     },
     {
       "code": "002384",
       "name": "东山精密",
       "field": "volume",
-      "from": "normal",
-      "to": "contraction"
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "002384",
       "name": "东山精密",
       "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
+      "from": "conditions_not_met",
+      "to": "partial_conditions"
     },
     {
       "code": "600667",
       "name": "太极实业",
       "field": "volume",
-      "from": "normal",
-      "to": "contraction"
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "600667",
       "name": "太极实业",
       "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "rsi_zone",
-      "from": "neutral",
-      "to": "strong"
+      "from": "conditions_not_met",
+      "to": "partial_conditions"
     },
     {
       "code": "000636",
       "name": "风华高科",
       "field": "volume",
-      "from": "expansion",
-      "to": "contraction"
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "000636",
       "name": "风华高科",
       "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
+      "from": "conditions_not_met",
+      "to": "partial_conditions"
     }
   ],
   "methodology": {
