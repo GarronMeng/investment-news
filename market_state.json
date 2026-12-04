@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T13:59:21+08:00",
+  "generated_at": "2026-12-04T22:53:28+08:00",
   "timezone": "Asia/Shanghai",
   "breadth": {
     "total": 5578,
@@ -20,57 +20,57 @@
     {
       "symbol": "sh000001",
       "name": "上证指数",
-      "price": 3615.0,
-      "change_pct": -1.34,
+      "price": 3618.69,
+      "change_pct": -1.24,
       "source": "腾讯行情"
     },
     {
       "symbol": "sz399001",
       "name": "深证成指",
-      "price": 10722.97,
-      "change_pct": -2.83,
+      "price": 10701.06,
+      "change_pct": -3.03,
       "source": "腾讯行情"
     },
     {
       "symbol": "sz399006",
       "name": "创业板指",
-      "price": 2366.43,
-      "change_pct": -3.98,
+      "price": 2354.09,
+      "change_pct": -4.48,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000688",
       "name": "科创50",
-      "price": 1360.63,
-      "change_pct": -1.63,
+      "price": 1361.08,
+      "change_pct": -1.6,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000300",
       "name": "沪深300",
-      "price": 4002.31,
-      "change_pct": -1.42,
+      "price": 4005.79,
+      "change_pct": -1.33,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000905",
       "name": "中证500",
-      "price": 6428.86,
-      "change_pct": -2.51,
+      "price": 6415.04,
+      "change_pct": -2.72,
       "source": "腾讯行情"
     },
     {
       "symbol": "hkHSI",
       "name": "恒生指数",
-      "price": 22287.32,
-      "change_pct": -1.11,
+      "price": 22272.52,
+      "change_pct": -1.17,
       "source": "腾讯行情"
     },
     {
       "symbol": "hkHSTECH",
       "name": "恒生科技指数",
-      "price": 3450.41,
-      "change_pct": -1.92,
+      "price": 3469.14,
+      "change_pct": -1.38,
       "source": "腾讯行情"
     }
   ],
