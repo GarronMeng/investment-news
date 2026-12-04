@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T22:54:32+08:00",
-  "source_generated_at": "2026-12-04T22:54:32+08:00",
+  "generated_at": "2026-12-04T23:56:14+08:00",
+  "source_generated_at": "2026-12-04T23:56:14+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -304,22 +304,7 @@
       "condition_state": "partial_conditions"
     }
   },
-  "state_changes": [
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "ma60_direction",
-      "from": "flat",
-      "to": "falling"
-    },
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "rsi_zone",
-      "from": "strong",
-      "to": "neutral"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "rsi14": "Wilder RSI(14)",
     "macd": "EMA12/EMA26 DIF, EMA9 signal, histogram=(DIF-DEA)*2",
