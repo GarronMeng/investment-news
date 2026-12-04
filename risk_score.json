@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T09:20:03+08:00",
+  "generated_at": "2026-12-04T10:34:13+08:00",
   "score": 40.6,
   "label": "balanced",
   "coverage": 100.0,
@@ -40,7 +40,7 @@
       "score": 30.0,
       "weight": 10,
       "available": true,
-      "evidence": "regime=risk_on；指数均值 -0.43% / 上涨占比 96.5%"
+      "evidence": "regime=risk_on；指数均值 0.18% / 上涨占比 96.5%"
     }
   },
   "drivers": [
