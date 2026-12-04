@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T06:15:11+08:00",
+  "generated_at": "2026-12-04T09:14:59+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -811,15 +811,7 @@
     "300308",
     "600667"
   ],
-  "state_changes": [
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "thesis_state",
-      "from": "supported",
-      "to": "no_directional_thesis"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,

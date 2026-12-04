@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T06:15:11+08:00",
-  "history_generated_at": "2026-12-04T06:15:10+08:00",
+  "generated_at": "2026-12-04T09:14:59+08:00",
+  "history_generated_at": "2026-12-04T09:14:58+08:00",
   "summary": {
     "t1": {
       "settled": 3449,
@@ -130154,6 +130154,102 @@
     },
     {
       "decision_id": "c680231cdfdd54a1",
+      "asset": "518880",
+      "name": "黄金ETF华安",
+      "signal_date": "2026-12-03",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 50.0,
+      "entry_date": "2026-12-03",
+      "entry_close": 7.499,
+      "mfe_20d": 0.012402,
+      "mae_20d": -0.002134,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "b1f758b784b9f09b",
+      "asset": "002384",
+      "name": "东山精密",
+      "signal_date": "2026-12-03",
+      "bias": "bullish",
+      "research_status": "market_watch",
+      "conviction": 30.0,
+      "entry_date": "2026-12-03",
+      "entry_close": 89.08999633789062,
+      "mfe_20d": 0.036368,
+      "mae_20d": -0.020653,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "8c96fd49e3bc9f10",
+      "asset": "000636",
+      "name": "风华高科",
+      "signal_date": "2026-12-03",
+      "bias": "bullish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-03",
+      "entry_close": 34.650001525878906,
+      "mfe_20d": 0.023088,
+      "mae_20d": -0.015584,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "6abe62c861b93a27",
+      "asset": "161226",
+      "name": "国投白银LOF",
+      "signal_date": "2026-12-03",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 40.0,
+      "entry_date": "2026-12-03",
+      "entry_close": 1.353,
+      "mfe_20d": 0.045085,
+      "mae_20d": -0.012565,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "a09369cef20c26b7",
       "asset": "518880",
       "name": "黄金ETF华安",
       "signal_date": "2026-12-03",
