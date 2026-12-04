@@ -1,36 +1,36 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T19:38:40+08:00",
-  "source_generated_at": "2026-12-04T19:38:40+08:00",
+  "generated_at": "2026-12-04T22:54:32+08:00",
+  "source_generated_at": "2026-12-04T22:54:32+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "source_status": "fresh",
     "observations": 140,
-    "close": 4.129,
+    "close": 4.08,
     "ma60": {
-      "value": 4.2792,
+      "value": 4.2702,
       "position": "below",
       "direction": "falling",
-      "slope_pct": -0.001909
+      "slope_pct": -0.002107
     },
-    "rsi14": 50.03,
+    "rsi14": 45.06,
     "rsi_zone": "neutral",
     "macd": {
-      "dif": -0.02185,
-      "dea": -0.04563,
-      "hist": 0.04757,
+      "dif": -0.02211,
+      "dea": -0.04093,
+      "hist": 0.03764,
       "state": "bullish",
-      "cross_age": 4
+      "cross_age": 5
     },
     "volume": {
-      "ratio20": 0.338,
-      "state": "contraction"
+      "ratio20": 2.058,
+      "state": "expansion"
     },
     "breakout_20d": "inside_range",
     "data_quality": "usable",
-    "condition_state": "conditions_not_met"
+    "condition_state": "partial_conditions"
   },
   "assets": {
     "603986": {
@@ -216,27 +216,27 @@
     "161226": {
       "code": "161226",
       "name": "国投白银LOF",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "source_status": "fresh",
       "observations": 140,
-      "close": 1.353,
+      "close": 1.305,
       "ma60": {
-        "value": 1.6329,
+        "value": 1.6216,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.005805
+        "slope_pct": -0.00689
       },
-      "rsi14": 44.27,
+      "rsi14": 39.99,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -0.08275,
-        "dea": -0.09668,
-        "hist": 0.02785,
+        "dif": -0.07745,
+        "dea": -0.09283,
+        "hist": 0.03076,
         "state": "bullish",
-        "cross_age": 3
+        "cross_age": 4
       },
       "volume": {
-        "ratio20": 1.923,
+        "ratio20": 1.574,
         "state": "expansion"
       },
       "breakout_20d": "inside_range",
@@ -246,27 +246,27 @@
     "518880": {
       "code": "518880",
       "name": "黄金ETF华安",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "source_status": "fresh",
       "observations": 140,
-      "close": 7.499,
+      "close": 7.428,
       "ma60": {
-        "value": 8.3071,
+        "value": 8.2791,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.002807
+        "slope_pct": -0.003365
       },
-      "rsi14": 40.69,
+      "rsi14": 38.75,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -0.24678,
-        "dea": -0.2576,
-        "hist": 0.02164,
+        "dif": -0.23428,
+        "dea": -0.25293,
+        "hist": 0.03731,
         "state": "bullish",
-        "cross_age": 0
+        "cross_age": 1
       },
       "volume": {
-        "ratio20": 1.186,
+        "ratio20": 0.965,
         "state": "normal"
       },
       "breakout_20d": "inside_range",
@@ -276,27 +276,27 @@
     "517380": {
       "code": "517380",
       "name": "创新药沪港深ETF天弘",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "source_status": "fresh",
       "observations": 140,
-      "close": 0.844,
+      "close": 0.836,
       "ma60": {
-        "value": 0.8352,
+        "value": 0.8347,
         "position": "above",
-        "direction": "flat",
-        "slope_pct": -0.000219
+        "direction": "falling",
+        "slope_pct": -0.000678
       },
-      "rsi14": 55.74,
-      "rsi_zone": "strong",
+      "rsi14": 53.43,
+      "rsi_zone": "neutral",
       "macd": {
-        "dif": 0.0009,
-        "dea": -0.00462,
-        "hist": 0.01103,
+        "dif": 0.00183,
+        "dea": -0.00333,
+        "hist": 0.01031,
         "state": "bullish",
-        "cross_age": 3
+        "cross_age": 4
       },
       "volume": {
-        "ratio20": 0.501,
+        "ratio20": 0.616,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -306,25 +306,18 @@
   },
   "state_changes": [
     {
-      "code": "001309",
-      "name": "德明利",
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "ma60_direction",
+      "from": "flat",
+      "to": "falling"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
       "field": "rsi_zone",
-      "from": "neutral",
-      "to": "weak"
-    },
-    {
-      "code": "001309",
-      "name": "德明利",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "volume",
-      "from": "normal",
-      "to": "expansion"
+      "from": "strong",
+      "to": "neutral"
     }
   ],
   "methodology": {
