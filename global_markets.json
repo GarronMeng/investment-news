@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T12:12:29+08:00",
+  "generated_at": "2026-12-06T15:43:19+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 14,
@@ -169,10 +169,10 @@
       "symbol": "SI=F",
       "group": "商品",
       "unit": "usd",
-      "value": 45.683,
-      "raw_value": 45.683,
+      "value": 46.123,
+      "raw_value": 46.123,
       "previous_close": 45.926,
-      "change_pct": -0.53,
+      "change_pct": 0.43,
       "as_of": "2026-12-04T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
