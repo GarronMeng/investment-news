@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T15:59:02+08:00",
+  "generated_at": "2026-12-07T16:26:12+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -805,22 +805,7 @@
     "000636",
     "518880"
   ],
-  "state_changes": [
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "matrix_direction",
-      "from": "neutral",
-      "to": "bearish"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "supported"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
