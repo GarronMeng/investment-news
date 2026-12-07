@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T12:28:04+08:00",
-  "source_generated_at": "2026-12-07T12:28:04+08:00",
+  "generated_at": "2026-12-07T15:59:01+08:00",
+  "source_generated_at": "2026-12-07T15:59:01+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -39,25 +39,25 @@
       "as_of": "2026-12-07",
       "source_status": "fresh",
       "observations": 140,
-      "close": 223.36,
+      "close": 218.5,
       "ma60": {
-        "value": 290.2913,
+        "value": 290.2103,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.008455
+        "slope_pct": -0.008732
       },
-      "rsi14": 42.59,
+      "rsi14": 41.1,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -11.10463,
-        "dea": -16.36345,
-        "hist": 10.51763,
+        "dif": -11.49232,
+        "dea": -16.44099,
+        "hist": 9.89732,
         "state": "bullish",
         "cross_age": 6
       },
       "volume": {
-        "ratio20": 0.585,
-        "state": "contraction"
+        "ratio20": 1.016,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -69,25 +69,25 @@
       "as_of": "2026-12-07",
       "source_status": "fresh",
       "observations": 140,
-      "close": 178.47,
+      "close": 174.08,
       "ma60": {
-        "value": 225.5779,
+        "value": 225.5047,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.007409
+        "slope_pct": -0.007731
       },
-      "rsi14": 43.04,
+      "rsi14": 41.3,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -8.18447,
-        "dea": -11.6633,
-        "hist": 6.95764,
+        "dif": -8.53467,
+        "dea": -11.73334,
+        "hist": 6.39733,
         "state": "bullish",
         "cross_age": 6
       },
       "volume": {
-        "ratio20": 0.461,
-        "state": "contraction"
+        "ratio20": 0.81,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -99,25 +99,25 @@
       "as_of": "2026-12-07",
       "source_status": "fresh",
       "observations": 140,
-      "close": 416.1,
+      "close": 409.6,
       "ma60": {
-        "value": 637.524,
+        "value": 637.4157,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.010295
+        "slope_pct": -0.010463
       },
-      "rsi14": 38.98,
+      "rsi14": 38.32,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -30.7097,
-        "dea": -41.48742,
-        "hist": 21.55543,
+        "dif": -31.22822,
+        "dea": -41.59112,
+        "hist": 20.7258,
         "state": "bullish",
         "cross_age": 10
       },
       "volume": {
-        "ratio20": 0.516,
-        "state": "contraction"
+        "ratio20": 0.876,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -129,25 +129,25 @@
       "as_of": "2026-12-07",
       "source_status": "fresh",
       "observations": 140,
-      "close": 75.18,
+      "close": 72.85,
       "ma60": {
-        "value": 122.3432,
+        "value": 122.3043,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.013902
+        "slope_pct": -0.014215
       },
-      "rsi14": 38.17,
+      "rsi14": 36.75,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -6.52892,
-        "dea": -9.58557,
-        "hist": 6.11331,
+        "dif": -6.71478,
+        "dea": -9.62275,
+        "hist": 5.81592,
         "state": "bullish",
         "cross_age": 19
       },
       "volume": {
-        "ratio20": 0.623,
-        "state": "contraction"
+        "ratio20": 1.015,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -159,25 +159,25 @@
       "as_of": "2026-12-07",
       "source_status": "fresh",
       "observations": 140,
-      "close": 12.19,
+      "close": 11.86,
       "ma60": {
-        "value": 14.9678,
+        "value": 14.9623,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.00557
+        "slope_pct": -0.005935
       },
-      "rsi14": 44.9,
+      "rsi14": 42.72,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -0.40192,
-        "dea": -0.64008,
-        "hist": 0.47632,
+        "dif": -0.42825,
+        "dea": -0.64535,
+        "hist": 0.4342,
         "state": "bullish",
         "cross_age": 6
       },
       "volume": {
-        "ratio20": 0.607,
-        "state": "contraction"
+        "ratio20": 1.011,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -189,25 +189,25 @@
       "as_of": "2026-12-07",
       "source_status": "fresh",
       "observations": 140,
-      "close": 31.12,
+      "close": 30.55,
       "ma60": {
-        "value": 40.2772,
+        "value": 40.2677,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.007104
+        "slope_pct": -0.007338
       },
-      "rsi14": 45.83,
-      "rsi_zone": "neutral",
+      "rsi14": 44.55,
+      "rsi_zone": "weak",
       "macd": {
-        "dif": -1.07999,
-        "dea": -2.09404,
-        "hist": 2.02811,
+        "dif": -1.12546,
+        "dea": -2.10314,
+        "hist": 1.95536,
         "state": "bullish",
         "cross_age": 19
       },
       "volume": {
-        "ratio20": 0.445,
-        "state": "contraction"
+        "ratio20": 0.786,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -308,79 +308,51 @@
     {
       "code": "603986",
       "name": "兆易创新",
-      "field": "rsi_zone",
-      "from": "neutral",
-      "to": "weak"
-    },
-    {
-      "code": "603986",
-      "name": "兆易创新",
       "field": "volume",
-      "from": "expansion",
-      "to": "contraction"
-    },
-    {
-      "code": "603986",
-      "name": "兆易创新",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "001309",
       "name": "德明利",
       "field": "volume",
-      "from": "normal",
-      "to": "contraction"
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "300308",
       "name": "中际旭创",
       "field": "volume",
-      "from": "normal",
-      "to": "contraction"
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "002384",
       "name": "东山精密",
       "field": "volume",
-      "from": "normal",
-      "to": "contraction"
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "600667",
       "name": "太极实业",
+      "field": "volume",
+      "from": "contraction",
+      "to": "normal"
+    },
+    {
+      "code": "000636",
+      "name": "风华高科",
       "field": "rsi_zone",
       "from": "neutral",
       "to": "weak"
     },
     {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "volume",
-      "from": "expansion",
-      "to": "contraction"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
-    },
-    {
       "code": "000636",
       "name": "风华高科",
       "field": "volume",
-      "from": "expansion",
-      "to": "contraction"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "condition_state",
-      "from": "partial_conditions",
-      "to": "conditions_not_met"
+      "from": "contraction",
+      "to": "normal"
     }
   ],
   "methodology": {
