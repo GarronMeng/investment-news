@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T20:22:52+08:00",
-  "history_generated_at": "2026-12-08T20:22:51+08:00",
+  "generated_at": "2026-12-08T22:41:24+08:00",
+  "history_generated_at": "2026-12-08T22:41:22+08:00",
   "records": 740,
   "raw_ledger_records": 768,
   "superseded_records": 28,
@@ -31535,10 +31535,10 @@
           "status": "settled",
           "date": "2026-12-08",
           "asset_return": -0.020807,
-          "benchmark_return": null,
-          "excess_return": null,
-          "absolute_excess": null,
-          "directional_excess": 0.020807,
+          "benchmark_return": -0.011366,
+          "excess_return": -0.009441,
+          "absolute_excess": 0.009441,
+          "directional_excess": 0.009441,
           "correct": true
         }
       }
@@ -31582,9 +31582,9 @@
           "status": "settled",
           "date": "2026-12-08",
           "asset_return": -0.069352,
-          "benchmark_return": null,
-          "excess_return": null,
-          "absolute_excess": null,
+          "benchmark_return": -0.011366,
+          "excess_return": -0.057986,
+          "absolute_excess": 0.057986,
           "directional_excess": null,
           "correct": null
         }
@@ -31629,9 +31629,9 @@
           "status": "settled",
           "date": "2026-12-08",
           "asset_return": -0.104075,
-          "benchmark_return": null,
-          "excess_return": null,
-          "absolute_excess": null,
+          "benchmark_return": -0.011366,
+          "excess_return": -0.092708,
+          "absolute_excess": 0.092708,
           "directional_excess": null,
           "correct": null
         }
@@ -31676,10 +31676,10 @@
           "status": "settled",
           "date": "2026-12-08",
           "asset_return": -0.11465,
-          "benchmark_return": null,
-          "excess_return": null,
-          "absolute_excess": null,
-          "directional_excess": 0.11465,
+          "benchmark_return": -0.011366,
+          "excess_return": -0.103283,
+          "absolute_excess": 0.103283,
+          "directional_excess": 0.103283,
           "correct": true
         }
       }
@@ -31720,7 +31720,14 @@
           "correct": false
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-08",
+          "asset_return": 0.001167,
+          "benchmark_return": -0.011366,
+          "excess_return": 0.012533,
+          "absolute_excess": 0.012533,
+          "directional_excess": 0.012533,
+          "correct": true
         }
       }
     },
@@ -31760,7 +31767,14 @@
           "correct": false
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-08",
+          "asset_return": 0.001167,
+          "benchmark_return": -0.011366,
+          "excess_return": 0.012533,
+          "absolute_excess": 0.012533,
+          "directional_excess": 0.012533,
+          "correct": true
         }
       }
     },
@@ -31803,9 +31817,9 @@
           "status": "settled",
           "date": "2026-12-08",
           "asset_return": -0.049459,
-          "benchmark_return": null,
-          "excess_return": null,
-          "absolute_excess": null,
+          "benchmark_return": -0.011366,
+          "excess_return": -0.038093,
+          "absolute_excess": 0.038093,
           "directional_excess": null,
           "correct": null
         }
@@ -31850,9 +31864,9 @@
           "status": "settled",
           "date": "2026-12-08",
           "asset_return": -0.077238,
-          "benchmark_return": null,
-          "excess_return": null,
-          "absolute_excess": null,
+          "benchmark_return": -0.011366,
+          "excess_return": -0.065871,
+          "absolute_excess": 0.065871,
           "directional_excess": null,
           "correct": null
         }
@@ -34362,12 +34376,12 @@
           "readout": "usable"
         },
         "t20": {
-          "settled": 215,
-          "directional_settled": 215,
-          "win_rate": 0.7349,
-          "mean_directional_excess": 0.108737,
-          "mean_excess_return": -0.129119,
-          "mean_absolute_excess": 0.140685,
+          "settled": 216,
+          "directional_settled": 216,
+          "win_rate": 0.7361,
+          "mean_directional_excess": 0.108292,
+          "mean_excess_return": -0.128463,
+          "mean_absolute_excess": 0.140092,
           "readout": "usable"
         }
       }
@@ -34397,9 +34411,9 @@
           "settled": 231,
           "directional_settled": 89,
           "win_rate": 0.6067,
-          "mean_directional_excess": 0.078934,
-          "mean_excess_return": -0.088829,
-          "mean_absolute_excess": 0.120265,
+          "mean_directional_excess": 0.078807,
+          "mean_excess_return": -0.088456,
+          "mean_absolute_excess": 0.119212,
           "readout": "usable"
         }
       }
@@ -34522,12 +34536,12 @@
           "readout": "usable"
         },
         "t20": {
-          "settled": 108,
-          "directional_settled": 108,
-          "win_rate": 0.6574,
-          "mean_directional_excess": 0.053835,
-          "mean_excess_return": -0.076284,
-          "mean_absolute_excess": 0.099026,
+          "settled": 109,
+          "directional_settled": 109,
+          "win_rate": 0.6606,
+          "mean_directional_excess": 0.053352,
+          "mean_excess_return": -0.074856,
+          "mean_absolute_excess": 0.097411,
           "readout": "usable"
         }
       }
@@ -34591,9 +34605,9 @@
           "settled": 231,
           "directional_settled": 89,
           "win_rate": 0.6067,
-          "mean_directional_excess": 0.078934,
-          "mean_excess_return": -0.088829,
-          "mean_absolute_excess": 0.120265,
+          "mean_directional_excess": 0.078807,
+          "mean_excess_return": -0.088456,
+          "mean_absolute_excess": 0.119212,
           "readout": "usable"
         }
       }
@@ -34620,12 +34634,12 @@
           "readout": "usable"
         },
         "t20": {
-          "settled": 220,
-          "directional_settled": 220,
-          "win_rate": 0.7409,
-          "mean_directional_excess": 0.108985,
-          "mean_excess_return": -0.128903,
-          "mean_absolute_excess": 0.140207,
+          "settled": 221,
+          "directional_settled": 221,
+          "win_rate": 0.7421,
+          "mean_directional_excess": 0.108549,
+          "mean_excess_return": -0.128263,
+          "mean_absolute_excess": 0.139629,
           "readout": "usable"
         }
       }
@@ -34684,12 +34698,12 @@
           "readout": "usable"
         },
         "t20": {
-          "settled": 152,
-          "directional_settled": 152,
-          "win_rate": 0.6513,
-          "mean_directional_excess": 0.046377,
-          "mean_excess_return": -0.065761,
-          "mean_absolute_excess": 0.098073,
+          "settled": 153,
+          "directional_settled": 153,
+          "win_rate": 0.6536,
+          "mean_directional_excess": 0.046081,
+          "mean_excess_return": -0.064881,
+          "mean_absolute_excess": 0.096935,
           "readout": "usable"
         }
       }
