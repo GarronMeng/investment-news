@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T16:29:23+08:00",
+  "generated_at": "2026-12-08T19:03:57+08:00",
   "score": 43.2,
   "label": "balanced",
   "coverage": 100.0,
@@ -31,10 +31,10 @@
       "evidence": "两融20日Z -0.35"
     },
     "overseas": {
-      "score": 43.4,
+      "score": 44.2,
       "weight": 10,
       "available": true,
-      "evidence": "VIX 21.67；20日分位 45.0%"
+      "evidence": "VIX 22.43；20日分位 45.0%"
     },
     "concentration": {
       "score": 30.0,
@@ -55,9 +55,9 @@
       "evidence": "沪深300滚动PE十年分位 49.1%"
     },
     {
-      "component": "leverage",
-      "score": 43.7,
-      "evidence": "两融20日Z -0.35"
+      "component": "overseas",
+      "score": 44.2,
+      "evidence": "VIX 22.43；20日分位 45.0%"
     }
   ],
   "state_changes": [],
