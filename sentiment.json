@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T18:52:50+08:00",
+  "generated_at": "2026-12-09T19:10:58+08:00",
   "timezone": "Asia/Shanghai",
   "states": {
     "overseas_risk": {
@@ -17,7 +17,7 @@
       "level": "stable",
       "label": "中性",
       "tone": "neutral",
-      "status": "stale",
+      "status": "fresh",
       "summary": "观察融资余额5日变化与20日位置，资金流不在本阶段计分。",
       "metric_id": "margin_balance"
     }
@@ -26,15 +26,15 @@
     {
       "id": "vix",
       "label": "VIX海外风险",
-      "value": 22.43,
+      "value": 22.81,
       "unit": "点",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "lag_days": 0,
       "status": "fresh",
       "confidence": "medium",
       "source": "OpenBB/YFinance",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "change_1d_pct": -3.57,
+      "change_1d_pct": 4.49,
       "percentile_20d": 45.0,
       "level": "elevated",
       "state_label": "偏高",
@@ -44,34 +44,27 @@
     {
       "id": "margin_balance",
       "label": "A股杠杆情绪",
-      "value": 21947.9,
-      "total_margin_balance": 22253.78,
-      "financing_buy_amount": 1994.59,
+      "value": 21806.18,
+      "total_margin_balance": 22108.39,
+      "financing_buy_amount": 1409.5,
       "unit": "亿元",
-      "as_of": "2026-12-02",
-      "lag_days": 6,
-      "status": "stale",
+      "as_of": "2026-12-07",
+      "lag_days": 2,
+      "status": "fresh",
       "confidence": "high",
       "source": "SSE+SZSE via AKShare",
       "source_url": "https://www.sse.com.cn/market/othersdata/margin/sum/",
-      "change_1d_pct": 1.42,
-      "change_5d_pct": 2.81,
-      "zscore_20d": -0.35,
+      "change_1d_pct": -0.65,
+      "change_5d_pct": 2.14,
+      "zscore_20d": -0.48,
       "level": "stable",
       "state_label": "中性",
       "tone": "neutral",
-      "sample_size": 20,
-      "error": "HTTPSConnectionPool(host='query.sse.com.cn', port=443): Max retries exceeded with url: /marketdata/tradedata/queryMargin.do?isPagination=true&beginDate=20261024&endDate=20261208&tabType=&stockCode=&pageHelp.pageSize=5000&pageHelp.pageNo=1&p"
+      "sample_size": 20
     }
   ],
   "history": {
     "margin_balance": [
-      {
-        "date": "2026-10-14",
-        "financing": 24974.851308999998,
-        "total": 25270.21026152,
-        "buy": 1122.8460954900002
-      },
       {
         "date": "2026-10-15",
         "financing": 24661.60521459,
@@ -245,12 +238,16 @@
         "financing": 21947.90340497,
         "total": 22253.77979924,
         "buy": 1994.58834681
+      },
+      {
+        "date": "2026-12-07",
+        "financing": 21806.184833270003,
+        "total": 22108.38975255,
+        "buy": 1409.49649352
       }
     ]
   },
-  "warnings": [
-    "Margin refresh failed: HTTPSConnectionPool(host='query.sse.com.cn', port=443): Max retries exceeded with url: /marketdata/tradedata/queryMargin.do?isPagination=true&beginDate=20261024&endDate=20261208&tabType=&stockCode=&pageHelp.pageSize=5000&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=5 (Caused by NewConnectionError(\"HTTPSConnection(host='query.sse.com.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-  ],
+  "warnings": [],
   "methodology": {
     "vix": "优先使用OpenBB/YFinance标准化接口，限流或失败时切换CBOE官方历史数据；显示最新值、单日变化和20日分位。",
     "margin_balance": "AKShare封装上交所与深交所官方汇总；合并融资余额，显示1日/5日变化和20日Z-score。",
