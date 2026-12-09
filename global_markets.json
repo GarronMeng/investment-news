@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T06:32:31+08:00",
+  "generated_at": "2026-12-10T06:43:03+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 14,
@@ -127,10 +127,10 @@
       "symbol": "DX-Y.NYB",
       "group": "汇率",
       "unit": "index",
-      "value": 104.589,
-      "raw_value": 104.589,
+      "value": 104.573,
+      "raw_value": 104.573,
       "previous_close": 104.74,
-      "change_pct": -0.14,
+      "change_pct": -0.16,
       "as_of": "2026-12-09T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -141,11 +141,11 @@
       "symbol": "CNH=X",
       "group": "汇率",
       "unit": "fx",
-      "value": 6.6739,
-      "raw_value": 6.6739,
+      "value": 6.674,
+      "raw_value": 6.674,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-12-10T06:32:14+08:00",
+      "as_of": "2026-12-10T06:43:03+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
