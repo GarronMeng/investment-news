@@ -1,6 +1,6 @@
 // 自动生成，请勿手工编辑。
 window.DATA = {
- "generated_at": "2026-12-09 15:50",
+ "generated_at": "2026-12-09 19:35",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,294 @@ window.DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+     "url": "https://www.qbitai.com/2026/12/516185.html",
+     "time": "12-09 18:02",
+     "ts": 1796810560,
+     "summary": "构建智能的前沿，以及用智能去构建的前沿",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "f5170f9109ce",
+     "keywords_zh": [
+      "微软",
+      "数据中心"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "中际旭创"
+     ],
+     "relevance_score": 5,
+     "topic_id": "story:f5170f9109ce",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+       "url": "https://www.qbitai.com/2026/12/516185.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+     "url": "https://www.qbitai.com/2026/12/516163.html",
+     "time": "12-09 17:56",
+     "ts": 1796810190,
+     "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "008929777e00",
+     "keywords_zh": [
+      "英伟达"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:008929777e00",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+       "url": "https://www.qbitai.com/2026/12/516163.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+     "url": "https://www.qbitai.com/2026/12/516148.html",
+     "time": "12-09 17:03",
+     "ts": 1796806987,
+     "summary": "全球大模型代码能力强弱分化明显",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "6d080e3dddbf",
+     "keywords_zh": [
+      "AI / 大模型"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6d080e3dddbf",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+       "url": "https://www.qbitai.com/2026/12/516148.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+     "url": "https://www.qbitai.com/2026/12/516144.html",
+     "time": "12-09 16:49",
+     "ts": 1796806149,
+     "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "51c69611243a",
+     "keywords_zh": [
+      "AI / 大模型"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:51c69611243a",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+       "url": "https://www.qbitai.com/2026/12/516144.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+     "url": "https://www.qbitai.com/2026/12/516116.html",
+     "time": "12-09 16:26",
+     "ts": 1796804780,
+     "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "81f9e09d2658",
+     "keywords_zh": [
+      "人工智能",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:0b895ec0fa65",
+     "cluster_size": 2,
+     "sources": [
+      "智东西",
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+       "url": "https://www.qbitai.com/2026/12/516116.html"
+      },
+      {
+       "source": "智东西",
+       "title": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙",
+       "url": "https://zhidx.com/p/618276.html"
+      }
+     ],
+     "trajectory": {
+      "label": "surge",
+      "points": [
+       31,
+       34,
+       4,
+       5,
+       3,
+       3,
+       30,
+       5
+      ],
+      "observations": 24,
+      "first_seen": 1785910496
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 4,
+      "languages": [
+       "en",
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 19
+     }
+    },
     {
      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
      "url": "https://www.qbitai.com/2026/12/516096.html",
@@ -44,11 +332,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -98,11 +387,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       7
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -152,11 +442,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -206,11 +497,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -260,11 +552,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       5
+       5,
+       10
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -314,11 +607,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       6
+       6,
+       11
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -368,11 +662,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       12
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -423,11 +718,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       13
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -477,65 +773,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       9
+       9,
+       14
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "千问创作上线HappyWan，首次生成限时免费",
-     "url": "https://www.qbitai.com/2026/12/516091.html",
-     "time": "12-09 10:36",
-     "ts": 1796783810,
-     "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "a4fcc8a588c7",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:a4fcc8a588c7",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "千问创作上线HappyWan，首次生成限时免费",
-       "url": "https://www.qbitai.com/2026/12/516091.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       10
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -585,11 +828,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       11
+       11,
+       15
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -639,11 +883,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       12
+       12,
+       16
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -693,16 +938,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "surge",
       "points": [
-       13
+       47,
+       17
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 2,
       "languages": [
        "en"
       ],
@@ -749,11 +995,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       14
+       14,
+       18
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -803,11 +1050,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       15
+       15,
+       19
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -857,16 +1105,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "surge",
       "points": [
-       16
+       61,
+       20
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 2,
       "languages": [
        "en"
       ],
@@ -912,16 +1161,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "surge",
       "points": [
-       17
+       63,
+       21
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 2,
       "languages": [
        "en"
       ],
@@ -966,11 +1216,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       18
+       18,
+       22
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -1020,11 +1271,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       19
+       19,
+       23
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -1074,11 +1326,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       20
+       20,
+       24
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -1132,9 +1385,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        15,
-       21
+       21,
+       25
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -1187,9 +1441,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        17,
-       22
+       22,
+       26
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -1239,11 +1494,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       23
+       23,
+       27
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -1296,9 +1552,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        4,
-       24
+       24,
+       28
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -1348,12 +1605,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        25,
-       25
+       25,
+       29
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -1406,7 +1664,63 @@ window.DATA = {
       "label": "decay",
       "points": [
        7,
-       26
+       26,
+       30
+      ],
+      "observations": 3,
+      "first_seen": 1796758537
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 2
+     }
+    },
+    {
+     "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+     "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+     "time": "12-08 23:00",
+     "ts": 1796742050,
+     "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
+     "source": "KDnuggets",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "24652a5118cc",
+     "keywords_zh": [
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:24652a5118cc",
+     "cluster_size": 1,
+     "sources": [
+      "KDnuggets"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "KDnuggets",
+       "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+       "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       12,
+       31
       ],
       "observations": 2,
       "first_seen": 1796758537
@@ -1424,113 +1738,57 @@ window.DATA = {
      }
     },
     {
-     "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-     "url": "https://www.qbitai.com/2026/12/516051.html",
-     "time": "12-08 23:42",
-     "ts": 1796744569,
-     "summary": "把中国智算实战经验带向全球",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "9250f62b81c3",
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+     "time": "12-08 22:20",
+     "ts": 1796739638,
+     "summary": "",
+     "source": "DeepMind",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "d8fb681f6d7e",
      "keywords_zh": [
       "AI / 大模型"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:9250f62b81c3",
+     "topic_id": "story:d8fb681f6d7e",
      "cluster_size": 1,
      "sources": [
-      "量子位"
+      "DeepMind"
      ],
      "languages": [
-      "zh"
+      "en"
      ],
      "agenda_layers": [
-      "media"
+      "primary"
      ],
      "cluster_urls": [
       {
-       "source": "量子位",
-       "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-       "url": "https://www.qbitai.com/2026/12/516051.html"
+       "source": "DeepMind",
+       "title": "Nano Banana 3 brings precise creative control to your images",
+       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "new",
       "points": [
-       10,
-       27
+       32
       ],
-      "observations": 2,
-      "first_seen": 1796758537
+      "observations": 1,
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
-       "zh"
+       "en"
       ],
       "agenda_layers": [
-       "media"
+       "primary"
       ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-     "url": "https://www.qbitai.com/2026/12/516032.html",
-     "time": "12-08 23:31",
-     "ts": 1796743878,
-     "summary": "站到人与AI第一次交换意图的入口",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "79a7f55f33bc",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:79a7f55f33bc",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-       "url": "https://www.qbitai.com/2026/12/516032.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       11,
-       28
-      ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
+      "time_windows": 1
      }
     },
     {
@@ -1572,9 +1830,10 @@ window.DATA = {
       "points": [
        23,
        13,
-       29
+       29,
+       33
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -1590,26 +1849,25 @@ window.DATA = {
      }
     },
     {
-     "title": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙",
-     "url": "https://zhidx.com/p/618276.html",
-     "time": "12-08 21:23",
-     "ts": 1796736193,
-     "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月8日报道，今日凌晨，Codex推出Capture插件，用户使用该插件可以一句话录制应用或项目的实际运行过程，并对录制素材进行剪辑，制作出可以直接分享的演示视频。 用户只需要告诉Codex想要展示哪些内容，AI就可以自行规划演示流程、操作应用、录制画面，并在后期添加字幕、局部放大、鼠标动画、隐私信息遮挡等效果。 ▲Capture插件上线（图源：X） 比如下面这个模仿《纪念碑谷》风格开发的小游戏",
-     "source": "智东西",
+     "title": "清华UniW(A)M：用MoE打通「世界模型」+「世界动作模型」",
+     "url": "https://mp.weixin.qq.com/s",
+     "time": "12-08 21:04",
+     "ts": 1796735040,
+     "summary": "",
+     "source": "新智元",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "0f3e65f7c075",
+     "id": "f7290a5fe777",
      "keywords_zh": [
-      "人工智能",
-      "产品发布"
+      "AI / 大模型"
      ],
-     "event_type": "产品发布",
+     "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "topic:0b895ec0fa65",
+     "topic_id": "story:f7290a5fe777",
      "cluster_size": 1,
      "sources": [
-      "智东西"
+      "新智元"
      ],
      "languages": [
       "zh"
@@ -1619,56 +1877,104 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "智东西",
-       "title": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙",
-       "url": "https://zhidx.com/p/618276.html"
+       "source": "新智元",
+       "title": "清华UniW(A)M：用MoE打通「世界模型」+「世界动作模型」",
+       "url": "https://mp.weixin.qq.com/s"
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "new",
       "points": [
-       15,
-       31,
-       34,
-       4,
-       5,
-       3,
-       3,
-       30
+       34
       ],
-      "observations": 24,
-      "first_seen": 1785910496
+      "observations": 1,
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 4,
+      "source_count": 1,
       "languages": [
-       "en",
        "zh"
       ],
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 1
      }
     },
     {
-     "title": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发",
-     "url": "https://zhidx.com/p/618396.html",
-     "time": "12-08 18:55",
-     "ts": 1796727356,
-     "summary": "智东西 作者 | 江宇 编辑 | 漠影 快乐马、快乐生蚝之后，阿里“快乐家族”再添新成员：HappyWan来了！ 智东西12月8日报道，今日，明星AI应用LibTV再度携手阿里，联合首发新一代视频生成模型HappyWan。 这款由HappyHorse与Wan结合而来的新模型，最长支持45秒视频直出，单次生成最多可接收70个全模态参考素材，覆盖图片、视频和音频，两项能力规格均处于SOTA水平。 45秒是什么概念？它足够容纳一场有起承转合的电影戏份，也足够拍摄一条完整的品牌广告。",
-     "source": "智东西",
+     "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+     "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+     "time": "12-08 21:00",
+     "ts": 1796734800,
+     "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
+     "source": "KDnuggets",
      "agenda_layer": "media",
-     "language": "zh",
-     "id": "bf4bb32e51f3",
+     "language": "en",
+     "id": "c7ac8eb0ecc8",
      "keywords_zh": [
       "人工智能"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:bf4bb32e51f3",
+     "topic_id": "story:c7ac8eb0ecc8",
+     "cluster_size": 1,
+     "sources": [
+      "KDnuggets"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "KDnuggets",
+       "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+       "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       5,
+       15,
+       35
+      ],
+      "observations": 3,
+      "first_seen": 1796741835
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 3
+     }
+    },
+    {
+     "title": "OPPO，投出一家Token工厂独角兽",
+     "url": "https://zhidx.com/p/618504.html",
+     "time": "12-08 19:40",
+     "ts": 1796730040,
+     "summary": "智东西 作者 | 程茜 编辑 | 心缘 智东西12月8日消息，刚刚，北京AI Infra公司潞晨科技宣布完成新一轮融资，投后估值达71亿元，跃升独角兽。 本轮融资共有OPPO、光环新网、中文在线等11家机构参投。融资完成后，潞晨科技将专注打造基于国产芯片的AI基础设施，包括模型工厂、Token工厂，提升国产算力平台上大模型训练与推理的效率。 潞晨科技成立于2021年，致力于打造大模型开发、部署、应用平台，核心产品是开源大模型训练框架Colossal-AI与高效基座模型Open",
+     "source": "智东西",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "a418b88ef1a0",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:a418b88ef1a0",
      "cluster_size": 1,
      "sources": [
       "智东西"
@@ -1682,19 +1988,17 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "智东西",
-       "title": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发",
-       "url": "https://zhidx.com/p/618396.html"
+       "title": "OPPO，投出一家Token工厂独角兽",
+       "url": "https://zhidx.com/p/618504.html"
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "new",
       "points": [
-       6,
-       16,
-       31
+       36
       ],
-      "observations": 3,
-      "first_seen": 1796741835
+      "observations": 1,
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -1705,120 +2009,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "倒计时1天！明天一起MEET2027！",
-     "url": "https://www.qbitai.com/2026/12/515992.html",
-     "time": "12-08 18:33",
-     "ts": 1796726006,
-     "summary": "就在明天，不见不散！",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "c20f274d8927",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c20f274d8927",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "倒计时1天！明天一起MEET2027！",
-       "url": "https://www.qbitai.com/2026/12/515992.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       7,
-       17,
-       32
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-     "url": "https://www.qbitai.com/2026/12/515980.html",
-     "time": "12-08 16:12",
-     "ts": 1796717541,
-     "summary": "守护从终端到边缘的核心数据资产",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "f31b04b181ba",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f31b04b181ba",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-       "url": "https://www.qbitai.com/2026/12/515980.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       1,
-       8,
-       18,
-       33
-      ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
+      "time_windows": 1
      }
     },
     {
@@ -1859,9 +2050,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        19,
-       34
+       34,
+       37
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -1915,9 +2107,10 @@ window.DATA = {
       "points": [
        10,
        21,
-       35
+       35,
+       38
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -1928,62 +2121,6 @@ window.DATA = {
       ],
       "agenda_layers": [
        "primary"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys",
-     "url": "https://mp.weixin.qq.com/s",
-     "time": "12-08 08:32",
-     "ts": 1796689920,
-     "summary": "把心跳当作动力系统来建模",
-     "source": "机器之心",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "08ea0ba231ff",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:08ea0ba231ff",
-     "cluster_size": 1,
-     "sources": [
-      "机器之心"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "机器之心",
-       "title": "NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys",
-       "url": "https://mp.weixin.qq.com/s"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       13,
-       23,
-       36
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
       ],
       "time_windows": 3
      }
@@ -2023,15 +2160,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        7,
        14,
        24,
-       37
+       37,
+       39
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -2082,12 +2220,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        25,
-       38
+       38,
+       40
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -2100,6 +2239,125 @@ window.DATA = {
        "media"
       ],
       "time_windows": 2
+     }
+    },
+    {
+     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+     "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+     "time": "12-08 01:00",
+     "ts": 1796662800,
+     "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
+     "source": "KDnuggets",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "c673763b3580",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c673763b3580",
+     "cluster_size": 1,
+     "sources": [
+      "KDnuggets"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "KDnuggets",
+       "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+       "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       3,
+       12,
+       12,
+       19,
+       26,
+       41
+      ],
+      "observations": 6,
+      "first_seen": 1796676615
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 5
+     }
+    },
+    {
+     "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
+     "url": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
+     "time": "12-07 21:00",
+     "ts": 1796648400,
+     "summary": "Learn how Apache Iceberg handles adding, dropping, renaming, and widening columns across Apache Spark and BigQuery on Google Cloud, and how to build a schema gate that applies safe changes and blocks breaking ones.",
+     "source": "KDnuggets",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "01616273bb26",
+     "keywords_zh": [
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:01616273bb26",
+     "cluster_size": 1,
+     "sources": [
+      "KDnuggets"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "KDnuggets",
+       "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
+       "url": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       5,
+       10,
+       20,
+       20,
+       25,
+       30,
+       42
+      ],
+      "observations": 7,
+      "first_seen": 1796653103
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 6
      }
     },
     {
@@ -2145,9 +2403,10 @@ window.DATA = {
        23,
        27,
        32,
-       39
+       39,
+       43
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1796653103
      },
      "resonance": {
@@ -2204,9 +2463,10 @@ window.DATA = {
        26,
        28,
        33,
-       40
+       40,
+       44
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -2258,16 +2518,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       13,
        30,
        33,
        29,
        29,
        31,
        34,
-       41
+       41,
+       45
       ],
-      "observations": 12,
+      "observations": 13,
       "first_seen": 1796542967
      },
      "resonance": {
@@ -2319,16 +2579,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       19,
        33,
        36,
        31,
        31,
        32,
        35,
-       42
+       42,
+       46
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1796530276
      },
      "resonance": {
@@ -2341,6 +2601,67 @@ window.DATA = {
        "media"
       ],
       "time_windows": 11
+     }
+    },
+    {
+     "title": "12 Python Libraries You Need to Try by Year End",
+     "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
+     "time": "12-05 21:00",
+     "ts": 1796475600,
+     "summary": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
+     "source": "KDnuggets",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "3d11fee48b18",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3d11fee48b18",
+     "cluster_size": 1,
+     "sources": [
+      "KDnuggets"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "KDnuggets",
+       "title": "12 Python Libraries You Need to Try by Year End",
+       "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       21,
+       34,
+       37,
+       32,
+       32,
+       33,
+       36,
+       47
+      ],
+      "observations": 14,
+      "first_seen": 1796487950
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 12
      }
     },
     {
@@ -2380,16 +2701,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       23,
        35,
        38,
        33,
        33,
        34,
        37,
-       43
+       43,
+       48
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1796457398
      },
      "resonance": {
@@ -2441,16 +2762,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       26,
        38,
        40,
        35,
        35,
        36,
        38,
-       44
+       44,
+       49
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -2469,7 +2790,7 @@ window.DATA = {
      "title": "Commitment tuning: Training reasoning models without annotated rationales",
      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
      "time": "12-05 00:05",
-     "ts": 1796400312,
+     "ts": 1796400300,
      "summary": "General Science",
      "source": "Google Research",
      "agenda_layer": "primary",
@@ -2502,16 +2823,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       27,
        39,
        41,
        36,
        36,
        37,
        39,
-       45
+       45,
+       50
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -2563,16 +2884,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       28,
        40,
        42,
        37,
        37,
        38,
        40,
-       46
+       46,
+       51
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -2624,14 +2945,75 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       29,
        41,
        43,
        38,
        38,
        39,
        41,
-       47
+       47,
+       52
+      ],
+      "observations": 19,
+      "first_seen": 1796400092
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
+      ],
+      "time_windows": 15
+     }
+    },
+    {
+     "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+     "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+     "time": "12-04 23:00",
+     "ts": 1796396400,
+     "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
+     "source": "KDnuggets",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "332f55f19b83",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:332f55f19b83",
+     "cluster_size": 1,
+     "sources": [
+      "KDnuggets"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "KDnuggets",
+       "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+       "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       30,
+       42,
+       44,
+       39,
+       39,
+       40,
+       42,
+       53
       ],
       "observations": 18,
       "first_seen": 1796400092
@@ -2643,7 +3025,7 @@ window.DATA = {
        "en"
       ],
       "agenda_layers": [
-       "primary"
+       "media"
       ],
       "time_windows": 15
      }
@@ -2685,16 +3067,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       33,
        44,
        46,
        41,
        41,
        42,
        43,
-       48
+       48,
+       54
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1796384285
      },
      "resonance": {
@@ -2746,16 +3128,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       35,
        45,
        47,
        42,
        42,
        43,
        44,
-       49
+       49,
+       55
       ],
-      "observations": 16,
+      "observations": 17,
       "first_seen": 1796457398
      },
      "resonance": {
@@ -2808,16 +3190,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       36,
        46,
        48,
        43,
        43,
        44,
        45,
-       50
+       50,
+       56
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1796384285
      },
      "resonance": {
@@ -2869,16 +3251,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       38,
        47,
        49,
        44,
        44,
        45,
        46,
-       51
+       51,
+       57
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1796384285
      },
      "resonance": {
@@ -2930,16 +3312,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       39,
        48,
        50,
        45,
        45,
        46,
        47,
-       52
+       52,
+       58
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -2991,16 +3373,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       40,
        49,
        51,
        46,
        46,
        47,
        48,
-       53
+       53,
+       59
       ],
-      "observations": 20,
+      "observations": 21,
       "first_seen": 1796359848
      },
      "resonance": {
@@ -3052,16 +3434,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       41,
        50,
        52,
        47,
        47,
        48,
        49,
-       54
+       54,
+       60
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -3113,16 +3495,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       45,
        54,
        56,
        51,
        51,
        51,
        52,
-       55
+       55,
+       61
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -3174,16 +3556,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       46,
        55,
        57,
        52,
        52,
        52,
        53,
-       56
+       56,
+       62
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -3235,16 +3617,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       48,
        57,
        58,
        53,
        53,
        53,
        54,
-       57
+       57,
+       63
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -3296,16 +3678,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       50,
        59,
        60,
        55,
        55,
        55,
        55,
-       58
+       58,
+       64
       ],
-      "observations": 23,
+      "observations": 24,
       "first_seen": 1796288865
      },
      "resonance": {
@@ -3319,67 +3701,6 @@ window.DATA = {
       ],
       "time_windows": 19
      }
-    },
-    {
-     "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-     "url": "https://bair.berkeley.edu/blog/2026/12/02/peel",
-     "time": "12-02 17:00",
-     "ts": 1796202000,
-     "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-p",
-     "source": "BAIR Blog",
-     "agenda_layer": "primary",
-     "language": "en",
-     "id": "b6e000142437",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b6e000142437",
-     "cluster_size": 1,
-     "sources": [
-      "BAIR Blog"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "primary"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BAIR Blog",
-       "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-       "url": "https://bair.berkeley.edu/blog/2026/12/02/peel"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       54,
-       62,
-       63,
-       57,
-       57,
-       56,
-       56,
-       59
-      ],
-      "observations": 16,
-      "first_seen": 1796457398
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "primary"
-      ],
-      "time_windows": 13
-     }
     }
    ]
   },
@@ -3389,6 +3710,614 @@ window.DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
+     "url": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
+     "time": "12-09 19:11",
+     "ts": 1796814687,
+     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power el",
+     "source": "Semiconductor Today",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "d501b8da02bc",
+     "keywords_zh": [
+      "半导体 / 芯片"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d501b8da02bc",
+     "cluster_size": 1,
+     "sources": [
+      "Semiconductor Today"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Semiconductor Today",
+       "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
+       "url": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Airbus opens Belfast in-house aerospace training centre",
+     "url": "https://www.electronicsweekly.com/news/design/stem/airbus-opens-belfast-in-house-aerospace-training-centre-2026-12",
+     "time": "12-09 18:36",
+     "ts": 1796812597,
+     "summary": "Airbus has officially opened an in-house training centre in Belfast, designed to work alongside its A220 production teams. It will give trainees hands-on, production-ready experience before transitioning onto the shop [&#8230;] The post Air",
+     "source": "Electronics Weekly",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "8be8989ac651",
+     "keywords_zh": [
+      "半导体 / 芯片"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8be8989ac651",
+     "cluster_size": 1,
+     "sources": [
+      "Electronics Weekly"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Electronics Weekly",
+       "title": "Airbus opens Belfast in-house aerospace training centre",
+       "url": "https://www.electronicsweekly.com/news/design/stem/airbus-opens-belfast-in-house-aerospace-training-centre-2026-12"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Nscale pulls out of Anyscale deal",
+     "url": "https://www.electronicsweekly.com/news/business/nscale-pulls-out-of-anyscale-deal-2026-12",
+     "time": "12-09 18:18",
+     "ts": 1796811489,
+     "summary": "Nscale, the London neocloud, has pulled out of a $1.65 billion, all-share deal to buy Anyscale &#8211; a software platform built around the open-source Ray framework used by engineering teams [&#8230;] The post Nscale pulls out of Anyscale ",
+     "source": "Electronics Weekly",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "0340c223236d",
+     "keywords_zh": [
+      "半导体 / 芯片"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:0340c223236d",
+     "cluster_size": 1,
+     "sources": [
+      "Electronics Weekly"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Electronics Weekly",
+       "title": "Nscale pulls out of Anyscale deal",
+       "url": "https://www.electronicsweekly.com/news/business/nscale-pulls-out-of-anyscale-deal-2026-12"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
+     "url": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency",
+     "time": "12-09 16:55",
+     "ts": 1796806556,
+     "summary": "Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engine",
+     "source": "EE Times",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "5289c4964f58",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5289c4964f58",
+     "cluster_size": 1,
+     "sources": [
+      "EE Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "EE Times",
+       "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
+       "url": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
+     "url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection",
+     "time": "12-09 16:40",
+     "ts": 1796805604,
+     "summary": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared first on EE Times.",
+     "source": "EE Times",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "0970e7d04694",
+     "keywords_zh": [
+      "半导体 / 芯片"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:0970e7d04694",
+     "cluster_size": 1,
+     "sources": [
+      "EE Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "EE Times",
+       "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
+       "url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
+     "url": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets",
+     "time": "12-09 16:03",
+     "ts": 1796803400,
+     "summary": "Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared",
+     "source": "Semiconductor Engineering",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "273c3fc0190f",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:273c3fc0190f",
+     "cluster_size": 1,
+     "sources": [
+      "Semiconductor Engineering"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Semiconductor Engineering",
+       "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
+       "url": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Rethinking Humanoid Control",
+     "url": "https://semiengineering.com/rethinking-humanoid-control",
+     "time": "12-09 16:02",
+     "ts": 1796803363,
+     "summary": "Learn how Menlo Research runs humanoid robot control and AI inference on one Arm Linux system, coordinating 25 motors within a clear 5 ms control budget The post Rethinking Humanoid Control appeared first on Semiconductor Engineering.",
+     "source": "Semiconductor Engineering",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "0dd1648bfef9",
+     "keywords_zh": [
+      "人工智能",
+      "机器人"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "太极实业"
+     ],
+     "relevance_score": 2,
+     "topic_id": "story:0dd1648bfef9",
+     "cluster_size": 1,
+     "sources": [
+      "Semiconductor Engineering"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Semiconductor Engineering",
+       "title": "Rethinking Humanoid Control",
+       "url": "https://semiengineering.com/rethinking-humanoid-control"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance",
+     "url": "https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance",
+     "time": "12-09 16:02",
+     "ts": 1796803354,
+     "summary": "How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared firs",
+     "source": "Semiconductor Engineering",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "fa0ac3afdb49",
+     "keywords_zh": [
+      "人工智能",
+      "数据中心"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "兆易创新"
+     ],
+     "relevance_score": 5,
+     "topic_id": "story:fa0ac3afdb49",
+     "cluster_size": 1,
+     "sources": [
+      "Semiconductor Engineering"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Semiconductor Engineering",
+       "title": "Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance",
+       "url": "https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem",
+     "url": "https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem",
+     "time": "12-09 16:01",
+     "ts": 1796803297,
+     "summary": "A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI. The post Efficient Computer: A Data Flow Approach To Edge AI&#8217;s Energy Problem appeared first on Semiconductor Engineering.",
+     "source": "Semiconductor Engineering",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "b3dbbba64152",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "太极实业"
+     ],
+     "relevance_score": 2,
+     "topic_id": "story:b3dbbba64152",
+     "cluster_size": 1,
+     "sources": [
+      "Semiconductor Engineering"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Semiconductor Engineering",
+       "title": "Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem",
+       "url": "https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       9
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Chimera GPNPU Versus SIMT For Edge Inference",
+     "url": "https://semiengineering.com/chimera-gpnpu-versus-simt-for-edge-inference",
+     "time": "12-09 16:01",
+     "ts": 1796803287,
+     "summary": "Where the difference is measurable. The post Chimera GPNPU Versus SIMT For Edge Inference appeared first on Semiconductor Engineering.",
+     "source": "Semiconductor Engineering",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "f4d9d2318566",
+     "keywords_zh": [
+      "半导体 / 芯片"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "太极实业"
+     ],
+     "relevance_score": 2,
+     "topic_id": "story:f4d9d2318566",
+     "cluster_size": 1,
+     "sources": [
+      "Semiconductor Engineering"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Semiconductor Engineering",
+       "title": "Chimera GPNPU Versus SIMT For Edge Inference",
+       "url": "https://semiengineering.com/chimera-gpnpu-versus-simt-for-edge-inference"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Optimize AI Data Center Compute From Chip to Rack",
+     "url": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack",
+     "time": "12-09 16:01",
+     "ts": 1796803276,
+     "summary": "Maximizing performance per watt while managing power, thermal, memory, and interconnect constraints from chip to rack. The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering.",
+     "source": "Semiconductor Engineering",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "98992239c7e9",
+     "keywords_zh": [
+      "人工智能",
+      "数据中心"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "兆易创新",
+      "太极实业"
+     ],
+     "relevance_score": 3,
+     "topic_id": "story:98992239c7e9",
+     "cluster_size": 1,
+     "sources": [
+      "Semiconductor Engineering"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Semiconductor Engineering",
+       "title": "Optimize AI Data Center Compute From Chip to Rack",
+       "url": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       11
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Samsung buys datacentre cooling company for $14.5bn",
      "url": "https://www.electronicsweekly.com/news/business/samsung-buys-datacentre-cooling-company-for-14-5bn-2026-12",
@@ -3424,11 +4353,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       12
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -3478,11 +4408,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       13
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -3532,11 +4463,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       14
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -3586,123 +4518,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       15
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Q3 DRAM revenue up 24.5% to $193bn",
-     "url": "https://www.electronicsweekly.com/news/business/q3-dram-revenue-up-24-5-to-193bn-2026-12",
-     "time": "12-09 14:07",
-     "ts": 1796796441,
-     "summary": "Q3 DRAM industry revenue rose 24.5% QoQ to more than $192.6 billion, says TrendForce. Q4 conventional DRAM contract prices are projected to rise 10–15% QoQ, while overall DRAM contract prices, [&#8230;] The post Q3 DRAM revenue up 24.5% to ",
-     "source": "Electronics Weekly",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "f42c8e24c70c",
-     "keywords_zh": [
-      "DRAM"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "兆易创新"
-     ],
-     "relevance_score": 5,
-     "topic_id": "story:f42c8e24c70c",
-     "cluster_size": 1,
-     "sources": [
-      "Electronics Weekly"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Electronics Weekly",
-       "title": "Q3 DRAM revenue up 24.5% to $193bn",
-       "url": "https://www.electronicsweekly.com/news/business/q3-dram-revenue-up-24-5-to-193bn-2026-12"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       5
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Top Ten Smartphone Vendors In Q3",
-     "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-smartphone-vendors-in-q3-2026-12",
-     "time": "12-09 09:01",
-     "ts": 1796778081,
-     "summary": "Thanks to IDC for this one – the top 10 mobile phone vendors in Q3 2026 Samsung Apple Xiaomi OPPO Vivo Transsion Honor Motorola (Lenovo) Realme Huawei / Google The post Top Ten Smartphone Vendors In Q3 appeared first on Electronics Weekly.",
-     "source": "Electronics Weekly",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "c8e4e80899b4",
-     "keywords_zh": [
-      "谷歌",
-      "三星电子",
-      "苹果"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c8e4e80899b4",
-     "cluster_size": 1,
-     "sources": [
-      "Electronics Weekly"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Electronics Weekly",
-       "title": "Top Ten Smartphone Vendors In Q3",
-       "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-smartphone-vendors-in-q3-2026-12"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       6
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -3753,11 +4574,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       16
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -3807,11 +4629,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       17
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -3864,9 +4687,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        1,
-       9
+       9,
+       18
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -3919,9 +4743,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        6,
-       10
+       10,
+       19
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -3971,12 +4796,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        9,
-       11
+       11,
+       20
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -4026,13 +4852,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        2,
        11,
-       12
+       12,
+       21
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -4082,13 +4909,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        3,
        12,
-       13
+       13,
+       22
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -4138,13 +4966,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        4,
        13,
-       14
+       14,
+       23
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -4194,14 +5023,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        1,
        7,
        16,
-       15
+       15,
+       24
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -4251,366 +5081,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        5,
        11,
        18,
-       16
-      ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
-     "url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control",
-     "time": "12-08 16:06",
-     "ts": 1796717201,
-     "summary": "Connecting information from the wafer surface, edge, and backside to support better manufacturing decisions. The post Extending Advanced Inspection and Metrology Into Front-End Process Control appeared first on Semiconductor Engineering.",
-     "source": "Semiconductor Engineering",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "aef2489f1664",
-     "keywords_zh": [
-      "半导体 / 芯片"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "太极实业"
-     ],
-     "relevance_score": 2,
-     "topic_id": "story:aef2489f1664",
-     "cluster_size": 1,
-     "sources": [
-      "Semiconductor Engineering"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Semiconductor Engineering",
-       "title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
-       "url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       8,
-       14,
-       19,
-       17
-      ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology",
-     "url": "https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology",
-     "time": "12-08 16:04",
-     "ts": 1796717085,
-     "summary": "Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automation, analytical software, and radiation-dose control. The post Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Met",
-     "source": "Semiconductor Engineering",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "7a5abc06c9a1",
-     "keywords_zh": [
-      "先进封装"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7a5abc06c9a1",
-     "cluster_size": 1,
-     "sources": [
-      "Semiconductor Engineering"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Semiconductor Engineering",
-       "title": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology",
-       "url": "https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       9,
-       15,
-       20,
-       18
-      ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "Photonics Qualification Faces High-Volume Test",
-     "url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test",
-     "time": "12-08 16:03",
-     "ts": 1796717034,
-     "summary": "Shifts in optical performance after assembly are forcing manufacturers to rethink how and when optical engines should be qualified. The post Photonics Qualification Faces High-Volume Test appeared first on Semiconductor Engineering.",
-     "source": "Semiconductor Engineering",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "e1227da059e0",
-     "keywords_zh": [
-      "半导体 / 芯片"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "太极实业"
-     ],
-     "relevance_score": 2,
-     "topic_id": "story:e1227da059e0",
-     "cluster_size": 1,
-     "sources": [
-      "Semiconductor Engineering"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Semiconductor Engineering",
-       "title": "Photonics Qualification Faces High-Volume Test",
-       "url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       10,
        16,
-       21,
-       19
+       25
       ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "New Frontiers In Multimodal Analytics",
-     "url": "https://semiengineering.com/new-frontiers-in-multimodal-analytics",
-     "time": "12-08 16:02",
-     "ts": 1796716945,
-     "summary": "Machine learning analytics enables better outlier detection and data connections in test insertions and in the field. The post New Frontiers In Multimodal Analytics appeared first on Semiconductor Engineering.",
-     "source": "Semiconductor Engineering",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "f9f7a5fc3225",
-     "keywords_zh": [
-      "半导体 / 芯片"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "太极实业"
-     ],
-     "relevance_score": 2,
-     "topic_id": "story:f9f7a5fc3225",
-     "cluster_size": 1,
-     "sources": [
-      "Semiconductor Engineering"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Semiconductor Engineering",
-       "title": "New Frontiers In Multimodal Analytics",
-       "url": "https://semiengineering.com/new-frontiers-in-multimodal-analytics"
-      }
-     ],
-     "trajectory": {
-      "label": "surge",
-      "points": [
-       12,
-       18,
-       23,
-       20
-      ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine",
-     "url": "https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine",
-     "time": "12-08 16:02",
-     "ts": 1796716943,
-     "summary": "A new architecture combines the data platform, scalable compute, agentic AI, and edge deployment. The post Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine appeared first on Semiconductor Engineering.",
-     "source": "Semiconductor Engineering",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "7c85ce50e085",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "太极实业"
-     ],
-     "relevance_score": 2,
-     "topic_id": "story:7c85ce50e085",
-     "cluster_size": 1,
-     "sources": [
-      "Semiconductor Engineering"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Semiconductor Engineering",
-       "title": "Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine",
-       "url": "https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine"
-      }
-     ],
-     "trajectory": {
-      "label": "surge",
-      "points": [
-       13,
-       19,
-       24,
-       21
-      ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "Beyond The Silicon Age: Part 1",
-     "url": "https://semiengineering.com/beyond-the-silicon-age-part-1",
-     "time": "12-08 16:01",
-     "ts": 1796716896,
-     "summary": "How advanced manufacturing technologies are challenging traditional semiconductor production. The post Beyond The Silicon Age: Part 1 appeared first on Semiconductor Engineering.",
-     "source": "Semiconductor Engineering",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "ecff2d57e4d6",
-     "keywords_zh": [
-      "半导体 / 芯片"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "太极实业"
-     ],
-     "relevance_score": 2,
-     "topic_id": "story:ecff2d57e4d6",
-     "cluster_size": 1,
-     "sources": [
-      "Semiconductor Engineering"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Semiconductor Engineering",
-       "title": "Beyond The Silicon Age: Part 1",
-       "url": "https://semiengineering.com/beyond-the-silicon-age-part-1"
-      }
-     ],
-     "trajectory": {
-      "label": "surge",
-      "points": [
-       14,
-       20,
-       25,
-       22
-      ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -4660,13 +5139,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        21,
        26,
-       23
+       23,
+       26
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -4717,76 +5197,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        1,
        7,
        21,
        25,
        28,
-       24
+       24,
+       27
       ],
-      "observations": 6,
-      "first_seen": 1796676615
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 5
-     }
-    },
-    {
-     "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
-     "url": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027",
-     "time": "12-08 03:00",
-     "ts": 1796670000,
-     "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times.",
-     "source": "EE Times",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "42e897864d7f",
-     "keywords_zh": [
-      "人工智能",
-      "数据中心"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:42e897864d7f",
-     "cluster_size": 1,
-     "sources": [
-      "EE Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "EE Times",
-       "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
-       "url": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027"
-      }
-     ],
-     "trajectory": {
-      "label": "surge",
-      "points": [
-       2,
-       8,
-       22,
-       26,
-       29,
-       25
-      ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -4836,16 +5257,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
        4,
        9,
        23,
        27,
        30,
-       26
+       26,
+       28
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -4858,125 +5280,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 5
-     }
-    },
-    {
-     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
-     "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff",
-     "time": "12-07 23:00",
-     "ts": 1796655600,
-     "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves ",
-     "source": "EE Times",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "b3aef56bba15",
-     "keywords_zh": [
-      "半导体 / 芯片"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b3aef56bba15",
-     "cluster_size": 1,
-     "sources": [
-      "EE Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "EE Times",
-       "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
-       "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff"
-      }
-     ],
-     "trajectory": {
-      "label": "surge",
-      "points": [
-       8,
-       10,
-       24,
-       28,
-       31,
-       27
-      ],
-      "observations": 6,
-      "first_seen": 1796676615
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 5
-     }
-    },
-    {
-     "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
-     "url": "https://www.semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
-     "time": "12-07 18:05",
-     "ts": 1796637900,
-     "summary": "The US Department of Energy’s Office of Critical Minerals and Energy Innovation (CMEI) says that PowerAmerica (a US Department of Energy Manufacturing USA Institute) has awarded $20.8m in total funding (including $11.3m in cost-share) to 24",
-     "source": "Semiconductor Today",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "2d52460a0242",
-     "keywords_zh": [
-      "半导体 / 芯片"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2d52460a0242",
-     "cluster_size": 1,
-     "sources": [
-      "Semiconductor Today"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Semiconductor Today",
-       "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
-       "url": "https://www.semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml"
-      }
-     ],
-     "trajectory": {
-      "label": "surge",
-      "points": [
-       6,
-       14,
-       14,
-       27,
-       30,
-       32,
-       28
-      ],
-      "observations": 7,
-      "first_seen": 1796653103
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 6
      }
     },
     {
@@ -5014,16 +5317,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
        2,
        16,
        20,
        34,
        35,
+       29,
        29
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796631924
      },
      "resonance": {
@@ -5073,18 +5377,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
-       15,
        17,
        21,
        20,
        31,
        35,
        36,
+       30,
        30
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1796617611
      },
      "resonance": {
@@ -5137,18 +5441,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
-       16,
        18,
        22,
        21,
        32,
        36,
        37,
+       31,
        31
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1796574381
      },
      "resonance": {
@@ -5198,18 +5502,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
-       20,
        22,
        25,
        24,
        35,
        38,
        38,
+       32,
        32
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -5259,18 +5563,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
-       13,
        17,
        21,
        23,
        26,
        39,
        39,
+       33,
        33
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -5320,18 +5624,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
-       28,
        30,
        31,
        31,
        31,
        40,
        40,
+       34,
        34
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796384285
      },
      "resonance": {
@@ -5381,18 +5685,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
-       39,
        41,
        40,
        34,
        34,
        41,
        41,
+       35,
        35
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1796288865
      },
      "resonance": {
@@ -5415,6 +5719,222 @@ window.DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "ABB Robotics and Meltio bring on-demand metal parts production to US factories",
+     "url": "https://roboticsandautomationnews.com/2026/12/09/abb-robotics-and-meltio-bring-on-demand-metal-parts-production-to-us-factories/108352",
+     "time": "12-09 19:30",
+     "ts": 1796815848,
+     "summary": "ABB Robotics and Meltio are expanding their partnership to help US manufacturers produce and repair metal parts on-site, using a US-assembled robot cell that combines industrial robotics with metal 3D printing. The companies say the Meltio ",
+     "source": "Robotics & Automation",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "2619b86d01e0",
+     "keywords_zh": [
+      "机器人"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2619b86d01e0",
+     "cluster_size": 1,
+     "sources": [
+      "Robotics & Automation"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Robotics & Automation",
+       "title": "ABB Robotics and Meltio bring on-demand metal parts production to US factories",
+       "url": "https://roboticsandautomationnews.com/2026/12/09/abb-robotics-and-meltio-bring-on-demand-metal-parts-production-to-us-factories/108352"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Logic wins $1 million defense logistics contract for warehouse robotics",
+     "url": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353",
+     "time": "12-09 19:20",
+     "ts": 1796815235,
+     "summary": "Logic has been awarded an approximately $1 million contract by the US Defense Logistics Agency to develop and test its autonomous warehouse and inventory management technology. The 12-month Phase II Small Business Innovation Research effort",
+     "source": "Robotics & Automation",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "d908a011a78e",
+     "keywords_zh": [
+      "机器人"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d908a011a78e",
+     "cluster_size": 1,
+     "sources": [
+      "Robotics & Automation"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Robotics & Automation",
+       "title": "Logic wins $1 million defense logistics contract for warehouse robotics",
+       "url": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "How in-mould closing automation improves flip-top cap production",
+     "url": "https://roboticsandautomationnews.com/2026/12/09/how-in-mould-closing-automation-improves-flip-top-cap-production/108347",
+     "time": "12-09 18:52",
+     "ts": 1796813551,
+     "summary": "Flip-top lids are widely used on foodstuffs, personal care and domestic items. Good functioning of this type of lid includes a functional hinge, correct lid to body fit and non-marking demoulding. All the cavities of a multi-cavity mould mu",
+     "source": "Robotics & Automation",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "850836f9af63",
+     "keywords_zh": [
+      "机器人 / 自动化"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:850836f9af63",
+     "cluster_size": 1,
+     "sources": [
+      "Robotics & Automation"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Robotics & Automation",
+       "title": "How in-mould closing automation improves flip-top cap production",
+       "url": "https://roboticsandautomationnews.com/2026/12/09/how-in-mould-closing-automation-improves-flip-top-cap-production/108347"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
+     "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs",
+     "time": "12-09 18:49",
+     "ts": 1796813366,
+     "summary": "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of sh",
+     "source": "Robohub",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "32c35ad36111",
+     "keywords_zh": [
+      "机器人 / 自动化"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:32c35ad36111",
+     "cluster_size": 1,
+     "sources": [
+      "Robohub"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Robohub",
+       "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
+       "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
      "url": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342",
@@ -5451,16 +5971,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "decay",
       "points": [
        3,
        3,
-       3,
        4,
        4,
        4,
        4,
-       1
+       1,
+       5
       ],
       "observations": 24,
       "first_seen": 1790850550
@@ -5474,7 +5994,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 19
+      "time_windows": 18
      }
     },
     {
@@ -5513,11 +6033,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -5567,11 +6088,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       7
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -5621,173 +6143,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       8
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Humanoid robot prices up to 78 percent higher in UK than US, survey finds",
-     "url": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328",
-     "time": "12-09 06:58",
-     "ts": 1796770702,
-     "summary": "UK buyers of two humanoid robot models face substantially higher advertised prices than their US counterparts, according to a comparison by Jaemi Robot Guide. The guide compared retail prices for 24 robots sold in the UK and US in December ",
-     "source": "Robotics & Automation",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "b365aaa0e6a1",
-     "keywords_zh": [
-      "机器人"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b365aaa0e6a1",
-     "cluster_size": 1,
-     "sources": [
-      "Robotics & Automation"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Robotics & Automation",
-       "title": "Humanoid robot prices up to 78 percent higher in UK than US, survey finds",
-       "url": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       5
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "COSYS explores humanoid robots for internal parcel distribution",
-     "url": "https://roboticsandautomationnews.com/2026/12/08/cosys-explores-humanoid-robots-for-internal-parcel-distribution/108325",
-     "time": "12-09 06:54",
-     "ts": 1796770456,
-     "summary": "Intralogistics software provider COSYS says digital parcel management could help businesses prepare for the use of humanoid robots in internal mail distribution. The company identifies deliveries between central mailrooms, administrative bu",
-     "source": "Robotics & Automation",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "7a665c1305cb",
-     "keywords_zh": [
-      "机器人 / 自动化"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7a665c1305cb",
-     "cluster_size": 1,
-     "sources": [
-      "Robotics & Automation"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Robotics & Automation",
-       "title": "COSYS explores humanoid robots for internal parcel distribution",
-       "url": "https://roboticsandautomationnews.com/2026/12/08/cosys-explores-humanoid-robots-for-internal-parcel-distribution/108325"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       6
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Oxa gains TÜV SÜD safety certification for autonomous terminal tractor using physical AI",
-     "url": "https://roboticsandautomationnews.com/2026/12/08/oxa-gains-tuv-sud-safety-certification-for-autonomous-terminal-tractor-using-physical-ai/108320",
-     "time": "12-09 05:09",
-     "ts": 1796764140,
-     "summary": "Oxford-based autonomous vehicle technology developer Oxa has launched NexSys, a physical AI platform for industrial mobile autonomy, with its first autonomous terminal tractor model receiving functional safety certification from TÜV SÜD. Ox",
-     "source": "Robotics & Automation",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "34aab47021f7",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:34aab47021f7",
-     "cluster_size": 1,
-     "sources": [
-      "Robotics & Automation"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Robotics & Automation",
-       "title": "Oxa gains TÜV SÜD safety certification for autonomous terminal tractor using physical AI",
-       "url": "https://roboticsandautomationnews.com/2026/12/08/oxa-gains-tuv-sud-safety-certification-for-autonomous-terminal-tractor-using-physical-ai/108320"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       7
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -5837,12 +6198,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
-       8
+       8,
+       9
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -5892,13 +6254,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        5,
-       9
+       9,
+       10
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -5954,9 +6317,10 @@ window.DATA = {
        1,
        5,
        9,
-       10
+       10,
+       11
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -6012,9 +6376,10 @@ window.DATA = {
        2,
        6,
        10,
-       11
+       11,
+       12
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -6071,9 +6436,10 @@ window.DATA = {
        9,
        10,
        11,
-       12
+       12,
+       13
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -6126,15 +6492,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        7,
-       7,
        8,
        10,
        10,
        11,
        12,
-       13
+       13,
+       14
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1796487950
      },
      "resonance": {
@@ -6191,9 +6557,10 @@ window.DATA = {
        11,
        12,
        13,
-       14
+       14,
+       15
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -6247,15 +6614,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        8,
-       8,
        10,
        12,
        12,
        13,
        14,
-       15
+       15,
+       16
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -6308,15 +6675,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        10,
-       10,
        12,
        14,
        14,
        15,
        16,
-       16
+       16,
+       17
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -6369,15 +6736,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        11,
-       11,
        13,
        15,
        15,
        16,
        17,
-       17
+       17,
+       18
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1796400092
      },
      "resonance": {
@@ -6400,6 +6767,276 @@ window.DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "Automakers' November shares of China's NEV exports: BYD leads with 30.7%, Tesla falls to 5.7%",
+     "url": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports",
+     "time": "12-09 19:21",
+     "ts": 1796815299,
+     "summary": "BYD exported 168,429 NEVs in November, with its market share rising 2.4 percentage points from October. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "1a4ddaf053c3",
+     "keywords_zh": [
+      "汽车 / 新能源车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1a4ddaf053c3",
+     "cluster_size": 1,
+     "sources": [
+      "CnEVPost"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CnEVPost",
+       "title": "Automakers' November shares of China's NEV exports: BYD leads with 30.7%, Tesla falls to 5.7%",
+       "url": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "This Kia EV9 Has Had No Repairs In 183,000 Miles. That's Not Even The Most Surprising Part",
+     "url": "https://insideevs.com/news/818188/kia-ev9-only-charged-to-100-no-services-ownership-review",
+     "time": "12-09 19:09",
+     "ts": 1796814547,
+     "summary": "Everybody says that typical EV batteries should regularly be charged to 80% for longevity. That hasn’t happened here.",
+     "source": "InsideEVs",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "ad2a0fd5b608",
+     "keywords_zh": [
+      "新能源汽车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ad2a0fd5b608",
+     "cluster_size": 1,
+     "sources": [
+      "InsideEVs"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "InsideEVs",
+       "title": "This Kia EV9 Has Had No Repairs In 183,000 Miles. That's Not Even The Most Surprising Part",
+       "url": "https://insideevs.com/news/818188/kia-ev9-only-charged-to-100-no-services-ownership-review"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Li Auto enters Hong Kong with right-hand-drive Mega MPV, eyes Singapore, Australia, and New Zealand next",
+     "url": "https://cnevpost.com/2026/12/09/li-auto-enters-hk-rhd-mega",
+     "time": "12-09 18:36",
+     "ts": 1796812562,
+     "summary": "Following the Mega, Li Auto will introduce the Li 6, the overseas version of its 5-seat all-electric SUV Li i6, in right-hand-drive markets. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "f221724632b9",
+     "keywords_zh": [
+      "汽车 / 新能源车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f221724632b9",
+     "cluster_size": 1,
+     "sources": [
+      "CnEVPost"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CnEVPost",
+       "title": "Li Auto enters Hong Kong with right-hand-drive Mega MPV, eyes Singapore, Australia, and New Zealand next",
+       "url": "https://cnevpost.com/2026/12/09/li-auto-enters-hk-rhd-mega"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Automakers' share in China's NEV market in November: BYD leads with 22%, Tesla returns to top 10",
+     "url": "https://cnevpost.com/2026/12/09/automakers-share-china-nev-market-nov-2026",
+     "time": "12-09 17:49",
+     "ts": 1796809743,
+     "summary": "Tesla China ranked sixth with retail sales of 54,591 vehicles, up 519.2% month on month. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "12955828e934",
+     "keywords_zh": [
+      "汽车 / 新能源车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:12955828e934",
+     "cluster_size": 1,
+     "sources": [
+      "CnEVPost"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CnEVPost",
+       "title": "Automakers' share in China's NEV market in November: BYD leads with 22%, Tesla returns to top 10",
+       "url": "https://cnevpost.com/2026/12/09/automakers-share-china-nev-market-nov-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Hundreds Of New EV Fast Chargers Are Coming To Michigan",
+     "url": "https://insideevs.com/news/818173/michigan-new-ev-fast-chargers-nevi-funding",
+     "time": "12-09 17:41",
+     "ts": 1796809306,
+     "summary": "Nearly $47 million in federal funding has been awarded to build 71 new EV charging stations throughout the state.",
+     "source": "InsideEVs",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "429fb86fe03a",
+     "keywords_zh": [
+      "新能源汽车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:429fb86fe03a",
+     "cluster_size": 1,
+     "sources": [
+      "InsideEVs"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "InsideEVs",
+       "title": "Hundreds Of New EV Fast Chargers Are Coming To Michigan",
+       "url": "https://insideevs.com/news/818173/michigan-new-ev-fast-chargers-nevi-funding"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "VW leaders split over bringing Xpeng-developed architecture to Europe",
      "url": "https://cnevpost.com/2026/12/09/vw-leaders-split-bringing-xpeng-architecture-europe",
@@ -6435,11 +7072,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6489,11 +7127,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       7
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6543,11 +7182,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6597,11 +7237,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6651,11 +7292,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       5
+       5,
+       10
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6705,16 +7347,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "surge",
       "points": [
-       6
+       47,
+       11
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 2,
       "languages": [
        "en"
       ],
@@ -6759,11 +7402,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       12
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6813,11 +7457,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       13
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6867,11 +7512,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       9
+       9,
+       14
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6921,11 +7567,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       10
+       10,
+       15
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -6978,9 +7625,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        1,
-       11
+       11,
+       16
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -7033,9 +7681,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        2,
-       12
+       12,
+       17
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -7085,12 +7734,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        18,
-       13
+       13,
+       18
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -7143,9 +7793,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        4,
-       14
+       14,
+       19
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -7198,288 +7849,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        5,
-       15
-      ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Tesla Loses Another Senior Executive As Battery Production Chief Departs: Report",
-     "url": "https://insideevs.com/news/818076/tesla-battery-production-chief-exits",
-     "time": "12-08 22:25",
-     "ts": 1796739915,
-     "summary": "Bonne Eggleston oversaw the development and production of Tesla's homegrown cells, which are now used in several of its EVs.",
-     "source": "InsideEVs",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "7bc9fc1995df",
-     "keywords_zh": [
-      "汽车 / 新能源车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7bc9fc1995df",
-     "cluster_size": 1,
-     "sources": [
-      "InsideEVs"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "InsideEVs",
-       "title": "Tesla Loses Another Senior Executive As Battery Production Chief Departs: Report",
-       "url": "https://insideevs.com/news/818076/tesla-battery-production-chief-exits"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       2,
-       9,
-       16
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Huawei-backed Aito to launch updated M7 SUV on December 15",
-     "url": "https://cnevpost.com/2026/12/08/aito-to-launch-updated-m7-dec-15",
-     "time": "12-08 22:05",
-     "ts": 1796738700,
-     "summary": "Test-drive vehicles for the new Aito M7 are arriving at 936 stores across 228 Chinese cities after its debut on November 23. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "d9e5b6d34cd7",
-     "keywords_zh": [
-      "汽车 / 新能源车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:d9e5b6d34cd7",
-     "cluster_size": 1,
-     "sources": [
-      "CnEVPost"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CnEVPost",
-       "title": "Huawei-backed Aito to launch updated M7 SUV on December 15",
-       "url": "https://cnevpost.com/2026/12/08/aito-to-launch-updated-m7-dec-15"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       3,
-       10,
-       17
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "FAW-VW to officially launch ID. AURA L5 electric sedan on December 17",
-     "url": "https://cnevpost.com/2026/12/08/faw-vw-to-launch-id-aura-l5-dec-17",
-     "time": "12-08 20:29",
-     "ts": 1796732978,
-     "summary": "The ID. AURA L5 is the first electric sedan in FAW-Volkswagen's ID. AURA lineup and became available for reservations in November. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "a252115be03f",
-     "keywords_zh": [
-      "汽车 / 新能源车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:a252115be03f",
-     "cluster_size": 1,
-     "sources": [
-      "CnEVPost"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CnEVPost",
-       "title": "FAW-VW to officially launch ID. AURA L5 electric sedan on December 17",
-       "url": "https://cnevpost.com/2026/12/08/faw-vw-to-launch-id-aura-l5-dec-17"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       5,
-       12,
-       18
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Nio November deliveries breakdown: ES8 and ES9 see sequential declines, Firefly becomes group's best-selling model",
-     "url": "https://cnevpost.com/2026/12/08/nio-nov-2026-deliveries-breakdown",
-     "time": "12-08 19:37",
-     "ts": 1796729829,
-     "summary": "The ES8 and ES9 delivered 7,500 and 6,413 units in November, respectively, together accounting for 86.16% of the Nio main brand's deliveries. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "8ccb44cac68d",
-     "keywords_zh": [
-      "汽车 / 新能源车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:8ccb44cac68d",
-     "cluster_size": 1,
-     "sources": [
-      "CnEVPost"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CnEVPost",
-       "title": "Nio November deliveries breakdown: ES8 and ES9 see sequential declines, Firefly becomes group's best-selling model",
-       "url": "https://cnevpost.com/2026/12/08/nio-nov-2026-deliveries-breakdown"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       7,
-       13,
-       19
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "VW Developed EV Tech For China. The Electric Golf Could Use It, Too",
-     "url": "https://insideevs.com/news/818048/vw-golf-ev-china-tech",
-     "time": "12-08 16:59",
-     "ts": 1796720345,
-     "summary": "The electric Golf could borrow motors and battery tech from cars VW developed for Chinese buyers.",
-     "source": "InsideEVs",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "0c46b4398c3a",
-     "keywords_zh": [
-      "新能源汽车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0c46b4398c3a",
-     "cluster_size": 1,
-     "sources": [
-      "InsideEVs"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "InsideEVs",
-       "title": "VW Developed EV Tech For China. The Electric Golf Could Use It, Too",
-       "url": "https://insideevs.com/news/818048/vw-golf-ev-china-tech"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       16,
+       15,
        20
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -7536,9 +7909,10 @@ window.DATA = {
        68,
        19,
        20,
+       21,
        21
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -7595,9 +7969,10 @@ window.DATA = {
        20,
        20,
        21,
+       22,
        22
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -7655,9 +8030,10 @@ window.DATA = {
        21,
        21,
        22,
+       23,
        23
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1796653103
      },
      "resonance": {
@@ -7715,9 +8091,10 @@ window.DATA = {
        22,
        22,
        23,
+       24,
        24
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1796653103
      },
      "resonance": {
@@ -7775,9 +8152,10 @@ window.DATA = {
        23,
        23,
        24,
+       25,
        25
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1796653103
      },
      "resonance": {
@@ -7829,16 +8207,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       54,
        62,
        23,
        24,
        24,
        24,
        25,
+       26,
        26
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1796617611
      },
      "resonance": {
@@ -7890,16 +8268,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       19,
        21,
        25,
        25,
        25,
        25,
        26,
+       27,
        27
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1796346564
      },
      "resonance": {
@@ -7951,16 +8329,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       21,
        22,
        26,
        26,
        26,
        26,
        27,
+       28,
        28
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -8012,16 +8390,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       22,
        23,
        27,
        27,
        27,
        27,
        28,
+       29,
        29
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -8045,22 +8423,22 @@ window.DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Brazil regulator approves charge that could cut distributed solar tariff benefit by 52.4%",
-     "url": "https://www.pv-magazine.com/2026/12/09/brazil-regulator-approves-charge-that-could-cut-distributed-solar-tariff-benefit-by-52-4",
-     "time": "12-09 15:45",
-     "ts": 1796802300,
-     "summary": "Brazil’s electricity regulator has approved a new charge that could reduce the tariff benefit for certain distributed generation consumers by 52.4% in 2027, prompting industry criticism over the lack of a completed assessment of distributed",
+     "title": "Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing",
+     "url": "https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing",
+     "time": "12-09 19:30",
+     "ts": 1796815837,
+     "summary": "The Chinese manufacturer’s new Avocado series features hybrid inverters with power outputs ranging from 5 kW to 10 kW and battery storage capacities of 10.24 kWh and 14.9 kWh. The systems support parallel operation, enabling a maximum stora",
      "source": "pv magazine",
      "agenda_layer": "industry",
      "language": "en",
-     "id": "9a14028b94a9",
+     "id": "8bcf1cd31b68",
      "keywords_zh": [
-      "能源 / 新能源"
+      "产品发布"
      ],
-     "event_type": "",
+     "event_type": "产品发布",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:9a14028b94a9",
+     "topic_id": "story:8bcf1cd31b68",
      "cluster_size": 1,
      "sources": [
       "pv magazine"
@@ -8074,8 +8452,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "pv magazine",
-       "title": "Brazil regulator approves charge that could cut distributed solar tariff benefit by 52.4%",
-       "url": "https://www.pv-magazine.com/2026/12/09/brazil-regulator-approves-charge-that-could-cut-distributed-solar-tariff-benefit-by-52-4"
+       "title": "Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing",
+       "url": "https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing"
       }
      ],
      "trajectory": {
@@ -8084,7 +8462,7 @@ window.DATA = {
        1
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -8099,22 +8477,22 @@ window.DATA = {
      }
     },
     {
-     "title": "Germany nears deal on 2027 renewables law and grid connection reforms",
-     "url": "https://www.pv-magazine.com/2026/12/09/germany-nears-deal-on-2027-renewables-law-and-grid-connection-reforms",
-     "time": "12-09 15:00",
-     "ts": 1796799600,
-     "summary": "German governing parties have agreed on changes to renewable energy support and a separate grid connection package, retaining fixed feed-in tariffs for small solar installations through 2030 while setting a path toward direct marketing from",
+     "title": "Swiss lawmakers move to preserve minimum payments for solar",
+     "url": "https://www.pv-magazine.com/2026/12/09/swiss-lawmakers-move-to-preserve-minimum-payments-for-solar",
+     "time": "12-09 19:30",
+     "ts": 1796815800,
+     "summary": "Switzerland's Council of States has voted to retain minimum remuneration for solar installations up to 150 kW, while rejecting an electricity agreement with the European Union that would deepen the country's integration into the European po",
      "source": "pv magazine",
      "agenda_layer": "industry",
      "language": "en",
-     "id": "9855efc0156d",
+     "id": "5635734117d7",
      "keywords_zh": [
       "能源 / 新能源"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:9855efc0156d",
+     "topic_id": "story:5635734117d7",
      "cluster_size": 1,
      "sources": [
       "pv magazine"
@@ -8128,8 +8506,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "pv magazine",
-       "title": "Germany nears deal on 2027 renewables law and grid connection reforms",
-       "url": "https://www.pv-magazine.com/2026/12/09/germany-nears-deal-on-2027-renewables-law-and-grid-connection-reforms"
+       "title": "Swiss lawmakers move to preserve minimum payments for solar",
+       "url": "https://www.pv-magazine.com/2026/12/09/swiss-lawmakers-move-to-preserve-minimum-payments-for-solar"
       }
      ],
      "trajectory": {
@@ -8138,7 +8516,7 @@ window.DATA = {
        2
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -8148,6 +8526,816 @@ window.DATA = {
       ],
       "agenda_layers": [
        "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Ramps-Up-Iraqi-Oil-Purchases-as-Hormuz-Flows-Recover.html",
+     "time": "12-09 19:30",
+     "ts": 1796815800,
+     "summary": "India’s biggest state-owned refiner, Indian Oil Corporation (IOC), has purchased 2 million barrels of Iraq’s Basra Heavy crude for delivery between late December and early January, trade sources told Reuters on Wednesday. IOC has stepped up",
+     "source": "OilPrice",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "7aa3271c5f98",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7aa3271c5f98",
+     "cluster_size": 1,
+     "sources": [
+      "OilPrice"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "OilPrice",
+       "title": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Ramps-Up-Iraqi-Oil-Purchases-as-Hormuz-Flows-Recover.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Beyond payback: What a Ukrainian factory reveals about the value of solar and storage",
+     "url": "https://www.pv-magazine.com/2026/12/09/beyond-payback-what-a-ukrainian-factory-reveals-about-the-value-of-solar-and-storage",
+     "time": "12-09 19:00",
+     "ts": 1796814000,
+     "summary": "Solar and battery storage are helping Ukrainian businesses manage electricity costs and maintain production during outages. Serhii Kuzovkin, Chief Commercial Officer at Atmosfera, explains why avoided downtime should be part of the economic",
+     "source": "pv magazine",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "9f6393ff35f7",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9f6393ff35f7",
+     "cluster_size": 1,
+     "sources": [
+      "pv magazine"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "pv magazine",
+       "title": "Beyond payback: What a Ukrainian factory reveals about the value of solar and storage",
+       "url": "https://www.pv-magazine.com/2026/12/09/beyond-payback-what-a-ukrainian-factory-reveals-about-the-value-of-solar-and-storage"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "UK pension investor buys out Drax share of 626 MW solar and storage portfolio",
+     "url": "https://www.pv-magazine.com/2026/12/09/uk-pension-investor-buys-out-drax-share-of-626-mw-solar-and-storage-portfolio",
+     "time": "12-09 18:48",
+     "ts": 1796813326,
+     "summary": "GLIL infrastructure has acquired Drax’s minority stake in Lyceum Solar Limited to take full ownership of the joint venture. The transaction should be complete in early 2027, subject to regulatory approval. The post UK pension investor buys ",
+     "source": "pv magazine",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "f24a861744ef",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f24a861744ef",
+     "cluster_size": 1,
+     "sources": [
+      "pv magazine"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "pv magazine",
+       "title": "UK pension investor buys out Drax share of 626 MW solar and storage portfolio",
+       "url": "https://www.pv-magazine.com/2026/12/09/uk-pension-investor-buys-out-drax-share-of-626-mw-solar-and-storage-portfolio"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul",
+     "url": "https://www.energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul",
+     "time": "12-09 18:41",
+     "ts": 1796812893,
+     "summary": "Power firm LEAG has agreed a deal with inverter and BESS firm Sungrow for a 1GW/4GWh project in Germany, shortly after the country’s TSOs offered new grid connections following a new project maturity assessment process.",
+     "source": "Energy Storage News",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "8323ff8924d0",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8323ff8924d0",
+     "cluster_size": 1,
+     "sources": [
+      "Energy Storage News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Energy Storage News",
+       "title": "Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul",
+       "url": "https://www.energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "India’s solar financing challenge shifts from capital availability to project execution",
+     "url": "https://www.pv-tech.org/indias-solar-financing-challenge-shifts-from-capital-availability-project-execution",
+     "time": "12-09 18:17",
+     "ts": 1796811459,
+     "summary": "BloombergNEF’s Rohit Gadre says there is ample capital available to finance Indian solar, but execution, generation performance, and revenue certainty remain key lender concerns.",
+     "source": "PV Tech",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "82e363490813",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:82e363490813",
+     "cluster_size": 1,
+     "sources": [
+      "PV Tech"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "PV Tech",
+       "title": "India’s solar financing challenge shifts from capital availability to project execution",
+       "url": "https://www.pv-tech.org/indias-solar-financing-challenge-shifts-from-capital-availability-project-execution"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "US ROUND-UP: Consumers Energy, Vesper and GoodFinch advance solar portfolio",
+     "url": "https://www.pv-tech.org/us-round-up-consumers-energy-vesper-goodfinch-advance-solar-portfolio",
+     "time": "12-09 18:11",
+     "ts": 1796811118,
+     "summary": "US energy companies have announced new solar projects, expanded financing facilities and a 525MW distributed solar portfolio acquisition.",
+     "source": "PV Tech",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "d5f34c5b4683",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d5f34c5b4683",
+     "cluster_size": 1,
+     "sources": [
+      "PV Tech"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "PV Tech",
+       "title": "US ROUND-UP: Consumers Energy, Vesper and GoodFinch advance solar portfolio",
+       "url": "https://www.pv-tech.org/us-round-up-consumers-energy-vesper-goodfinch-advance-solar-portfolio"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Inox Solar Americas signs 987MW module supply agreements for US utility-scale solar projects",
+     "url": "https://www.pv-tech.org/inox-solar-americas-987mw-module-supply-us-utility-solar-projects",
+     "time": "12-09 18:01",
+     "ts": 1796810475,
+     "summary": "Inox Solar Americas will supply approximately 987MW of solar PV modules for three utility-scale projects in Indiana and Texas.",
+     "source": "PV Tech",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "9417c189b359",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9417c189b359",
+     "cluster_size": 1,
+     "sources": [
+      "PV Tech"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "PV Tech",
+       "title": "Inox Solar Americas signs 987MW module supply agreements for US utility-scale solar projects",
+       "url": "https://www.pv-tech.org/inox-solar-americas-987mw-module-supply-us-utility-solar-projects"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       9
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Huawei receives top level grid-forming capability certification from TÜV SÜD",
+     "url": "https://www.pv-magazine.com/2026/12/09/huawei-receives-top-level-grid-forming-capability-certification-from-tuv-sud",
+     "time": "12-09 18:00",
+     "ts": 1796810400,
+     "summary": "The manufacturer’s Smart String Grid Forming ESS platform achieved “Advanced System-Wide Grid-Forming” certification, signifying the system’s capabilities in support of grid stability. The post Huawei receives top level grid-forming capabil",
+     "source": "pv magazine",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "ddb85f743b0b",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ddb85f743b0b",
+     "cluster_size": 1,
+     "sources": [
+      "pv magazine"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "pv magazine",
+       "title": "Huawei receives top level grid-forming capability certification from TÜV SÜD",
+       "url": "https://www.pv-magazine.com/2026/12/09/huawei-receives-top-level-grid-forming-capability-certification-from-tuv-sud"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Syrius showcases plug-in residential battery supporting up to 3 kW of PV input",
+     "url": "https://www.pv-magazine.com/2026/12/09/syrius-showcases-plug-in-residential-battery-supporting-up-to-3-kw-of-pv-input",
+     "time": "12-09 17:59",
+     "ts": 1796810386,
+     "summary": "The French solar equipment supplier has unveiled a modular lithium iron phosphate battery system featuring an integrated hybrid inverter, four maximum power point trackers and a backup switching time of less than 10 milliseconds. The system",
+     "source": "pv magazine",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "1f1359b6e0f8",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1f1359b6e0f8",
+     "cluster_size": 1,
+     "sources": [
+      "pv magazine"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "pv magazine",
+       "title": "Syrius showcases plug-in residential battery supporting up to 3 kW of PV input",
+       "url": "https://www.pv-magazine.com/2026/12/09/syrius-showcases-plug-in-residential-battery-supporting-up-to-3-kw-of-pv-input"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       11
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html",
+     "time": "12-09 17:45",
+     "ts": 1796809500,
+     "summary": "A potential global glut of about 2.8 million barrels per day (bpd) in 2027 has prompted Morgan Stanley to cut its Brent price outlook for the first quarter next year to $95 from $100 per barrel previously expected. While acknowledging that ",
+     "source": "OilPrice",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "c1eb0aace4ca",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c1eb0aace4ca",
+     "cluster_size": 1,
+     "sources": [
+      "OilPrice"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "OilPrice",
+       "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       12
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Indonesia’s state electricity company signs wind-plus-battery PPAs with developer Vena Energy",
+     "url": "https://www.energy-storage.news/indonesias-state-electricity-company-signs-wind-plus-battery-ppas-with-developer-vena-energy",
+     "time": "12-09 16:54",
+     "ts": 1796806480,
+     "summary": "Indonesia’s national electric utility, PT Perusahaan Listrik Negara (PLN), has signed power purchase agreements (PPAs) to support hybrid wind power and battery storage.",
+     "source": "Energy Storage News",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "73517c917cf6",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:73517c917cf6",
+     "cluster_size": 1,
+     "sources": [
+      "Energy Storage News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Energy Storage News",
+       "title": "Indonesia’s state electricity company signs wind-plus-battery PPAs with developer Vena Energy",
+       "url": "https://www.energy-storage.news/indonesias-state-electricity-company-signs-wind-plus-battery-ppas-with-developer-vena-energy"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Asian Diesel Premiums Triple as Buyers Scramble to Secure 2027 Supplies",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Diesel-Premiums-Triple-as-Buyers-Scramble-to-Secure-2027-Supplies.html",
+     "time": "12-09 16:30",
+     "ts": 1796805000,
+     "summary": "Refiners in North Asia are selling jet fuel and diesel for 2027 delivery at substantially higher premiums than this year’s, Reuters has reported, citing unnamed sources. According to these, the term premiums for diesel from Japan, Taiwan, a",
+     "source": "OilPrice",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "2b75294f5d52",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2b75294f5d52",
+     "cluster_size": 1,
+     "sources": [
+      "OilPrice"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "OilPrice",
+       "title": "Asian Diesel Premiums Triple as Buyers Scramble to Secure 2027 Supplies",
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Diesel-Premiums-Triple-as-Buyers-Scramble-to-Secure-2027-Supplies.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       14
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "California to speed up grid connections for EV-charging hubs and more",
+     "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
+     "time": "12-09 16:30",
+     "ts": 1796805000,
+     "summary": "To get off fossil fuels, California needs to bring a lot more electric equipment online, from big EV-charging hubs to residential heat pumps. A fresh decision from regulators will make it faster and cheaper to do that without overwhelming u",
+     "source": "Canary Media",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "437f435a8fa5",
+     "keywords_zh": [
+      "新能源汽车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:437f435a8fa5",
+     "cluster_size": 1,
+     "sources": [
+      "Canary Media"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Canary Media",
+       "title": "California to speed up grid connections for EV-charging hubs and more",
+       "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       15
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Duke Energy set to build battery bigger than its entire storage fleet",
+     "url": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
+     "time": "12-09 16:30",
+     "ts": 1796805000,
+     "summary": "Grid batteries are transforming the U.S. power sector and growing faster than even their most enthusiastic boosters had hoped . But that growth hasn’t been evenly distributed. The wholesale markets in California and Texas host the lion’s sh",
+     "source": "Canary Media",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "c116e594095c",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c116e594095c",
+     "cluster_size": 1,
+     "sources": [
+      "Canary Media"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Canary Media",
+       "title": "Duke Energy set to build battery bigger than its entire storage fleet",
+       "url": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       16
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Hotbed: The future of US geothermal energy is emerging in rural Utah",
+     "url": "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah",
+     "time": "12-09 16:30",
+     "ts": 1796805000,
+     "summary": "In the vast desert valley that stretches between craggy mountain peaks in southern Utah, rows of glimmering solar panels multiply by the day beneath the blazing sun. Tall wind turbines turn hypnotically overhead, propelled by gusts strong e",
+     "source": "Canary Media",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "9f0613b568ad",
+     "keywords_zh": [
+      "能源 / 新能源"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9f0613b568ad",
+     "cluster_size": 1,
+     "sources": [
+      "Canary Media"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Canary Media",
+       "title": "Hotbed: The future of US geothermal energy is emerging in rural Utah",
+       "url": "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       17
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
       ],
       "time_windows": 1
      }
@@ -8187,11 +9375,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       18
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -8202,114 +9391,6 @@ window.DATA = {
       ],
       "agenda_layers": [
        "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Swatten launches modular high-voltage battery for residential, commercial applications",
-     "url": "https://www.pv-magazine.com/2026/12/09/swatten-launches-modular-high-voltage-battery-for-residential-commercial-applications",
-     "time": "12-09 14:27",
-     "ts": 1796797631,
-     "summary": "The Chinese manufacturer has unveiled a lithium iron phosphate (LFP) battery system with a storage capacity ranging from 13.99 kWh to 83.94 kWh. The new product offers a depth of discharge of 100% and a maximum continuous power of up to 41.",
-     "source": "pv magazine",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "0cc83fbc5a20",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0cc83fbc5a20",
-     "cluster_size": 1,
-     "sources": [
-      "pv magazine"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "pv magazine",
-       "title": "Swatten launches modular high-voltage battery for residential, commercial applications",
-       "url": "https://www.pv-magazine.com/2026/12/09/swatten-launches-modular-high-voltage-battery-for-residential-commercial-applications"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       4
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "European taxpayers should benefit European security and wealth – not deepen Europe’s dependency on China",
-     "url": "https://www.pv-magazine.com/2026/12/09/european-taxpayers-should-benefit-european-security-and-wealth-not-deepen-europes-dependency-on-china",
-     "time": "12-09 14:17",
-     "ts": 1796797064,
-     "summary": "The European Solar Manufacturing Council (ESMC) calls for a stronger EU Public Procurement Act that prioritises European manufacturing, environmental sustainability, fair working conditions and energy security over the lowest price. It prop",
-     "source": "pv magazine",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "a626fd898768",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:a626fd898768",
-     "cluster_size": 1,
-     "sources": [
-      "pv magazine"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "pv magazine",
-       "title": "European taxpayers should benefit European security and wealth – not deepen Europe’s dependency on China",
-       "url": "https://www.pv-magazine.com/2026/12/09/european-taxpayers-should-benefit-european-security-and-wealth-not-deepen-europes-dependency-on-china"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       5
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
       ],
       "time_windows": 1
      }
@@ -8349,11 +9430,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       6
+       6,
+       19
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -8403,11 +9485,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       20
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -8418,114 +9501,6 @@ window.DATA = {
       ],
       "agenda_layers": [
        "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Puerto Rico’s PV capacity tops 1.82 GW",
-     "url": "https://www.pv-magazine.com/2026/12/09/puerto-rico-to-see-increased-demand-for-on-site-solar-and-storage-in-2027",
-     "time": "12-09 13:30",
-     "ts": 1796794257,
-     "summary": "High electricity prices and uncertainty over which entity will operate Puerto Rico’s distribution grid a year from now will increase demand for on-site solar and storage, the leader of Puerto Rico’s solar trade group predicts. The post Puer",
-     "source": "pv magazine",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "eeb37aaeed3f",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:eeb37aaeed3f",
-     "cluster_size": 1,
-     "sources": [
-      "pv magazine"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "pv magazine",
-       "title": "Puerto Rico’s PV capacity tops 1.82 GW",
-       "url": "https://www.pv-magazine.com/2026/12/09/puerto-rico-to-see-increased-demand-for-on-site-solar-and-storage-in-2027"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       8
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "How AI turns utility-scale solar drone imagery into field action",
-     "url": "https://www.pv-magazine.com/2026/12/09/how-ai-turns-utility-scale-solar-drone-imagery-into-field-action",
-     "time": "12-09 13:27",
-     "ts": 1796794069,
-     "summary": "Buzz Solutions focuses on managing the vast expansion of data from proliferating sensors. The post How AI turns utility-scale solar drone imagery into field action appeared first on pv magazine Global.",
-     "source": "pv magazine",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "654b333216f5",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:654b333216f5",
-     "cluster_size": 1,
-     "sources": [
-      "pv magazine"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "pv magazine",
-       "title": "How AI turns utility-scale solar drone imagery into field action",
-       "url": "https://www.pv-magazine.com/2026/12/09/how-ai-turns-utility-scale-solar-drone-imagery-into-field-action"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
       ],
       "time_windows": 1
      }
@@ -8565,11 +9540,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       10
+       10,
+       21
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -8619,11 +9595,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       11
+       11,
+       22
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -8673,11 +9650,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       12
+       12,
+       23
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -8727,65 +9705,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       13
+       13,
+       24
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "US Gasoline, Distillate Inventories See Huge Gains",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
-     "time": "12-09 08:12",
-     "ts": 1796775146,
-     "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.231 million barrels in the week ending December 4. In the week prior, US crude oil inventories fell 1.191 million barrels. Commercial cr",
-     "source": "OilPrice",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "2f27078980b3",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2f27078980b3",
-     "cluster_size": 1,
-     "sources": [
-      "OilPrice"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "OilPrice",
-       "title": "US Gasoline, Distillate Inventories See Huge Gains",
-       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       14
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -8835,65 +9760,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       15
+       15,
+       25
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
-     "url": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
-     "time": "12-09 08:00",
-     "ts": 1796774400,
-     "summary": "Refiners have been among the few winners from the oil crunch caused by the latest war in the Middle East. Record-high margins resulting from supply shortages drove unprecedented profits—but not for everyone. In Asia, some refiners are makin",
-     "source": "OilPrice",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "23e5fc4701e4",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:23e5fc4701e4",
-     "cluster_size": 1,
-     "sources": [
-      "OilPrice"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "OilPrice",
-       "title": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
-       "url": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       16
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -8943,65 +9815,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       17
+       17,
+       26
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
-     "url": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
-     "time": "12-09 07:00",
-     "ts": 1796770800,
-     "summary": "The European Union is moving to scrap natural gas storage targets after struggling, and failing, to meet filling levels ahead of this winter. The gas directive for EU member states to have storage sites at 90% full by each December 1, or at",
-     "source": "OilPrice",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "a36177b1b83d",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:a36177b1b83d",
-     "cluster_size": 1,
-     "sources": [
-      "OilPrice"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "OilPrice",
-       "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
-       "url": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       18
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -9054,9 +9873,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        5,
-       19
+       19,
+       27
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -9109,9 +9929,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        6,
-       20
+       20,
+       28
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -9164,9 +9985,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        12,
-       21
+       21,
+       29
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -9220,9 +10042,10 @@ window.DATA = {
       "points": [
        1,
        14,
-       22
+       22,
+       30
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -9276,9 +10099,10 @@ window.DATA = {
       "points": [
        2,
        15,
-       23
+       23,
+       31
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -9331,9 +10155,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        16,
-       24
+       24,
+       32
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -9387,9 +10212,10 @@ window.DATA = {
       "points": [
        4,
        17,
-       25
+       25,
+       33
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -9443,65 +10269,10 @@ window.DATA = {
       "points": [
        11,
        22,
-       26
+       26,
+       34
       ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "SSI joins ResponsibleGlass amid growing demand for robust solar module recycling",
-     "url": "https://www.pv-tech.org/ssi-joins-responsibleglass-growind-demand-robust-solar-module-recycling",
-     "time": "12-08 19:50",
-     "ts": 1796730616,
-     "summary": "The SSI has become the 24th organisation to join ResponsibleGlass, a cross-sector sustainability standards programme for glass production.",
-     "source": "PV Tech",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "78b625656257",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:78b625656257",
-     "cluster_size": 1,
-     "sources": [
-      "PV Tech"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "PV Tech",
-       "title": "SSI joins ResponsibleGlass amid growing demand for robust solar module recycling",
-       "url": "https://www.pv-tech.org/ssi-joins-responsibleglass-growind-demand-robust-solar-module-recycling"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       12,
-       23,
-       27
-      ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -9551,69 +10322,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        17,
        26,
-       28
+       28,
+       35
       ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "China’s PV prices remain stuck despite industry’s rebalancing efforts",
-     "url": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026",
-     "time": "12-08 18:59",
-     "ts": 1796727567,
-     "summary": "December PV prices show polysilicon sellers holding to quotes with few transactions, while wafer and cell prices slide amid fierce price competition for modules.",
-     "source": "PV Tech",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "7a17c1297e04",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7a17c1297e04",
-     "cluster_size": 1,
-     "sources": [
-      "PV Tech"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "PV Tech",
-       "title": "China’s PV prices remain stuck despite industry’s rebalancing efforts",
-       "url": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       18,
-       27,
-       29
-      ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -9663,71 +10379,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        4,
        21,
        28,
-       30
+       30,
+       36
       ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity",
-     "url": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity",
-     "time": "12-08 18:07",
-     "ts": 1796724431,
-     "summary": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
-     "source": "Energy Storage News",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "54e3ffcbba45",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:54e3ffcbba45",
-     "cluster_size": 1,
-     "sources": [
-      "Energy Storage News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Energy Storage News",
-       "title": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity",
-       "url": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       5,
-       22,
-       29,
-       31
-      ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -9777,14 +10437,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        11,
        24,
        30,
-       32
+       32,
+       37
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -9834,14 +10495,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        12,
        25,
        31,
-       33
+       33,
+       38
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -9852,122 +10514,6 @@ window.DATA = {
       ],
       "agenda_layers": [
        "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "The rise of sodium-ion for BESS applications: technology, market and bankability outlook",
-     "url": "https://www.energy-storage.news/the-rise-of-sodium-ion-for-bess-applications-technology-market-and-bankability-outlook",
-     "time": "12-08 15:29",
-     "ts": 1796714988,
-     "summary": "Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.",
-     "source": "Energy Storage News",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "8256ff748bb9",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:8256ff748bb9",
-     "cluster_size": 1,
-     "sources": [
-      "Energy Storage News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Energy Storage News",
-       "title": "The rise of sodium-ion for BESS applications: technology, market and bankability outlook",
-       "url": "https://www.energy-storage.news/the-rise-of-sodium-ion-for-bess-applications-technology-market-and-bankability-outlook"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       7,
-       14,
-       26,
-       32,
-       34
-      ],
-      "observations": 5,
-      "first_seen": 1796718522
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "US installed solar PV surpasses 300GW milestone as it adds 10.4GW in Q3",
-     "url": "https://www.pv-tech.org/us-solar-installations-reach-300gw-q3-2026",
-     "time": "12-08 13:02",
-     "ts": 1796706120,
-     "summary": "Cumulative US solar installations have reached 310GW in the third quarter of 2026, according to recent data from Wood Mackenzie and the Solar Energy Industries Association (SEIA).",
-     "source": "PV Tech",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "4f395f46f8fb",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4f395f46f8fb",
-     "cluster_size": 1,
-     "sources": [
-      "PV Tech"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "PV Tech",
-       "title": "US installed solar PV surpasses 300GW milestone as it adds 10.4GW in Q3",
-       "url": "https://www.pv-tech.org/us-solar-installations-reach-300gw-q3-2026"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       10,
-       16,
-       27,
-       33,
-       35
-      ],
-      "observations": 5,
-      "first_seen": 1796718522
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
       ],
       "time_windows": 4
      }
@@ -10007,16 +10553,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        11,
        23,
        27,
        33,
        36,
-       36
+       36,
+       39
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -10066,16 +10613,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        16,
        26,
        30,
        34,
        37,
-       37
+       37,
+       40
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -10125,16 +10673,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        18,
        27,
        31,
        35,
        38,
-       38
+       38,
+       41
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -10184,16 +10733,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        29,
        32,
        36,
        38,
        39,
-       39
+       39,
+       42
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -10207,188 +10757,6 @@ window.DATA = {
       ],
       "time_windows": 5
      }
-    },
-    {
-     "title": "New England’s offshore wind dreams stalled. Can Canada help?",
-     "url": "https://www.canarymedia.com/articles/offshore-wind/canada-offshore-wind-development",
-     "time": "12-07 16:30",
-     "ts": 1796632200,
-     "summary": "Offshore wind was supposed to anchor New England’s clean energy future. Then, an inauspicious mix of Trump administration hostility and economic forces brought progress to a standstill, leaving the region’s decarbonization goals in the lurc",
-     "source": "Canary Media",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "b77e4c205e39",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b77e4c205e39",
-     "cluster_size": 1,
-     "sources": [
-      "Canary Media"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Canary Media",
-       "title": "New England’s offshore wind dreams stalled. Can Canada help?",
-       "url": "https://www.canarymedia.com/articles/offshore-wind/canada-offshore-wind-development"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       20,
-       30,
-       33,
-       37,
-       39,
-       40,
-       40
-      ],
-      "observations": 7,
-      "first_seen": 1796653103
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 6
-     }
-    },
-    {
-     "title": "Trump signed the permitting bill into law. Here’s what’s next.",
-     "url": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
-     "time": "12-05 01:31",
-     "ts": 1796405460,
-     "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. After years of failed attempts to speed up the energy permitting process, Congress has finally gotten a law on the books. It took a",
-     "source": "Canary Media",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "8a0db0aee6da",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:8a0db0aee6da",
-     "cluster_size": 1,
-     "sources": [
-      "Canary Media"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Canary Media",
-       "title": "Trump signed the permitting bill into law. Here’s what’s next.",
-       "url": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       21,
-       31,
-       36,
-       37,
-       41,
-       41,
-       41,
-       41
-      ],
-      "observations": 17,
-      "first_seen": 1796445524
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 14
-     }
-    },
-    {
-     "title": "The US is bad at building big power lines. That might change.",
-     "url": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja",
-     "time": "12-04 16:30",
-     "ts": 1796373000,
-     "summary": "See more from Canary Media’s ​“Chart of the Week” column . The U.S. has a transmission problem: It’s not building high-voltage power lines fast enough to keep up with soaring electricity demand and make the grid cleaner. For the past decade",
-     "source": "Canary Media",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "040e8b6693ed",
-     "keywords_zh": [
-      "能源 / 新能源"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:040e8b6693ed",
-     "cluster_size": 1,
-     "sources": [
-      "Canary Media"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Canary Media",
-       "title": "The US is bad at building big power lines. That might change.",
-       "url": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       31,
-       38,
-       40,
-       40,
-       42,
-       42,
-       42,
-       42
-      ],
-      "observations": 19,
-      "first_seen": 1796384285
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 16
-     }
     }
    ]
   },
@@ -10398,6 +10766,451 @@ window.DATA = {
    "accent": "#ec4899",
    "total": 7,
    "items": [
+    {
+     "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
+     "url": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy",
+     "time": "12-09 19:30",
+     "ts": 1796815804,
+     "summary": "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH. Source Bio launched Wednesday with ...",
+     "source": "Endpoints News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "6725f743cddc",
+     "keywords_zh": [
+      "生物医药 / 健康"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6725f743cddc",
+     "cluster_size": 1,
+     "sources": [
+      "Endpoints News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Endpoints News",
+       "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
+       "url": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+     "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview",
+     "time": "12-09 17:30",
+     "ts": 1796808600,
+     "summary": "The FDA is ramping up regulation of AI. Now it has its first deputy commissioner of technology to oversee those efforts.",
+     "source": "STAT News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "9a78ed04d290",
+     "keywords_zh": [
+      "人工智能",
+      "政策变化"
+     ],
+     "event_type": "政策变化",
+     "related_assets": [
+      "创新药沪港深ETF天弘"
+     ],
+     "relevance_score": 6,
+     "topic_id": "topic:ab6d8c0212b2",
+     "cluster_size": 1,
+     "sources": [
+      "STAT News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "STAT News",
+       "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+       "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       22,
+       22,
+       22,
+       22,
+       22,
+       22,
+       22,
+       2
+      ],
+      "observations": 16,
+      "first_seen": 1796336062
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 2,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry",
+       "media"
+      ],
+      "time_windows": 13
+     }
+    },
+    {
+     "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+     "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust",
+     "time": "12-09 17:30",
+     "ts": 1796808600,
+     "summary": "NIH Director Jay Bhattacharya wants agency-funded researchers to publish their work on preprint servers. Some experts worry about the impact on trust in science.",
+     "source": "STAT News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "9f9638472343",
+     "keywords_zh": [
+      "生物医药 / 健康"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9f9638472343",
+     "cluster_size": 1,
+     "sources": [
+      "STAT News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "STAT News",
+       "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+       "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+     "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work",
+     "time": "12-09 17:30",
+     "ts": 1796808600,
+     "summary": "Cancer patients don’t have time for treatments that don’t work, write Amanda G. Paulovich, Janet Woodcock, and Charles W. Drescher.",
+     "source": "STAT News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "912ce6deb6bb",
+     "keywords_zh": [
+      "生物医药 / 健康"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:912ce6deb6bb",
+     "cluster_size": 1,
+     "sources": [
+      "STAT News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "STAT News",
+       "title": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+       "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+     "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health",
+     "time": "12-09 17:30",
+     "ts": 1796808600,
+     "summary": "“The tool that started as my guide became the toxic friend,” Josephine Mora writes.",
+     "source": "STAT News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "313bcab07dfc",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:313bcab07dfc",
+     "cluster_size": 1,
+     "sources": [
+      "STAT News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "STAT News",
+       "title": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+       "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot",
+     "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot",
+     "time": "12-09 17:30",
+     "ts": 1796808600,
+     "summary": "Smart ring maker Oura is the latest company to join a federal “moonshot” project to develop AI tools to treat heart failure patients.",
+     "source": "STAT News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "3f24bf0f5009",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3f24bf0f5009",
+     "cluster_size": 1,
+     "sources": [
+      "STAT News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "STAT News",
+       "title": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot",
+       "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "UK biotech Enara lands $117M for T cell engagers",
+     "url": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers",
+     "time": "12-09 16:00",
+     "ts": 1796803233,
+     "summary": "An Oxford, UK-based biotech working on T cell engagers has corralled $117 million to get into the clinic in the coming months. Seven-year-old Enara Bio disclosed the Series C Wednesday morning. The new capital, nearly ...",
+     "source": "Endpoints News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "e8ba1dc4e7da",
+     "keywords_zh": [
+      "创新药"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "创新药沪港深ETF天弘"
+     ],
+     "relevance_score": 4,
+     "topic_id": "story:e8ba1dc4e7da",
+     "cluster_size": 1,
+     "sources": [
+      "Endpoints News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Endpoints News",
+       "title": "UK biotech Enara lands $117M for T cell engagers",
+       "url": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+     "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701",
+     "time": "12-09 16:00",
+     "ts": 1796803200,
+     "summary": "Enara is making bispecific T-cell engagers&nbsp;&mdash; en vogue among oncology drugmakers&nbsp;&mdash; that home in on previously undiscovered cancer targets.&nbsp;",
+     "source": "BioPharma Dive",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "f58644c0d080",
+     "keywords_zh": [
+      "生物医药 / 健康"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f58644c0d080",
+     "cluster_size": 1,
+     "sources": [
+      "BioPharma Dive"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "BioPharma Dive",
+       "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+       "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
      "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control",
@@ -10433,11 +11246,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -10487,67 +11301,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       10
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
-     "url": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure",
-     "time": "12-09 06:12",
-     "ts": 1796767965,
-     "summary": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray.",
-     "source": "STAT News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "0f4d495ebba2",
-     "keywords_zh": [
-      "创新药"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "创新药沪港深ETF天弘"
-     ],
-     "relevance_score": 4,
-     "topic_id": "story:0f4d495ebba2",
-     "cluster_size": 1,
-     "sources": [
-      "STAT News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "STAT News",
-       "title": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
-       "url": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       3
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -10597,65 +11356,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       11
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
-     "url": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs",
-     "time": "12-09 04:14",
-     "ts": 1796760861,
-     "summary": "Why Sweden thinks the U.K.'s deal on drug prices with the U.S. could backfire.",
-     "source": "STAT News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "88360cec4965",
-     "keywords_zh": [
-      "生物医药 / 健康"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:88360cec4965",
-     "cluster_size": 1,
-     "sources": [
-      "STAT News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "STAT News",
-       "title": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
-       "url": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       5
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -10705,11 +11411,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       6
+       6,
+       12
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -10762,64 +11469,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        1,
-       7
+       7,
+       13
       ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
-     "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare",
-     "time": "12-09 02:29",
-     "ts": 1796754559,
-     "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
-     "source": "STAT News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "3d70af15eef2",
-     "keywords_zh": [
-      "生物医药 / 健康"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:3d70af15eef2",
-     "cluster_size": 1,
-     "sources": [
-      "STAT News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "STAT News",
-       "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
-       "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       2,
-       8
-      ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -10872,64 +11525,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        3,
-       9
+       9,
+       14
       ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
-     "url": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members",
-     "time": "12-09 01:56",
-     "ts": 1796752573,
-     "summary": "Federal officials have quietly remade the Advisory Commission on Childhood Vaccines, restacking it with new members with vaccine-skeptical viewpoints.",
-     "source": "STAT News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "ba0c3a659a6d",
-     "keywords_zh": [
-      "生物医药 / 健康"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ba0c3a659a6d",
-     "cluster_size": 1,
-     "sources": [
-      "STAT News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "STAT News",
-       "title": "STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
-       "url": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       4,
-       10
-      ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -10982,64 +11581,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        5,
-       11
+       11,
+       15
       ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
-     "url": "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome",
-     "time": "12-09 01:15",
-     "ts": 1796750137,
-     "summary": "A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar.",
-     "source": "STAT News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "9cd3d139a169",
-     "keywords_zh": [
-      "生物医药 / 健康"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9cd3d139a169",
-     "cluster_size": 1,
-     "sources": [
-      "STAT News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "STAT News",
-       "title": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
-       "url": "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       6,
-       12
-      ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -11092,9 +11637,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        7,
-       13
+       13,
+       16
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -11147,9 +11693,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        9,
-       14
+       14,
+       17
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -11204,9 +11751,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        10,
-       15
+       15,
+       18
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -11259,9 +11807,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        11,
-       16
+       16,
+       19
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -11315,9 +11864,10 @@ window.DATA = {
       "points": [
        5,
        14,
-       17
+       17,
+       20
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -11328,64 +11878,6 @@ window.DATA = {
       ],
       "agenda_layers": [
        "industry"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
-     "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug",
-     "time": "12-08 22:00",
-     "ts": 1796738412,
-     "summary": "Vivace Therapeutics, which is working on a cancer therapy targeting the Hippo pathway, has raised $140 million in a Series E round. The California biotech will use the money to move the candidate into late-stage ...",
-     "source": "Endpoints News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "6dc2b72afd77",
-     "keywords_zh": [
-      "创新药"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "创新药沪港深ETF天弘"
-     ],
-     "relevance_score": 2,
-     "topic_id": "story:6dc2b72afd77",
-     "cluster_size": 1,
-     "sources": [
-      "Endpoints News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Endpoints News",
-       "title": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
-       "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       6,
-       15,
-       18
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
       ],
       "time_windows": 3
      }
@@ -11427,13 +11919,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        16,
-       19
+       19,
+       21
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -11444,63 +11937,6 @@ window.DATA = {
       ],
       "agenda_layers": [
        "industry"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Epana launches with $118M to develop precision immunology therapies with AI",
-     "url": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai",
-     "time": "12-08 19:00",
-     "ts": 1796727629,
-     "summary": "Epana, a startup focused on developing drugs that precisely eliminate or modulate disease-causing immune cells, launched with $118 million on Tuesday. The company is building an AI model that is trained on genetic and molecular ...",
-     "source": "Endpoints News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "babce37ff5af",
-     "keywords_zh": [
-      "人工智能",
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "topic:0967754d45ec",
-     "cluster_size": 1,
-     "sources": [
-      "Endpoints News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Endpoints News",
-       "title": "Epana launches with $118M to develop precision immunology therapies with AI",
-       "url": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       9,
-       17,
-       20
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
       ],
       "time_windows": 3
      }
@@ -11540,13 +11976,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        10,
        18,
-       21
+       21,
+       22
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -11596,13 +12033,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        14,
        19,
-       22
+       22,
+       23
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -11652,13 +12090,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        15,
        20,
-       23
+       23,
+       24
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -11708,15 +12147,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
        8,
        16,
        21,
-       24
+       24,
+       25
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -11773,9 +12213,10 @@ window.DATA = {
        15,
        20,
        23,
-       25
+       25,
+       26
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -11786,66 +12227,6 @@ window.DATA = {
       ],
       "agenda_layers": [
        "industry"
-      ],
-      "time_windows": 5
-     }
-    },
-    {
-     "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-     "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538",
-     "time": "12-08 00:36",
-     "ts": 1796661360,
-     "summary": "Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects.",
-     "source": "BioPharma Dive",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "586706fe1fd0",
-     "keywords_zh": [
-      "生物医药 / 健康"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:586706fe1fd0",
-     "cluster_size": 1,
-     "sources": [
-      "BioPharma Dive"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BioPharma Dive",
-       "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-       "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       11,
-       14,
-       18,
-       23,
-       26,
-       26
-      ],
-      "observations": 6,
-      "first_seen": 1796676615
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 2,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry",
-       "media"
       ],
       "time_windows": 5
      }
@@ -11888,15 +12269,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        23,
-       23,
        24,
        24,
        25,
        27,
        27,
+       27,
        27
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -11954,11 +12335,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       1,
        1
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -11969,6 +12351,168 @@ window.DATA = {
       ],
       "agenda_layers": [
        "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+     "time": "12-09 13:05",
+     "ts": 1796792700,
+     "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascin",
+     "source": "NASA",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "8f4904891162",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8f4904891162",
+     "cluster_size": 1,
+     "sources": [
+      "NASA"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "primary"
+     ],
+     "cluster_urls": [
+      {
+       "source": "NASA",
+       "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+       "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Hunting for Hidden Fires in the Amazon",
+     "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
+     "time": "12-09 13:01",
+     "ts": 1796792460,
+     "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+     "source": "NASA",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "11ce2150585a",
+     "keywords_zh": [
+      "亚马逊"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:11ce2150585a",
+     "cluster_size": 1,
+     "sources": [
+      "NASA"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "primary"
+     ],
+     "cluster_urls": [
+      {
+       "source": "NASA",
+       "title": "Hunting for Hidden Fires in the Amazon",
+       "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+     "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
+     "time": "12-09 10:03",
+     "ts": 1796781817,
+     "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathu",
+     "source": "NASA",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "3a841cb31e66",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3a841cb31e66",
+     "cluster_size": 1,
+     "sources": [
+      "NASA"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "primary"
+     ],
+     "cluster_urls": [
+      {
+       "source": "NASA",
+       "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+       "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
       ],
       "time_windows": 1
      }
@@ -12008,11 +12552,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       5
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -12023,6 +12568,114 @@ window.DATA = {
       ],
       "agenda_layers": [
        "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+     "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
+     "time": "12-09 06:09",
+     "ts": 1796767750,
+     "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Admini",
+     "source": "NASA",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "aab528b9ec59",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:aab528b9ec59",
+     "cluster_size": 1,
+     "sources": [
+      "NASA"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "primary"
+     ],
+     "cluster_urls": [
+      {
+       "source": "NASA",
+       "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+       "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "December 2026 Satellite Puzzler",
+     "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
+     "time": "12-09 06:08",
+     "ts": 1796767734,
+     "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+     "source": "NASA",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "3ed8205d7699",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3ed8205d7699",
+     "cluster_size": 1,
+     "sources": [
+      "NASA"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "primary"
+     ],
+     "cluster_urls": [
+      {
+       "source": "NASA",
+       "title": "December 2026 Satellite Puzzler",
+       "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
       ],
       "time_windows": 1
      }
@@ -12062,11 +12715,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -12116,11 +12770,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -12131,6 +12786,60 @@ window.DATA = {
       ],
       "agenda_layers": [
        "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "NASA Selects First Vendors for Space Weather Constellation",
+     "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
+     "time": "12-09 05:00",
+     "ts": 1796763631,
+     "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space we",
+     "source": "NASA",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "f14040b561ff",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f14040b561ff",
+     "cluster_size": 1,
+     "sources": [
+      "NASA"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "primary"
+     ],
+     "cluster_urls": [
+      {
+       "source": "NASA",
+       "title": "NASA Selects First Vendors for Space Weather Constellation",
+       "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
       ],
       "time_windows": 1
      }
@@ -12170,11 +12879,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       5
+       5,
+       11
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -12224,11 +12934,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       6
+       6,
+       12
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -12278,11 +12989,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       13
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -12332,11 +13044,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       14
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -12386,11 +13099,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       9
+       9,
+       15
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -12443,9 +13157,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        1,
-       10
+       10,
+       16
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -12498,9 +13213,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        2,
-       11
+       11,
+       17
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -12550,12 +13266,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        10,
-       12
+       12,
+       18
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -12605,13 +13322,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        3,
        14,
-       13
+       13,
+       19
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -12661,15 +13379,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        1,
        2,
        6,
        16,
-       14
+       14,
+       20
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -12719,14 +13438,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        2,
        7,
        17,
-       15
+       15,
+       21
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -12777,15 +13497,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        4,
        5,
        9,
        18,
-       16
+       16,
+       22
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -12835,15 +13556,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        14,
        14,
        15,
        19,
-       17
+       17,
+       23
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -12893,7 +13615,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        1,
        9,
@@ -12901,9 +13623,10 @@ window.DATA = {
        15,
        16,
        20,
-       18
+       18,
+       24
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1796653103
      },
      "resonance": {
@@ -12953,18 +13676,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       8,
        11,
        16,
        17,
        17,
        18,
        22,
-       19
+       19,
+       25
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1796530276
      },
      "resonance": {
@@ -13014,18 +13737,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       10,
        12,
        13,
        17,
        18,
        19,
        23,
-       20
+       20,
+       26
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1796457398
      },
      "resonance": {
@@ -13080,18 +13803,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       14,
        15,
        18,
        19,
        18,
        20,
        24,
-       21
+       21,
+       27
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -13141,15 +13864,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        19,
        20,
        21,
        25,
-       22
+       22,
+       28
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -13199,18 +13923,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       20,
        20,
        21,
        23,
        24,
        24,
        27,
-       23
+       23,
+       29
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -13260,18 +13984,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       21,
        22,
        24,
        25,
        22,
        25,
        28,
-       24
+       24,
+       30
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -13321,18 +14045,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       22,
        23,
        25,
        26,
        23,
        26,
        29,
-       25
+       25,
+       31
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -13382,16 +14106,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       26,
        26,
        27,
        27,
        24,
        27,
        30,
-       26
+       26,
+       32
       ],
       "observations": 24,
       "first_seen": 1796267590
@@ -13405,7 +14129,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     },
     {
@@ -13443,16 +14167,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       29,
        29,
        30,
        30,
        25,
        30,
        33,
-       27
+       27,
+       33
       ],
       "observations": 24,
       "first_seen": 1796235861
@@ -13466,7 +14190,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -13477,6 +14201,384 @@ window.DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+     "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
+     "time": "12-09 19:00",
+     "ts": 1796814000,
+     "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+     "source": "BleepingComputer",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "ae60c7e4d64c",
+     "keywords_zh": [
+      "微软"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ae60c7e4d64c",
+     "cluster_size": 1,
+     "sources": [
+      "BleepingComputer"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "BleepingComputer",
+       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+       "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Cyberattacks Hit Several Munich Re Group Companies",
+     "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies",
+     "time": "12-09 18:54",
+     "ts": 1796813642,
+     "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek.",
+     "source": "SecurityWeek",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d79a3c32cb8c",
+     "keywords_zh": [
+      "网络安全"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d79a3c32cb8c",
+     "cluster_size": 1,
+     "sources": [
+      "SecurityWeek"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "SecurityWeek",
+       "title": "Cyberattacks Hit Several Munich Re Group Companies",
+       "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw",
+     "time": "12-09 18:50",
+     "ts": 1796813425,
+     "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+     "source": "BleepingComputer",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "9507ef434266",
+     "keywords_zh": [
+      "网络安全"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9507ef434266",
+     "cluster_size": 1,
+     "sources": [
+      "BleepingComputer"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "BleepingComputer",
+       "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+       "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Microsoft fixes boot issues caused by recent Windows updates",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates",
+     "time": "12-09 17:44",
+     "ts": 1796809462,
+     "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+     "source": "BleepingComputer",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "566333d6c4e8",
+     "keywords_zh": [
+      "微软"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:566333d6c4e8",
+     "cluster_size": 1,
+     "sources": [
+      "BleepingComputer"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "BleepingComputer",
+       "title": "Microsoft fixes boot issues caused by recent Windows updates",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+     "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities",
+     "time": "12-09 17:11",
+     "ts": 1796807470,
+     "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek.",
+     "source": "SecurityWeek",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "8a563aae1daf",
+     "keywords_zh": [
+      "英伟达"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8a563aae1daf",
+     "cluster_size": 1,
+     "sources": [
+      "SecurityWeek"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "SecurityWeek",
+       "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+       "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+     "time": "12-09 17:00",
+     "ts": 1796806837,
+     "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them,",
+     "source": "BleepingComputer",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "1fd4ddfa95a9",
+     "keywords_zh": [
+      "微软"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1fd4ddfa95a9",
+     "cluster_size": 1,
+     "sources": [
+      "BleepingComputer"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "BleepingComputer",
+       "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+     "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway",
+     "time": "12-09 16:25",
+     "ts": 1796804738,
+     "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+     "source": "BleepingComputer",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d52f0d970f99",
+     "keywords_zh": [
+      "网络安全"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d52f0d970f99",
+     "cluster_size": 1,
+     "sources": [
+      "BleepingComputer"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "BleepingComputer",
+       "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+       "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
@@ -13512,11 +14614,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -13566,11 +14669,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -13620,11 +14724,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       10
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -13674,11 +14779,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       11
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -13728,11 +14834,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       5
+       5,
+       12
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -13788,11 +14895,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       6
+       6,
+       13
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -13842,11 +14950,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       14
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -13896,65 +15005,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       15
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders",
-     "time": "12-09 05:55",
-     "ts": 1796766955,
-     "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-     "source": "BleepingComputer",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "800fa8518b82",
-     "keywords_zh": [
-      "网络安全"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:800fa8518b82",
-     "cluster_size": 1,
-     "sources": [
-      "BleepingComputer"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BleepingComputer",
-       "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-       "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -14004,11 +15060,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       10
+       10,
+       16
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -14058,175 +15115,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
-      "points": [
-       11
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-     "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
-     "time": "12-09 04:55",
-     "ts": 1796763348,
-     "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-     "source": "BleepingComputer",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "2f8e03b9d166",
-     "keywords_zh": [
-      "网络安全"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2f8e03b9d166",
-     "cluster_size": 1,
-     "sources": [
-      "BleepingComputer"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BleepingComputer",
-       "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-       "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       12
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update",
-     "time": "12-09 03:55",
-     "ts": 1796759716,
-     "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-     "source": "BleepingComputer",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "70579f004bd0",
-     "keywords_zh": [
-      "微软"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:70579f004bd0",
-     "cluster_size": 1,
-     "sources": [
-      "BleepingComputer"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BleepingComputer",
-       "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       13
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Texas Workforce Commission down for days amid account hijack reports",
-     "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports",
-     "time": "12-09 03:34",
-     "ts": 1796758496,
-     "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their account",
-     "source": "BleepingComputer",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "48930bc67bdf",
-     "keywords_zh": [
-      "网络安全"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:48930bc67bdf",
-     "cluster_size": 1,
-     "sources": [
-      "BleepingComputer"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BleepingComputer",
-       "title": "Texas Workforce Commission down for days amid account hijack reports",
-       "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports"
-      }
-     ],
-     "trajectory": {
       "label": "decay",
       "points": [
-       1,
-       14
+       11,
+       17
       ],
       "observations": 2,
-      "first_seen": 1796758537
+      "first_seen": 1796802627
      },
      "resonance": {
       "confirmed": false,
@@ -14237,62 +15132,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days",
-     "time": "12-09 03:03",
-     "ts": 1796756633,
-     "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-     "source": "BleepingComputer",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "756a45c0626c",
-     "keywords_zh": [
-      "微软"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:756a45c0626c",
-     "cluster_size": 1,
-     "sources": [
-      "BleepingComputer"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "BleepingComputer",
-       "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       2,
-       15
-      ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
+      "time_windows": 1
      }
     },
     {
@@ -14330,12 +15170,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
-       16
+       16,
+       18
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -14385,12 +15226,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        8,
-       17
+       17,
+       19
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -14440,12 +15282,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        9,
-       18
+       18,
+       20
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -14495,12 +15338,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        10,
-       19
+       19,
+       21
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -14550,12 +15394,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        11,
-       20
+       20,
+       22
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -14605,12 +15450,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        12,
-       21
+       21,
+       23
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -14660,123 +15506,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        14,
-       22
-      ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-     "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack",
-     "time": "12-08 21:29",
-     "ts": 1796736572,
-     "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "94c40eaa8bcd",
-     "keywords_zh": [
-      "网络安全"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:94c40eaa8bcd",
-     "cluster_size": 1,
-     "sources": [
-      "SecurityWeek"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "SecurityWeek",
-       "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-       "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       1,
-       15,
-       23
-      ],
-      "observations": 3,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-     "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack",
-     "time": "12-08 20:00",
-     "ts": 1796731200,
-     "summary": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "eecf40fdb2d5",
-     "keywords_zh": [
-      "网络安全"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:eecf40fdb2d5",
-     "cluster_size": 1,
-     "sources": [
-      "SecurityWeek"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "SecurityWeek",
-       "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-       "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       17,
+       22,
        24
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -14828,8 +15564,8 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       25,
        24,
+       25,
        25,
        25,
        25,
@@ -14849,7 +15585,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -14861,22 +15597,22 @@ window.DATA = {
    "total": 18,
    "items": [
     {
-     "title": "腾讯向员工致歉：大厂动作不能变形啊",
-     "url": "https://www.huxiu.com/article/4912141.html",
-     "time": "12-09 15:46",
-     "ts": 1796802407,
-     "summary": "本文来自微信公众号： MacTalk ，作者：池建强上周，墨问群里有在腾讯工作的朋友抱怨，说以后大部分时候只能用混元的模型了。我们问，咋回事啊？他大致解释了一下：公司要调整Token额度，外部模型的使用比例会受到限制，以后想用，可能还得单独申请。群里当时的讨论还挺热闹。有人理解，这是国内大厂对自家模型能力越来越自信了；有人觉得，推广自研模型也很正常；但大部分人的意见还是，干活用什么工具，最终看效果和场景，没必要强推。我的观点是，因为算力受限，2026年下半年，国模和硅谷御三家",
+     "title": "大众前CEO：别买中国车，五年后或一文不值",
+     "url": "https://www.huxiu.com/article/4912234.html",
+     "time": "12-09 19:28",
+     "ts": 1796815731,
+     "summary": "本文来自微信公众号： 超电实验室 ，作者：在洲能让一路开挂的中国车圈集体破防，往往只需要一句外行听不懂、业内坐不住的狠话。大众汽车集团前CEO赫伯特・迪斯，这位全球汽车圈举足轻重的人物，在德国慕尼黑举办的全球汽车行业峰会上，扔下了一颗舆论炸弹，公开劝全球消费者谨慎入手中国品牌电动车。理由十分直白，中国汽车行业产能过剩严重、多数车企处于亏损状态，行业洗牌将在未来五年内加速落地，大量品牌会退出市场，届时不少车型将面临残值崩盘、售后断供的局面，很多车到最后可能“一文不值”。这个观点",
      "source": "虎嗅",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "77f7509928e4",
+     "id": "f42a71adf3c0",
      "keywords_zh": [
       "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:77f7509928e4",
+     "topic_id": "story:f42a71adf3c0",
      "cluster_size": 1,
      "sources": [
       "虎嗅"
@@ -14890,8 +15626,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "虎嗅",
-       "title": "腾讯向员工致歉：大厂动作不能变形啊",
-       "url": "https://www.huxiu.com/article/4912141.html"
+       "title": "大众前CEO：别买中国车，五年后或一文不值",
+       "url": "https://www.huxiu.com/article/4912234.html"
       }
      ],
      "trajectory": {
@@ -14900,7 +15636,7 @@ window.DATA = {
        1
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -14915,37 +15651,37 @@ window.DATA = {
      }
     },
     {
-     "title": "Spotify says it is laying off 5% of its workforce, or around 400 employees, as part of a broader reorganization (Diya Majumdar/Reuters)",
-     "url": "https://www.techmeme.com/261209/p10",
-     "time": "12-09 15:45",
-     "ts": 1796802300,
-     "summary": "Diya Majumdar / Reuters: Spotify says it is laying off 5% of its workforce, or around 400 employees, as part of a broader reorganization&nbsp; &mdash;&nbsp; Spotify (SPOT.N) said on Wednesday it is reducing 5% of its workforce, around 400 e",
-     "source": "Techmeme",
+     "title": "规则怪谈，快把红果的AI恐怖剧包场了",
+     "url": "https://www.huxiu.com/article/4912217.html",
+     "time": "12-09 19:27",
+     "ts": 1796815676,
+     "summary": "本文来自微信公众号： 骨朵 ，作者：GuDuo骨朵编辑部12月4日，骨朵翻看红果网页版的“恐怖”分类，发现AI短剧里有一个格外常见的标签。当天页面上共有53部AI剧，其中47部的剧目卡片上都写着“规则怪谈”，占了近九成。同一天，换到真人剧片单，情况就很不一样。60部真人恐怖短剧里能看到“中式恐怖”“民俗悬疑”“悬疑推理”等不同标签但剧目卡片上标出“规则怪谈”的，只有2部。并且早在AI短剧出现之前，就有人把这样的故事拍成了真人短片。规则怪谈讲的是这样的一类故事。主角来到一个地方",
+     "source": "虎嗅",
      "agenda_layer": "media",
-     "language": "en",
-     "id": "08e9eaf917cb",
+     "language": "zh",
+     "id": "dc0cca677f1c",
      "keywords_zh": [
-      "科技 / 互联网"
+      "人工智能"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:08e9eaf917cb",
+     "topic_id": "story:dc0cca677f1c",
      "cluster_size": 1,
      "sources": [
-      "Techmeme"
+      "虎嗅"
      ],
      "languages": [
-      "en"
+      "zh"
      ],
      "agenda_layers": [
       "media"
      ],
      "cluster_urls": [
       {
-       "source": "Techmeme",
-       "title": "Spotify says it is laying off 5% of its workforce, or around 400 employees, as part of a broader reorganization (Diya Majumdar/Reuters)",
-       "url": "https://www.techmeme.com/261209/p10"
+       "source": "虎嗅",
+       "title": "规则怪谈，快把红果的AI恐怖剧包场了",
+       "url": "https://www.huxiu.com/article/4912217.html"
       }
      ],
      "trajectory": {
@@ -14954,13 +15690,13 @@ window.DATA = {
        2
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
-       "en"
+       "zh"
       ],
       "agenda_layers": [
        "media"
@@ -14969,25 +15705,25 @@ window.DATA = {
      }
     },
     {
-     "title": "张一鸣2800亿重仓",
-     "url": "https://www.huxiu.com/article/4912140.html",
-     "time": "12-09 15:43",
-     "ts": 1796802238,
-     "summary": "本文来自微信公众号： 投中网 ，作者：张雪张一鸣给出了通往2030年的时间表。本文字数3772手搓量丨90%AI含量丨10%12月8日，字节跳动新一轮组织架构调整浮出水面。在保持业务线相对独立的同时，强调产品与技术驱动，推行产品与技术职能化，以适应技术变革的高速发展。其中AI业务方面，由公司CEO梁汝波兼任大模型部门负责人，“创造力服务平台”负责人谭待向梁汝波汇报。而就在前一天，其一笔2800亿投资被曝光。据《华尔街日报》，字节跳动正在巴西东北部建设一座价值400亿美元的数据",
-     "source": "虎嗅",
+     "title": "欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控”",
+     "url": "https://www.ithome.com/1/039/486.htm",
+     "time": "12-09 19:26",
+     "ts": 1796815595,
+     "summary": "IT之家 12 月 9 日消息，据 POLITICO 当地时间 12 月 8 日报道，欧盟委员会正准备通过《优质就业法案》（Quality Jobs Act），限制雇主利用人工智能处理员工脑数据，防止企业借助脑机接口、脑电监测设备等技术评估员工认知能力或监控其精神活动。这项规定已出现在欧盟委员会正在讨论的法案草案中，预计于 2026 年 12 月 15 日公布。POLITICO 表示，该媒体看到了三份尚未标注日期的法案草案，三份文件均提出，禁止雇主使用人工智能处理员工脑数据，",
+     "source": "IT之家",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "c2189568866d",
+     "id": "a6792c99c50b",
      "keywords_zh": [
       "人工智能"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:c2189568866d",
+     "topic_id": "story:a6792c99c50b",
      "cluster_size": 1,
      "sources": [
-      "虎嗅"
+      "IT之家"
      ],
      "languages": [
       "zh"
@@ -14997,9 +15733,9 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "虎嗅",
-       "title": "张一鸣2800亿重仓",
-       "url": "https://www.huxiu.com/article/4912140.html"
+       "source": "IT之家",
+       "title": "欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控”",
+       "url": "https://www.ithome.com/1/039/486.htm"
       }
      ],
      "trajectory": {
@@ -15008,7 +15744,7 @@ window.DATA = {
        3
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -15023,79 +15759,26 @@ window.DATA = {
      }
     },
     {
-     "title": "字节没有山头",
-     "url": "https://www.huxiu.com/article/4912090.html",
-     "time": "12-09 15:43",
-     "ts": 1796802212,
-     "summary": "AI必然重新定义什么是组织",
-     "source": "虎嗅",
+     "title": "1498 元起雷克沙缪斯超薄移动固态硬盘上市：3.8mm 厚、26.5g 重，苹果授权店独家发售",
+     "url": "https://www.ithome.com/1/039/485.htm",
+     "time": "12-09 19:21",
+     "ts": 1796815267,
+     "summary": "IT之家 12 月 9 日消息，雷克沙官方今日宣布推出 Lexar Muse 缪斯超薄移动固态硬盘国行版本。该产品为苹果授权专营店独家发售，提供 512GB 与 1TB 两种规格，售价分别为 1498 元和 2668 元。该产品最厚处仅 3.8 毫米，边缘厚度 1 毫米，整机重量 26.5 克，采用磁吸触点连接方式，内外兼容 Apple 多设备。由于其特殊设计，该产品未提供标准形式的 USB 接口，而是通过 Pogo Pin 式的 SnapLink 磁吸线材传输数据，顺序读取",
+     "source": "IT之家",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "ef2efbe10731",
+     "id": "246e87075a63",
      "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ef2efbe10731",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "字节没有山头",
-       "url": "https://www.huxiu.com/article/4912090.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       4
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "字节不再需要那么多“小字节”",
-     "url": "https://www.huxiu.com/article/4912133.html",
-     "time": "12-09 15:40",
-     "ts": 1796802038,
-     "summary": "本文来自微信公众号： 奇帆商业 ，编辑：陆垚，制图：奇帆商业，作者：钱喆12月8日，字节跳动发布内部信，CEO梁汝波兼任Seed Model部门负责人，90后高管支颖执掌新成立的产品战略部门，曾担任抖音CEO的张楠转任管理顾问。梁汝波接任CEO时，曾将字节划分为六个业务板块。时隔五年，分散在各个业务中的产品战略、工程研发和算法能力，又被重新收拢。字节需要重新处理旗下几款成熟产品之间的关系。01字节开始打破业务边界字节于2021年11月成立抖音、大力教育、飞书、火山引擎、朝夕光",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "a4af35f09cf4",
-     "keywords_zh": [
+      "苹果",
       "产品发布"
      ],
      "event_type": "产品发布",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:a4af35f09cf4",
+     "topic_id": "topic:c72061f88a63",
      "cluster_size": 1,
      "sources": [
-      "虎嗅"
+      "IT之家"
      ],
      "languages": [
       "zh"
@@ -15105,48 +15788,56 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "虎嗅",
-       "title": "字节不再需要那么多“小字节”",
-       "url": "https://www.huxiu.com/article/4912133.html"
+       "source": "IT之家",
+       "title": "1498 元起雷克沙缪斯超薄移动固态硬盘上市：3.8mm 厚、26.5g 重，苹果授权店独家发售",
+       "url": "https://www.ithome.com/1/039/485.htm"
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "rebound",
       "points": [
-       5
+       67,
+       35,
+       50,
+       69,
+       69,
+       73,
+       22,
+       4
       ],
-      "observations": 1,
-      "first_seen": 1796802627
+      "observations": 9,
+      "first_seen": 1796126522
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 3,
       "languages": [
+       "en",
        "zh"
       ],
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 7
      }
     },
     {
-     "title": "Closed-weight models accounted for ~70% of spend on OpenRouter as of November, down from ~90% a year ago; open-weight models accounted for ~78% of token usage (Christopher Mims/Wall Street Journal)",
-     "url": "https://www.techmeme.com/261209/p9",
-     "time": "12-09 15:40",
-     "ts": 1796802000,
-     "summary": "Christopher Mims / Wall Street Journal: Closed-weight models accounted for ~70% of spend on OpenRouter as of November, down from ~90% a year ago; open-weight models accounted for ~78% of token usage&nbsp; &mdash;&nbsp; Key measures indicate",
+     "title": "The EU General Court rules against Meta in its challenge to a privacy order that barred it from using some user data to target Facebook and Instagram ads (Samuel Stolton/Bloomberg)",
+     "url": "https://www.techmeme.com/261209/p19",
+     "time": "12-09 19:20",
+     "ts": 1796815205,
+     "summary": "Samuel Stolton / Bloomberg: The EU General Court rules against Meta in its challenge to a privacy order that barred it from using some user data to target Facebook and Instagram ads&nbsp; &mdash;&nbsp; Meta Platforms Inc. lost a European Un",
      "source": "Techmeme",
      "agenda_layer": "media",
      "language": "en",
-     "id": "8c4a6343546c",
+     "id": "66a57c1b9152",
      "keywords_zh": [
-      "科技 / 互联网"
+      "Meta"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:8c4a6343546c",
+     "topic_id": "story:66a57c1b9152",
      "cluster_size": 1,
      "sources": [
       "Techmeme"
@@ -15160,8 +15851,64 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "Techmeme",
-       "title": "Closed-weight models accounted for ~70% of spend on OpenRouter as of November, down from ~90% a year ago; open-weight models accounted for ~78% of token usage (Christopher Mims/Wall Street Journal)",
-       "url": "https://www.techmeme.com/261209/p9"
+       "title": "The EU General Court rules against Meta in its challenge to a privacy order that barred it from using some user data to target Facebook and Instagram ads (Samuel Stolton/Bloomberg)",
+       "url": "https://www.techmeme.com/261209/p19"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Rapidus 发布 Rapidus DREAM，整合仿真、数字孪生与 AI",
+     "url": "https://www.ithome.com/1/039/483.htm",
+     "time": "12-09 19:18",
+     "ts": 1796815118,
+     "summary": "IT之家 12 月 9 日消息，日本 Rapidus 株式会社今天推出数字孪生平台 Rapidus DREAM，将半导体制造仿真技术与数字孪生平台整合为一体，有望成为建设 AI 下一代先进半导体工厂的重要基础。IT之家注意到，Rapidus DREAM 旨在实现自主化晶圆代工厂。它能够通过数字孪生技术复现先进逻辑半导体的制造流程，同时优化客户设计与制造条件，并在虚拟环境中提前验证晶圆厂的运营方式等。目前，Rapidus 正在北海道千岁市的 IIM-1 工厂推进学习闭环建设，将",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "21310b5db233",
+     "keywords_zh": [
+      "人工智能",
+      "晶圆代工",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:435d91153add",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "Rapidus 发布 Rapidus DREAM，整合仿真、数字孪生与 AI",
+       "url": "https://www.ithome.com/1/039/483.htm"
       }
      ],
      "trajectory": {
@@ -15170,13 +15917,1698 @@ window.DATA = {
        6
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "华为披露 U6GHz FWA 进展：单小区峰值容量可达 100Gbps，VitaAAU 使覆盖提升约 30%",
+     "url": "https://www.ithome.com/1/039/482.htm",
+     "time": "12-09 19:12",
+     "ts": 1796814748,
+     "summary": "IT之家 12 月 9 日消息，华为官方今日发文披露，在 12 月 8 日迪拜举行的 2026 年海湾信息技术展期间，SAMENA 电信委员会与华为联合举办 2026 全球 FWA 产业演进圆桌暨第六届 FWA 精英会。会上，华为无线 TDD 产品线副总裁鲁伟栋发表“U6GHz × FWA：开启 10 Gbps FWA 时代”主题演讲，围绕 U6GHz 为 FWA 带来的频谱、能力、体验与场景变化进行解读。据华为披露，全球已有 20 多个国家和地区推进 U6GHz 频段的标识",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "780f93b56bec",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:780f93b56bec",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "华为披露 U6GHz FWA 进展：单小区峰值容量可达 100Gbps，VitaAAU 使覆盖提升约 30%",
+       "url": "https://www.ithome.com/1/039/482.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "减肥这门生意",
+     "url": "https://www.huxiu.com/article/4912227.html",
+     "time": "12-09 19:10",
+     "ts": 1796814652,
+     "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕2026年12月7日，美国制药公司礼来公布了一项临床试验结果。在这项持续80周的试验中，礼来正在研发的一款新药，让受试者平均减掉了超过1/4的体重。消息公布之际，礼来的市值已经超过1.2万亿美元。几年前，很少有人能够想象，一家制药公司，可以拥有与全球顶尖科技公司相当的市值。而帮助礼来创造如此巨大商业价值的，是人类一个由来已久的愿望：减肥。今天，我们在涌流商业，来聊一聊减肥这门生意。这个故事里，有一家30多年前放弃相关研究、后来愿意花",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "75b918c4d6de",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:75b918c4d6de",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "减肥这门生意",
+       "url": "https://www.huxiu.com/article/4912227.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "邹小兵：自闭症孩子家长适当躺平，未必是坏事",
+     "url": "https://www.huxiu.com/article/4912228.html",
+     "time": "12-09 19:10",
+     "ts": 1796814643,
+     "summary": "本文来自微信公众号： 大米和小米 ，作者：专家访谈2026年9月，国家卫生健康委发布《孤独症谱系障碍儿童干预康复指南（2026年版）》（下称《指南》），面向18岁以下的自闭症儿童，提出早期干预、个体化、综合干预、科学循证等8条核心原则。在11月19日发布的对谈上篇中，中山大学附属第三医院邹小兵主任医师逐条解读了前3条原则：早期干预不能治愈但可显著改善预后、个体化的最重要实施者在家庭、综合干预必须先做好保护再谈纠正。邹小兵逐条解读新版孤独症干预指南：先做好保护，再个性化支持本篇",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "f7e9baf7ff71",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f7e9baf7ff71",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "邹小兵：自闭症孩子家长适当躺平，未必是坏事",
+       "url": "https://www.huxiu.com/article/4912228.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       9
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "不做闲鱼的转转，靠什么撑起估值？",
+     "url": "https://www.huxiu.com/article/4912226.html",
+     "time": "12-09 19:06",
+     "ts": 1796814410,
+     "summary": "本文来自微信公众号： 豹变 ，作者：詹方歌，编辑：邢昀从C2C转型到C2B2C，转转想靠信任获取服务溢价冲刺港股，但成也信任、困也信任。12月2日，转转旗下第二家“超级转转”旗舰店在上海南京西路正式开业。这家经营面积超过6000平方米的二手商品门店，陈列着约5万件商品，覆盖箱包、腕表、鞋服、数码产品等多个品类。在加码线下业务的同时，转转的上市进程也在加快。近日有消息称，转转已向港交所提交非公开上市申请，预计最早于2027年登陆港股。此时，距离转转上一轮公开披露的集团股权融资已",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "fe0147a2cdb5",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fe0147a2cdb5",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "不做闲鱼的转转，靠什么撑起估值？",
+       "url": "https://www.huxiu.com/article/4912226.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Rogbid 推出 Model V 智能手表，搭载弹出式 500 万像素镜头",
+     "url": "https://www.ithome.com/1/039/469.htm",
+     "time": "12-09 19:05",
+     "ts": 1796814356,
+     "summary": "IT之家 12 月 9 日消息，制造商 Rogbid 现已推出 Model V 智能手表。该产品采用联发科 MT 6769 芯片，配备 4GB 内存，可独立连接 4G 网络，起售价 159.99 美元（IT之家注：现汇率约合 1,070 元人民币）。据介绍，这款手表采用八核心处理器，拥有 4GB 内存，运行完整的 Android 15 操作系统，用户可以自由安装第三方应用程序。同时，这款手表内置 SIM 卡槽，可独立连接 4G 网络，支持通话短信和移动数据功能。用户也可将手表",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "5a904010951e",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5a904010951e",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "Rogbid 推出 Model V 智能手表，搭载弹出式 500 万像素镜头",
+       "url": "https://www.ithome.com/1/039/469.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       11
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "那个倒在纽约站台上的中国厨师",
+     "url": "https://www.huxiu.com/article/4912225.html",
+     "time": "12-09 19:05",
+     "ts": 1796814317,
+     "summary": "本文来自微信公众号： 摩登中产 ，作者：摩登中产唱了一个多世纪的《金喜鹊》。一12月8日，广东恩平进职村，天降大雨，芭蕉树被雨打得伏下去，又弹起来。村干部安排人，陪在梁母身边，希望尽量能瞒住。老太太已年过七旬，对儿子的事还不知情，头几天还念叨：我儿马上要回来了，要过年了。她儿子叫梁杰财，42岁，千里迢迢去美国务工，在纽约布鲁克林一家粤菜馆当厨师。那家粤菜馆中文名叫嘉好食坊，橱窗里垂挂着广式烧鹅。与他相熟的人说，梁杰财头发微卷，待人客气，笑容温和。11月25日，感恩节前夜，42",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "5a95893cc9ee",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5a95893cc9ee",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "那个倒在纽约站台上的中国厨师",
+       "url": "https://www.huxiu.com/article/4912225.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       12
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The UK government launches its National Cyber Action Plan, setting a voluntary baseline for organizations to adopt basic security measures, after delays (Alexander Martin/The Record)",
+     "url": "https://www.techmeme.com/261209/p18",
+     "time": "12-09 19:05",
+     "ts": 1796814300,
+     "summary": "Alexander Martin / The Record: The UK government launches its National Cyber Action Plan, setting a voluntary baseline for organizations to adopt basic security measures, after delays&nbsp; &mdash;&nbsp; The British government is launching ",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "7f6dc40a19c9",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7f6dc40a19c9",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "The UK government launches its National Cyber Action Plan, setting a voluntary baseline for organizations to adopt basic security measures, after delays (Alexander Martin/The Record)",
+       "url": "https://www.techmeme.com/261209/p18"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
        "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "《流浪地球 3》地心发动机刷屏出圈：中国能建称科幻中向地层要能量的宏大想象正照进现实",
+     "url": "https://www.ithome.com/1/039/460.htm",
+     "time": "12-09 19:02",
+     "ts": 1796814173,
+     "summary": "IT之家 12 月 9 日消息，国产科幻大片《流浪地球》官方微博今日发布了《流浪地球 3》首支片段 ——「蚂蚁」，时长约 5 分 55 秒，为第三部的故事带来更多关键线索。预告里，直插地心的发动机也成功刷屏出圈。IT之家注意到，中国能建官方微博今日发文，参与了“挖穿地球项目可行性研究”话题的讨论。中国能建表示，科幻中向地层要能量的宏大想象，正在中国基建的手中照进现实。不必凿穿地心，同样能在大地深处建起巨型「能量仓库」。国内首台人工硐室压缩空气储能电站 —— 陕西铜川 350M",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "ff8f799fe6c4",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ff8f799fe6c4",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "《流浪地球 3》地心发动机刷屏出圈：中国能建称科幻中向地层要能量的宏大想象正照进现实",
+       "url": "https://www.ithome.com/1/039/460.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       14
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "陈宇森“四合一”，阿里把办公AI拧成一股绳",
+     "url": "https://www.tmtpost.com/8234368.html",
+     "time": "12-09 19:02",
+     "ts": 1796814166,
+     "summary": "千问办公登顶之后，阿里把产研、销售和服务力量拧成一股绳。",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "3755705b9b57",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3755705b9b57",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "陈宇森“四合一”，阿里把办公AI拧成一股绳",
+       "url": "https://www.tmtpost.com/8234368.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       15
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "单卡时薪118元，DeepSeek打开AI算力新想象",
+     "url": "https://www.tmtpost.com/8234374.html",
+     "time": "12-09 19:02",
+     "ts": 1796814165,
+     "summary": "华为昇腾通过实战验证，AI算力从性能比拼迈向价值竞争",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "827635107ff0",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:827635107ff0",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "单卡时薪118元，DeepSeek打开AI算力新想象",
+       "url": "https://www.tmtpost.com/8234374.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       16
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "阿里与字节的“二选一”罗生门",
+     "url": "https://www.tmtpost.com/8234353.html",
+     "time": "12-09 19:02",
+     "ts": 1796814163,
+     "summary": "“二选一”的AI视频模型闹剧，是大厂云业务的代理人之战。",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "f0f86c7c909e",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f0f86c7c909e",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "阿里与字节的“二选一”罗生门",
+       "url": "https://www.tmtpost.com/8234353.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       17
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
+     "url": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot",
+     "time": "12-09 19:00",
+     "ts": 1796814000,
+     "summary": "Maybe it’s an Antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "64d96c4db6c8",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:64d96c4db6c8",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
+       "url": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       18
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "iOS and AI, The App Inversion, AI Abstraction",
+     "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction",
+     "time": "12-09 19:00",
+     "ts": 1796814000,
+     "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+     "source": "Stratechery",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "fb87bac6873f",
+     "keywords_zh": [
+      "苹果",
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fb87bac6873f",
+     "cluster_size": 1,
+     "sources": [
+      "Stratechery"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Stratechery",
+       "title": "iOS and AI, The App Inversion, AI Abstraction",
+       "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       19
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "TMTPOST SELECT启航，首批AI新物种登台亮相｜2026 T-EDGE",
+     "url": "https://www.tmtpost.com/8233699.html",
+     "time": "12-09 18:56",
+     "ts": 1796813788,
+     "summary": "钛媒体推出的全球AI创新项目严选频道TMTPOST SELECT，自此进入高频运营阶段。",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "6066868812d4",
+     "keywords_zh": [
+      "人工智能",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:1495d3aef045",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "TMTPOST SELECT启航，首批AI新物种登台亮相｜2026 T-EDGE",
+       "url": "https://www.tmtpost.com/8233699.html"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       7,
+       17,
+       44,
+       47,
+       14,
+       66,
+       13,
+       20
+      ],
+      "observations": 24,
+      "first_seen": 1785807991
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 6,
+      "languages": [
+       "en",
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 22
+     }
+    },
+    {
+     "title": "AI capabilities in \"unverifiable\" fuzzy domains like social judgment are progressing rapidly, although hard-to-verify tasks may still bottleneck AI progress (Benjamin Todd)",
+     "url": "https://www.techmeme.com/261209/p17",
+     "time": "12-09 18:55",
+     "ts": 1796813700,
+     "summary": "Benjamin Todd: AI capabilities in &ldquo;unverifiable&rdquo; fuzzy domains like social judgment are progressing rapidly, although hard-to-verify tasks may still bottleneck AI progress&nbsp; &mdash;&nbsp; The most common argument I hear agai",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "4d1694ad1238",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4d1694ad1238",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "AI capabilities in \"unverifiable\" fuzzy domains like social judgment are progressing rapidly, although hard-to-verify tasks may still bottleneck AI progress (Benjamin Todd)",
+       "url": "https://www.techmeme.com/261209/p17"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       21
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "London-based Nscale terminates its $1.65B all-stock acquisition of Anyscale to manage a cash crunch; sources say backstop discussions with Nvidia have stalled (Bloomberg)",
+     "url": "https://www.techmeme.com/261209/p15",
+     "time": "12-09 18:35",
+     "ts": 1796812501,
+     "summary": "Bloomberg: London-based Nscale terminates its $1.65B all-stock acquisition of Anyscale to manage a cash crunch; sources say backstop discussions with Nvidia have stalled&nbsp; &mdash;&nbsp; Nscale Plc is dropping a $1.65 billion deal for so",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "f7837f8f2dea",
+     "keywords_zh": [
+      "英伟达",
+      "并购"
+     ],
+     "event_type": "并购",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:36c5eafd278e",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "London-based Nscale terminates its $1.65B all-stock acquisition of Anyscale to manage a cash crunch; sources say backstop discussions with Nvidia have stalled (Bloomberg)",
+       "url": "https://www.techmeme.com/261209/p15"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       22
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value",
+     "url": "https://www.wired.com/review/lectric-xpedition2",
+     "time": "12-09 18:34",
+     "ts": 1796812440,
+     "summary": "Sure, there are many better options, but not for $1,400.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "3f279f5b41dd",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3f279f5b41dd",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value",
+       "url": "https://www.wired.com/review/lectric-xpedition2"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       23
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "香港首次在 12 月录得雷暴",
+     "url": "https://www.solidot.org/story",
+     "time": "12-09 18:33",
+     "ts": 1796812429,
+     "summary": "香港星期三出现罕见的冬季雷暴天气，香港天文台发出黄色暴雨警告信号，并提醒民众提防山洪暴发。这是香港天文台总部自 1947 年有完整记录以来，首次在 12 月录得雷暴。香港上星期四（12月3日）录得 28.9 摄氏度的高温，刷新 1884 年有记录以来的 12 月最高气温纪录。今年 9 月至 11 月，香港平均气温为 26.6 摄氏度。香港气象学会发言人、天文台前助理台长梁荣武称，近日气候反常主要受有记录以来最强的超级厄尔尼诺现象影响，华南地区在 12月 罕见出现偏南气流。他预",
+     "source": "Solidot",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "bb0803eb6319",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:bb0803eb6319",
+     "cluster_size": 1,
+     "sources": [
+      "Solidot"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Solidot",
+       "title": "香港首次在 12 月录得雷暴",
+       "url": "https://www.solidot.org/story"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       24
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Ask HN: What are the best resources/examples for writing well",
+     "url": "https://news.ycombinator.com/item",
+     "time": "12-09 18:29",
+     "ts": 1796812198,
+     "summary": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.Search is no lon",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "f6227901cc55",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f6227901cc55",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "Ask HN: What are the best resources/examples for writing well",
+       "url": "https://news.ycombinator.com/item"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       25
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "钛媒体「年度科技产品」揭榜 | 2026 EDGE AWARDS",
+     "url": "https://www.tmtpost.com/8233602.html",
+     "time": "12-09 18:18",
+     "ts": 1796811510,
+     "summary": "EDGE AWARDS创新评选始终以“潜在价值”为核心，着眼于世界前沿科技，是具有权威性、先锋性和敏锐挖掘力的全球创新榜单。今年更是顺应全球科技发展趋势，聚焦国内外热点。在这里，T-EDGE每年都会留下最值得被记住的名字，见证科技历史。",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "0903fdcea76a",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:0903fdcea76a",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "钛媒体「年度科技产品」揭榜 | 2026 EDGE AWARDS",
+       "url": "https://www.tmtpost.com/8233602.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       26
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "lululemon将于明年上半年退出鞋类业务",
+     "url": "https://www.tmtpost.com/8234473.html",
+     "time": "12-09 18:17",
+     "ts": 1796811470,
+     "summary": "在增长放缓与竞争加剧背景下，lululemon选择主动收缩非核心品类，重新将精力和资源聚焦于核心运动服饰领域。",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "5ceabfc2af68",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5ceabfc2af68",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "lululemon将于明年上半年退出鞋类业务",
+       "url": "https://www.tmtpost.com/8234473.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       27
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+     "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant",
+     "time": "12-09 18:00",
+     "ts": 1796810400,
+     "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
+     "source": "TechCrunch",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "7342369bf1b6",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7342369bf1b6",
+     "cluster_size": 1,
+     "sources": [
+      "TechCrunch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "TechCrunch",
+       "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+       "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       28
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+     "url": "https://sspai.com/post/120244",
+     "time": "12-09 17:30",
+     "ts": 1796808600,
+     "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文",
+     "source": "少数派",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "1f0304a3d39a",
+     "keywords_zh": [
+      "苹果"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1f0304a3d39a",
+     "cluster_size": 1,
+     "sources": [
+      "少数派"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "少数派",
+       "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+       "url": "https://sspai.com/post/120244"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       29
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Sources: Malaysia is preparing to establish two separate sovereign AI systems, one involving US tech and the other using Chinese tech, following a US request (Faris Mokhtar/Bloomberg)",
+     "url": "https://www.techmeme.com/261209/p14",
+     "time": "12-09 17:15",
+     "ts": 1796807703,
+     "summary": "Faris Mokhtar / Bloomberg: Sources: Malaysia is preparing to establish two separate sovereign AI systems, one involving US tech and the other using Chinese tech, following a US request&nbsp; &mdash;&nbsp; Malaysia is preparing to establish ",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "6fdd24946b37",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6fdd24946b37",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "Sources: Malaysia is preparing to establish two separate sovereign AI systems, one involving US tech and the other using Chinese tech, following a US request (Faris Mokhtar/Bloomberg)",
+       "url": "https://www.techmeme.com/261209/p14"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       30
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Spotify is cutting 5 percent of its global workforce",
+     "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+     "time": "12-09 17:03",
+     "ts": 1796806999,
+     "summary": "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultati",
+     "source": "The Verge",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d9f5b9fa8441",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d9f5b9fa8441",
+     "cluster_size": 1,
+     "sources": [
+      "The Verge"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "The Verge",
+       "title": "Spotify is cutting 5 percent of its global workforce",
+       "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       31
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "We Are All Playable Characters",
+     "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+     "time": "12-09 16:25",
+     "ts": 1796804708,
+     "summary": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters Comments URL: https://news.ycombinator.com/item?id=50820041 Points: 15 # Comments: 9",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d6e45401abcd",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d6e45401abcd",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "We Are All Playable Characters",
+       "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       32
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "亚马逊欧洲站KYC审核卡了六周，两个人扛四个站点，该先补资料还是先停广告？",
+     "url": "https://www.baijing.cn/question/639277",
+     "time": "12-09 16:21",
+     "ts": 1796804509,
+     "summary": "我们做的是户外储能配件，欧洲站（德国、法国、英国、西班牙）已经起量中，月广告预算大概 1.2 万欧元，团队就两个人，一个管运营一个管供应链。上个月德国站后台弹出 KYC 审核通知，要求补充公司受益人信息和银行账户证明，提交后第六周还在审核中，期间德国站购物车时有时无，英国站也跟着触发了地址验证。我们已经试过重新上传营业执照公证件、让银行开了带英文地址的对账单，卡在受益人地址和注册地址对不上这一环。现在两个人排期已经满了，西班牙站的新品 listing 还没做完，广告也在照常烧",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "ad5c44a72338",
+     "keywords_zh": [
+      "亚马逊"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ad5c44a72338",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "亚马逊欧洲站KYC审核卡了六周，两个人扛四个站点，该先补资料还是先停广告？",
+       "url": "https://www.baijing.cn/question/639277"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       33
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "OnlyFans' top earners sell the illusion of real relationships rather than sexually explicit content, a dynamic that is wreaking havoc on their personal lives (Hannah Wohl/The Guardian)",
+     "url": "https://www.techmeme.com/261209/p13",
+     "time": "12-09 16:10",
+     "ts": 1796803810,
+     "summary": "Hannah Wohl / The Guardian: OnlyFans' top earners sell the illusion of real relationships rather than sexually explicit content, a dynamic that is wreaking havoc on their personal lives&nbsp; &mdash;&nbsp; The highest earners on the adult-c",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "8918d53b7859",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8918d53b7859",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "OnlyFans' top earners sell the illusion of real relationships rather than sexually explicit content, a dynamic that is wreaking havoc on their personal lives (Hannah Wohl/The Guardian)",
+       "url": "https://www.techmeme.com/261209/p13"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       34
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "欧洲多国收款用本地支付方式，回款周期和物流时效怎么平衡？",
+     "url": "https://www.baijing.cn/question/639276",
+     "time": "12-09 16:07",
+     "ts": 1796803670,
+     "summary": "德国、法国、西班牙三站刚起量，月订单约1.2万单，客单价45欧左右。现在用Stripe加PayPal收款，德国买家反复要求Giropay和Sofort，法国这边Carte Bancaire转化也明显偏低。试过接入本地收单，但结算周期从T+2拉长到T+7，加上德法西三国分仓发货，物流妥投普遍5-8天，现金流压得很紧。卡在本地支付方式覆盖率和回款速度之间取舍：是优先补Giropay、Sofort提升转化，还是先压缩履约时效把资金周转拉回来？这个阶段该怎么定优先级？",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "b4060f28a0d5",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:b4060f28a0d5",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "欧洲多国收款用本地支付方式，回款周期和物流时效怎么平衡？",
+       "url": "https://www.baijing.cn/question/639276"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       35
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "印尼站直播团队只有4个人，佣金下调后还该不该加排班？",
+     "url": "https://www.baijing.cn/question/639275",
+     "time": "12-09 15:56",
+     "ts": 1796802999,
+     "summary": "TikTok Shop 印尼站佣金调整后，我们小团队算了一笔账：4 个人（1 主播、1 场控、1 剪辑、1 运营）撑每周 12 场直播，单场 2.5 小时，近 30 天 GMV 涨了约 18%，但扣除佣金和达人样品后毛利只剩个位数。现在纠结的是排期——加场次就要再招主播，本地招人周期大概 3 周，培训还要 2 周；不加又怕流量窗口过去。已经试过把短视频切片复用顶直播时长，转化率只有直播间的三分之一。这种情况下，是先补人扩排期，还是先砍低效场次保利润？",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "f7c269e9e917",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f7c269e9e917",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "印尼站直播团队只有4个人，佣金下调后还该不该加排班？",
+       "url": "https://www.baijing.cn/question/639275"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       36
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Coupang 中国卖家入驻后，只有 2 个人怎么排得过来韩国站的运营节奏？",
+     "url": "https://www.baijing.cn/question/639274",
+     "time": "12-09 15:51",
+     "ts": 1796802694,
+     "summary": "我们是一个 3 人小团队，做厨房小家电，主做韩国 Coupang，刚过了入驻审核、店铺开起来两周。现在只有 2 个人能碰运营：一个人盯韩语 listing 和客服，一个人管发货和结算，结果 Coupang 的 Rocket Growth 活动和周末流量高峰我们根本排不出人跟，上周有两天客服消息积压到 30 多条没回，转化率从 4.1% 掉到 2.7%。已经试过用翻译工具批量处理 listing、把客服时间压缩到工作日下午，但韩国用户晚上下单咨询集中，还是接不住。卡在人力排期和",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "51362d96ad6c",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:51362d96ad6c",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "Coupang 中国卖家入驻后，只有 2 个人怎么排得过来韩国站的运营节奏？",
+       "url": "https://www.baijing.cn/question/639274"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       37
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
       ],
       "agenda_layers": [
        "media"
@@ -15219,230 +17651,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       7
+       7,
+       38
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "DeepSeek们，怎么突然都想去物理世界“搬砖”了？",
-     "url": "https://www.huxiu.com/article/4912138.html",
-     "time": "12-09 15:35",
-     "ts": 1796801734,
-     "summary": "本文来自微信公众号： 未来图灵 ，作者：张凤静过去3个月，大模型行业安静得有点不像它自己。没有旗舰发布，没有参数战争，基模赛道经历了一段“旗舰级通用模型”的发布空窗期。打破沉寂的是12月初的两声炮响：阶跃Step 5和MiniMax M4接连发布，M4带着2.74万亿总参数、单Token激活660亿，并已在华为昇腾950DT与阿里平头哥真武M890超节点完成推理部署与优化。模型还在往上走，但走法变了。几乎同一时间，大模型公司们集体转身走向具身智能赛道。DeepSeek在官网挂",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "fe149f54d019",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fe149f54d019",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "DeepSeek们，怎么突然都想去物理世界“搬砖”了？",
-       "url": "https://www.huxiu.com/article/4912138.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       8
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "今夜，美联储2026“最后一舞”",
-     "url": "https://www.huxiu.com/article/4912135.html",
-     "time": "12-09 15:31",
-     "ts": 1796801497,
-     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘北京时间周四凌晨3点，美联储即将公布2026年的最后一份利率决议。目前市场普遍预期，美联储料将在这个年度收官议息会议上宣布加息25个基点，而与此同时，许多业内人士的目光已早早地投向了2027年……不少华尔街人士表示，鉴于今晚美联储加息本身的悬念不大，而美联储主席沃什也向来倾向于和投资者打“哑谜”，市场届时的核心焦点很可能将落在美联储的利率“点阵图”上——即美联储每季度发布、直观反映各位官员对经济及利率前景预期的图表。尽管这些预测时常调",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "dc7276c83ad1",
-     "keywords_zh": [
-      "美联储",
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "topic:9fb3c92b5da1",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "今夜，美联储2026“最后一舞”",
-       "url": "https://www.huxiu.com/article/4912135.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Analysis: contract prices for DRAM and NAND products are decelerating, leveling off or in some cases declining; NAND spot prices have been dropping for months (Bloomberg)",
-     "url": "https://www.techmeme.com/261209/p8",
-     "time": "12-09 15:30",
-     "ts": 1796801401,
-     "summary": "Bloomberg: Analysis: contract prices for DRAM and NAND products are decelerating, leveling off or in some cases declining; NAND spot prices have been dropping for months&nbsp; &mdash;&nbsp; The AI-fueled memory supercycle that was supposed ",
-     "source": "Techmeme",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "e03bee10460c",
-     "keywords_zh": [
-      "人工智能",
-      "DRAM",
-      "NAND"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e03bee10460c",
-     "cluster_size": 1,
-     "sources": [
-      "Techmeme"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Techmeme",
-       "title": "Analysis: contract prices for DRAM and NAND products are decelerating, leveling off or in some cases declining; NAND spot prices have been dropping for months (Bloomberg)",
-       "url": "https://www.techmeme.com/261209/p8"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       10
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "英特尔酷睿 Ultra 9 4950K 早期 CPU 跑分曝光：单核已超越 285K",
-     "url": "https://www.ithome.com/1/039/166.htm",
-     "time": "12-09 15:22",
-     "ts": 1796800965,
-     "summary": "IT之家 12 月 9 日消息，英特尔酷睿 Ultra 9 4950K 的早期跑分数据陆续曝光。继 NPU AI 跑分之后，Geekbench CPU 跑分也已经被挖出。这款旗舰处理器采用 Nova Lake-S 架构、拥有 28 颗物理核心，在 Geekbench 4 中单核得分为 11557 分，多核得分为 98889 分；在 Geekbench 5 中，单核得分为 2643 分，多核得分为 28588 分。TechPowerUp 对比了现有 Ultra 9 285K 的",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "efa51425e612",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:efa51425e612",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "英特尔酷睿 Ultra 9 4950K 早期 CPU 跑分曝光：单核已超越 285K",
-       "url": "https://www.ithome.com/1/039/166.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       11
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -15492,11 +17706,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       12
+       12,
+       39
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -15512,79 +17727,25 @@ window.DATA = {
      }
     },
     {
-     "title": "腾讯混元发布智能拓扑模型 Hy3D PolyGen 3.0，一键直出美术级低模",
-     "url": "https://www.ithome.com/1/039/165.htm",
-     "time": "12-09 15:17",
-     "ts": 1796800630,
-     "summary": "IT之家 12 月 9 日消息，腾讯混元 3D 今日发布智能拓扑模型 Hy3D PolyGen 3.0，旗舰版与快速版（Hy3D PolyGen 3.0 flash）同步上线，最快 15 秒即可生成高质量的原生四边面中低模。官方推荐先用 PolyGen 3.0 flash 快速跑出多套方案、敲定方向，再用旗舰版生成终版资产。PolyGen 3.0（旗舰）：全面释放 4K 精度与 6 万面上限，适合细查复杂造型的局部结构与布线，30s 交付终版资产。PolyGen 3.0 fl",
-     "source": "IT之家",
+     "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+     "url": "https://sspai.com/post/120224",
+     "time": "12-09 15:00",
+     "ts": 1796799600,
+     "summary": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...查看全文",
+     "source": "少数派",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "7a2b8fcda87b",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7a2b8fcda87b",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "腾讯混元发布智能拓扑模型 Hy3D PolyGen 3.0，一键直出美术级低模",
-       "url": "https://www.ithome.com/1/039/165.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       13
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "英国政府宣布投入 25 亿英镑，提升进攻性网络能力",
-     "url": "https://www.ithome.com/1/039/164.htm",
-     "time": "12-09 15:15",
-     "ts": 1796800557,
-     "summary": "IT之家 12 月 9 日消息，据路透社报道，英国政府当地时间周三表示，将投入 25 亿英镑（IT之家注：现汇率约合 217.13 亿元人民币）的资金，在四年内增强其进攻性网络能力，以应对敌对势力并提高针对英国发动攻击的代价。此项投资属于一项国家网络行动计划的一部分，旨在应对英国安全所面临的日益增长的威胁，包括勒索软件攻击，以及企业和公共服务领域中存在的各类漏洞。英国政府上周表示，网络攻击正变得日益频繁且严重；2025 年，受影响的企业比例达到 43%，创下历史新高。英国安全",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "8ff2f3d22501",
+     "id": "9663ab52d251",
      "keywords_zh": [
       "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:8ff2f3d22501",
+     "topic_id": "story:9663ab52d251",
      "cluster_size": 1,
      "sources": [
-      "IT之家"
+      "少数派"
      ],
      "languages": [
       "zh"
@@ -15594,565 +17755,24 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "IT之家",
-       "title": "英国政府宣布投入 25 亿英镑，提升进攻性网络能力",
-       "url": "https://www.ithome.com/1/039/164.htm"
+       "source": "少数派",
+       "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+       "url": "https://sspai.com/post/120224"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       14
+       40
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
        "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "蔚来 ES9 累计交付新车超 4 万台，连续六个月 50 万级纯电车型市场销量第一",
-     "url": "https://www.ithome.com/1/039/162.htm",
-     "time": "12-09 15:08",
-     "ts": 1796800105,
-     "summary": "IT之家 12 月 9 日消息，蔚来官方今日分享了中国汽车流通协会乘用车市场信息联席分会发布的 2026 年 11 月最新市场数据。其中，蔚来 ES9 连续六个月 50 万级纯电车型市场销量第一。蔚来官方宣布，截至目前，蔚来 ES9 累计交付新车超 40,000 台，持续刷新中国乘用车市场 50 万级高端纯电车型的交付纪录。据IT之家此前报道，蔚来 ES9 旗舰 SUV 于 5 月 27 日上市，整车购买价格为 49.8 万-62.8 万起，租电方案价格为 39 万-52 万",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "261cddb55acf",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:261cddb55acf",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "蔚来 ES9 累计交付新车超 4 万台，连续六个月 50 万级纯电车型市场销量第一",
-       "url": "https://www.ithome.com/1/039/162.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       15
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "暴涨 500%！2026 年 Linux 内核安全修复创纪录，首席维护者称“今年太难熬了”",
-     "url": "https://www.ithome.com/1/039/161.htm",
-     "time": "12-09 15:03",
-     "ts": 1796799783,
-     "summary": "IT之家 12 月 9 日消息，Linux 内核首席维护者 Greg Kroah-Hartman 昨日（12 月 8 日）在论坛发帖，分享了一张计划在日本开源峰会（OSS Japan）演讲用的幻灯片，公布了一组 2026 年内核开发的统计数据。IT之家附上相关截图如下：数据显示，今年 Linux 内核被接受的代码变更增加约 40%，Bug 修复数量增长 200%，安全修复数量则激增 500%。Greg 认为，这些数字反映出 AI 与大语言模型（LLM）相关活动，正在对内核开发",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "d85dafaf4e68",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:d85dafaf4e68",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "暴涨 500%！2026 年 Linux 内核安全修复创纪录，首席维护者称“今年太难熬了”",
-       "url": "https://www.ithome.com/1/039/161.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       16
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Sources: PaleBlueDot AI's lenders urge the neocloud startup to replace key Chinese offtaker Xiaohongshu at its South Korea and Japan sites amid US export curbs (Bloomberg)",
-     "url": "https://www.techmeme.com/261209/p7",
-     "time": "12-09 15:01",
-     "ts": 1796799665,
-     "summary": "Bloomberg: Sources: PaleBlueDot AI's lenders urge the neocloud startup to replace key Chinese offtaker Xiaohongshu at its South Korea and Japan sites amid US export curbs&nbsp; &mdash;&nbsp; PaleBlueDot AI's lenders are pushing the neocloud",
-     "source": "Techmeme",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "e08f66709aa9",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e08f66709aa9",
-     "cluster_size": 1,
-     "sources": [
-      "Techmeme"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Techmeme",
-       "title": "Sources: PaleBlueDot AI's lenders urge the neocloud startup to replace key Chinese offtaker Xiaohongshu at its South Korea and Japan sites amid US export curbs (Bloomberg)",
-       "url": "https://www.techmeme.com/261209/p7"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       17
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "巴西短剧投放素材被拒审率突然涨到四成，平台新规下要怎么改？",
-     "url": "https://www.baijing.cn/question/639271",
-     "time": "12-09 14:59",
-     "ts": 1796799554,
-     "summary": "我们做西语短剧App，主投巴西和墨西哥，起量阶段，投放团队6人，月预算大概15万美元，素材主要在Meta和TikTok跑。最近一次平台规则更新后，带强冲突、扇耳光、撕扯这类开场镜头的素材拒审率从一成多涨到接近四成，巴西这边尤其明显，单条素材平均要改三版才能过，投放节奏全乱了。已经试过剪掉前3秒冲突镜头、加免责声明字幕，也换过温和版开头，但完播率掉了两成多，付费转化也跟着下滑。现在卡在合规和钩子之间找不到平衡，想问问做拉美短剧的同行的判断标准：这种题材的素材，到底是优先保过审还",
-     "source": "白鲸出海",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "c1e0ea0dbade",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c1e0ea0dbade",
-     "cluster_size": 1,
-     "sources": [
-      "白鲸出海"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "白鲸出海",
-       "title": "巴西短剧投放素材被拒审率突然涨到四成，平台新规下要怎么改？",
-       "url": "https://www.baijing.cn/question/639271"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       18
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "法拉利 CEO 维尼亚：当初首款纯电车型 Luce 发布，不应该选择浅蓝色",
-     "url": "https://www.ithome.com/1/039/159.htm",
-     "time": "12-09 14:59",
-     "ts": 1796799549,
-     "summary": "IT之家 12 月 9 日消息，当地时间 8 日，法拉利 CEO 贝内代托 · 维尼亚表示，法拉利首款电动汽车 Luce 发布时选择的蓝色是个错误。他在接受意大利《24 小时太阳报》采访时直言：“我们这次选错了。毫无疑问。”在他看来，更深的车身颜色会显得更加优雅，自己要考虑的不只是展台上的汽车，还有现场观众。他觉得这种配色在加州、中国或印度都行得通，并反问：“在我们这里，有多少人会穿成那样？”维尼亚坦言，Luce 发布后的几天并不好过，并认为公众需要时间才能接受这辆车。据IT",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "2bce9391f571",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2bce9391f571",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "法拉利 CEO 维尼亚：当初首款纯电车型 Luce 发布，不应该选择浅蓝色",
-       "url": "https://www.ithome.com/1/039/159.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       19
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "市盈率、市净率、市销率：同一只股票，为什么会出现三张不同的“价签”？",
-     "url": "https://www.tmtpost.com/8234157.html",
-     "time": "12-09 14:58",
-     "ts": 1796799506,
-     "summary": "三种估值方法的分歧并非简单的数据噪声，而是不同估值口径对企业不同经营与资产特征的反映，不能用简单平均替代行业和口径判断。",
-     "source": "钛媒体",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "b857866b2c0b",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b857866b2c0b",
-     "cluster_size": 1,
-     "sources": [
-      "钛媒体"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "钛媒体",
-       "title": "市盈率、市净率、市销率：同一只股票，为什么会出现三张不同的“价签”？",
-       "url": "https://www.tmtpost.com/8234157.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       20
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "上市公司TOP5济安评估（11月30日至12月6日）",
-     "url": "https://www.tmtpost.com/8234152.html",
-     "time": "12-09 14:58",
-     "ts": 1796799495,
-     "summary": "本周机构调研热度与上周比小幅回落，证券公司仍是调研绝对主力，电子、机械设备、电力设备、医药生物四大板块持续占据调研热度前列。调研数据不仅反映了资金关注方向，也折射出当前行业景气度的变化趋势。谁是本周最受机构青睐的公司？",
-     "source": "钛媒体",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "ead3f5678616",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ead3f5678616",
-     "cluster_size": 1,
-     "sources": [
-      "钛媒体"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "钛媒体",
-       "title": "上市公司TOP5济安评估（11月30日至12月6日）",
-       "url": "https://www.tmtpost.com/8234152.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       21
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "基金市场概况与资产配置观点（11.30—12.06）",
-     "url": "https://www.tmtpost.com/8234141.html",
-     "time": "12-09 14:57",
-     "ts": 1796799470,
-     "summary": "对于投资者而言，当前市场环境复杂，如何把握机会与风险？是否能在震荡中找到稳定收益的投资策略？",
-     "source": "钛媒体",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "3477b8e91baa",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:3477b8e91baa",
-     "cluster_size": 1,
-     "sources": [
-      "钛媒体"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "钛媒体",
-       "title": "基金市场概况与资产配置观点（11.30—12.06）",
-       "url": "https://www.tmtpost.com/8234141.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       22
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in just five hours after being prompted to analyze public telescope data (Anthropic)",
-     "url": "https://www.techmeme.com/261209/p6",
-     "time": "12-09 14:55",
-     "ts": 1796799302,
-     "summary": "Anthropic: A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in just five hours after being prompted to analyze public telescope data&nbsp; &mdash;&nbsp; Over the past three decades, astronomers have confirm",
-     "source": "Techmeme",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "f7cb0f24850a",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f7cb0f24850a",
-     "cluster_size": 1,
-     "sources": [
-      "Techmeme"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Techmeme",
-       "title": "A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in just five hours after being prompted to analyze public telescope data (Anthropic)",
-       "url": "https://www.techmeme.com/261209/p6"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       23
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "A US official says JPMorgan CEO Jamie Dimon is among executives set to attend a White House roundtable on AI and critical infrastructure security on Wednesday (Shikhar Gupta/CNBC)",
-     "url": "https://www.techmeme.com/261209/p5",
-     "time": "12-09 14:40",
-     "ts": 1796798401,
-     "summary": "Shikhar Gupta / CNBC: A US official says JPMorgan CEO Jamie Dimon is among executives set to attend a White House roundtable on AI and critical infrastructure security on Wednesday&nbsp; &mdash;&nbsp; JPMorgan Chase CEO Jamie Dimon and Gold",
-     "source": "Techmeme",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "9c4ac624a669",
-     "keywords_zh": [
-      "人工智能",
-      "黄金"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9c4ac624a669",
-     "cluster_size": 1,
-     "sources": [
-      "Techmeme"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Techmeme",
-       "title": "A US official says JPMorgan CEO Jamie Dimon is among executives set to attend a White House roundtable on AI and critical infrastructure security on Wednesday (Shikhar Gupta/CNBC)",
-       "url": "https://www.techmeme.com/261209/p5"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       24
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
       ],
       "agenda_layers": [
        "media"
@@ -16165,7 +17785,7 @@ window.DATA = {
      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
      "time": "12-09 14:28",
      "ts": 1796797727,
-     "summary": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html Comments URL: https://news.ycombinator.com/item?id=50819142 Points: 25 # Comments: 4",
+     "summary": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html Comments URL: https://news.ycombinator.com/item?id=50819142 Points: 71 # Comments: 13",
      "source": "Hacker News",
      "agenda_layer": "media",
      "language": "en",
@@ -16195,11 +17815,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       25
+       25,
+       41
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -16207,169 +17828,6 @@ window.DATA = {
       "source_count": 1,
       "languages": [
        "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "TikTok Shop 马来站短视频挂车转化率掉了一半，是内容问题还是履约时效拖累？",
-     "url": "https://www.baijing.cn/question/639270",
-     "time": "12-09 14:24",
-     "ts": 1796797499,
-     "summary": "TikTok Shop 马来站做家居收纳，团队 6 人，起量中，日单从 300 掉到 130 已经两周。短视频挂车点击率还有 4.2%，但下单转化从 2.8% 跌到 1.1%，同期客服收到大量“多久到”的追问。我们试过换钩子、加优惠券、把挂车视频从 15 秒拉到 25 秒，转化没回来。现在怀疑是详情页显示的时效问题：马来本地仓发货承诺 3-5 天，但实际揽收后到吉隆坡以外要 6-8 天，COD 回款周期也拖到 14 天以上，现金流压得不敢放量。想确认这个转化跌幅到底是内容端还",
-     "source": "白鲸出海",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "9df179de9a82",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9df179de9a82",
-     "cluster_size": 1,
-     "sources": [
-      "白鲸出海"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "白鲸出海",
-       "title": "TikTok Shop 马来站短视频挂车转化率掉了一半，是内容问题还是履约时效拖累？",
-       "url": "https://www.baijing.cn/question/639270"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       26
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "微软张祺：AI原生组织不是给流程提速，而是把Agent写进组织架构",
-     "url": "https://www.tmtpost.com/8234007.html",
-     "time": "12-09 14:09",
-     "ts": 1796796566,
-     "summary": "张祺：当每个人的能力都被放大后，如何把这些超级个体更好地聚拢在一起，让他们在组织层面互相碰撞、产生下一轮价值，这可能是未来管理者需要完成的最重要的功课。",
-     "source": "钛媒体",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "7b00aed0136b",
-     "keywords_zh": [
-      "微软",
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7b00aed0136b",
-     "cluster_size": 1,
-     "sources": [
-      "钛媒体"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "钛媒体",
-       "title": "微软张祺：AI原生组织不是给流程提速，而是把Agent写进组织架构",
-       "url": "https://www.tmtpost.com/8234007.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       27
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "日本独立站红人联盟佣金给到15%还是20%？3人团队排期撑不住",
-     "url": "https://www.baijing.cn/question/639269",
-     "time": "12-09 14:00",
-     "ts": 1796796054,
-     "summary": "我们做日本市场的家居独立站，刚起量阶段，月GMV大概300万日元，团队3个人，其中1个兼职负责红人和联盟。目前用Shopify加一个联盟插件在跑，日本本土红人佣金给10%，转化率只有0.8%左右，很多红人谈的时候直接问能不能到15%-20%。我们试过提高佣金到15%，但红人内容产出和上线节奏跟不上，一个月只能排4-5个红人，人手卡在内容审核和跟进上。现在纠结是继续加佣金换红人数量，还是先稳10%把现有红人做深。想请教有日本红人联盟经验的同行，在3人团队、月预算有限的情况下，佣",
-     "source": "白鲸出海",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "fdf9e190f7a2",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fdf9e190f7a2",
-     "cluster_size": 1,
-     "sources": [
-      "白鲸出海"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "白鲸出海",
-       "title": "日本独立站红人联盟佣金给到15%还是20%？3人团队排期撑不住",
-       "url": "https://www.baijing.cn/question/639269"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       28
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
       ],
       "agenda_layers": [
        "media"
@@ -16412,227 +17870,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       29
+       29,
+       42
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Walmart Promo Codes: 20% Off for December 2026",
-     "url": "https://www.wired.com/story/top-walmart-promo-codes",
-     "time": "12-09 14:00",
-     "ts": 1796796000,
-     "summary": "Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "9c10352b6089",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9c10352b6089",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Walmart Promo Codes: 20% Off for December 2026",
-       "url": "https://www.wired.com/story/top-walmart-promo-codes"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       30
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Udemy Coupon Codes: 20% Off December 2026",
-     "url": "https://www.wired.com/story/udemy-promo-code",
-     "time": "12-09 14:00",
-     "ts": 1796796000,
-     "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "3cdfb1555226",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:3cdfb1555226",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Udemy Coupon Codes: 20% Off December 2026",
-       "url": "https://www.wired.com/story/udemy-promo-code"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       31
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Instacart Promo Code: $15 Off | December 2026",
-     "url": "https://www.wired.com/story/instacart-promo/code",
-     "time": "12-09 14:00",
-     "ts": 1796796000,
-     "summary": "Find the best Instacart promo code for massive savings in December 2026.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "6b52d3b0955e",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:6b52d3b0955e",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Instacart Promo Code: $15 Off | December 2026",
-       "url": "https://www.wired.com/story/instacart-promo/code"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       32
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Expedia Coupons: 50% Off",
-     "url": "https://www.wired.com/story/expedia-coupon",
-     "time": "12-09 14:00",
-     "ts": 1796796000,
-     "summary": "Book your next getaway with Expedia and get up to 75% off your stay, with or without a promo code.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "b7a6d9958121",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b7a6d9958121",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Expedia Coupons: 50% Off",
-       "url": "https://www.wired.com/story/expedia-coupon"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       33
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -16682,11 +17925,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       34
+       34,
+       43
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -16702,52 +17946,53 @@ window.DATA = {
      }
     },
     {
-     "title": "印尼游戏版号下来后，本地支付回款周期普遍多久才正常？",
-     "url": "https://www.baijing.cn/question/639268",
-     "time": "12-09 13:39",
-     "ts": 1796794769,
-     "summary": "我们一款中度卡牌手游刚拿到印尼版号、准备在东南亚五国铺上线，团队12人，月投放预算约8万美元。现在卡在支付回款上：接入本地钱包和运营商计费后，D+7结算被渠道以“游戏类目风控复核”为由拖到D+21，现金流缺口约两周。已试过换两家聚合支付、加对账日报，仍有一笔约3万美元的款项卡在人工审核。想直接问：印尼游戏类目本地收单的正常回款周期区间是多少，超过多少天就该换通道？",
-     "source": "白鲸出海",
+     "title": "Walmart Promo Codes: 20% Off for December 2026",
+     "url": "https://www.wired.com/story/top-walmart-promo-codes",
+     "time": "12-09 14:00",
+     "ts": 1796796000,
+     "summary": "Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.",
+     "source": "WIRED",
      "agenda_layer": "media",
-     "language": "zh",
-     "id": "d4053c3ea9f6",
+     "language": "en",
+     "id": "9c10352b6089",
      "keywords_zh": [
       "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:d4053c3ea9f6",
+     "topic_id": "story:9c10352b6089",
      "cluster_size": 1,
      "sources": [
-      "白鲸出海"
+      "WIRED"
      ],
      "languages": [
-      "zh"
+      "en"
      ],
      "agenda_layers": [
       "media"
      ],
      "cluster_urls": [
       {
-       "source": "白鲸出海",
-       "title": "印尼游戏版号下来后，本地支付回款周期普遍多久才正常？",
-       "url": "https://www.baijing.cn/question/639268"
+       "source": "WIRED",
+       "title": "Walmart Promo Codes: 20% Off for December 2026",
+       "url": "https://www.wired.com/story/top-walmart-promo-codes"
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       35
+       30,
+       44
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
-       "zh"
+       "en"
       ],
       "agenda_layers": [
        "media"
@@ -16756,52 +18001,53 @@ window.DATA = {
      }
     },
     {
-     "title": "跳出模型竞赛，镁信健康走出医疗AI的另一条路",
-     "url": "https://www.tmtpost.com/8233856.html",
-     "time": "12-09 13:19",
-     "ts": 1796793543,
-     "summary": "喧嚣之下，医疗AI真正的壁垒，终究落脚于三重核心要件——独有的产业数据沉淀能力、对真实业务场景的深度扎根、可被验证的商业闭环。在这一维度上，一家中国企业正在尝试回答这些问题。",
-     "source": "钛媒体",
+     "title": "Udemy Coupon Codes: 20% Off December 2026",
+     "url": "https://www.wired.com/story/udemy-promo-code",
+     "time": "12-09 14:00",
+     "ts": 1796796000,
+     "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
+     "source": "WIRED",
      "agenda_layer": "media",
-     "language": "zh",
-     "id": "ae4f59a52bbc",
+     "language": "en",
+     "id": "3cdfb1555226",
      "keywords_zh": [
-      "人工智能"
+      "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:ae4f59a52bbc",
+     "topic_id": "story:3cdfb1555226",
      "cluster_size": 1,
      "sources": [
-      "钛媒体"
+      "WIRED"
      ],
      "languages": [
-      "zh"
+      "en"
      ],
      "agenda_layers": [
       "media"
      ],
      "cluster_urls": [
       {
-       "source": "钛媒体",
-       "title": "跳出模型竞赛，镁信健康走出医疗AI的另一条路",
-       "url": "https://www.tmtpost.com/8233856.html"
+       "source": "WIRED",
+       "title": "Udemy Coupon Codes: 20% Off December 2026",
+       "url": "https://www.wired.com/story/udemy-promo-code"
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       36
+       31,
+       45
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
-       "zh"
+       "en"
       ],
       "agenda_layers": [
        "media"
@@ -16814,7 +18060,7 @@ window.DATA = {
      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation",
      "time": "12-09 13:08",
      "ts": 1796792886,
-     "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 45 # Comments: 11",
+     "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 156 # Comments: 74",
      "source": "Hacker News",
      "agenda_layer": "media",
      "language": "en",
@@ -16844,11 +18090,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       37
+       37,
+       46
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -16864,65 +18111,11 @@ window.DATA = {
      }
     },
     {
-     "title": "光帆科技董红光：AI要走出屏幕，从理解需求走向主动行动｜2026 T-EDGE",
-     "url": "https://www.tmtpost.com/8233494.html",
-     "time": "12-09 13:04",
-     "ts": 1796792698,
-     "summary": "未来可能不再是一个AI设备通吃天下。",
-     "source": "钛媒体",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "9fa190444f17",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:9fa190444f17",
-     "cluster_size": 1,
-     "sources": [
-      "钛媒体"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "钛媒体",
-       "title": "光帆科技董红光：AI要走出屏幕，从理解需求走向主动行动｜2026 T-EDGE",
-       "url": "https://www.tmtpost.com/8233494.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       38
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
      "url": "https://daemonless.io",
      "time": "12-09 12:05",
      "ts": 1796789102,
-     "summary": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 34 # Comments: 2",
+     "summary": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 64 # Comments: 5",
      "source": "Hacker News",
      "agenda_layer": "media",
      "language": "en",
@@ -16952,11 +18145,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       39
+       39,
+       47
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -16976,7 +18170,7 @@ window.DATA = {
      "url": "https://essenceia.github.io/projects/expresso",
      "time": "12-09 11:59",
      "ts": 1796788794,
-     "summary": "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 22 # Comments: 0",
+     "summary": "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 76 # Comments: 7",
      "source": "Hacker News",
      "agenda_layer": "media",
      "language": "en",
@@ -17006,65 +18200,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       40
+       40,
+       48
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Anneal – Formal verification for Rust programs in Lean 4",
-     "url": "https://github.com/google/anneal",
-     "time": "12-09 11:30",
-     "ts": 1796787024,
-     "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 226 # Comments: 78",
-     "source": "Hacker News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "64d4a05a461d",
-     "keywords_zh": [
-      "谷歌"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:64d4a05a461d",
-     "cluster_size": 1,
-     "sources": [
-      "Hacker News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Hacker News",
-       "title": "Anneal – Formal verification for Rust programs in Lean 4",
-       "url": "https://github.com/google/anneal"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       41
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17114,11 +18255,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       42
+       10,
+       49
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17168,11 +18310,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       43
+       14,
+       50
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17224,18 +18367,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "decay",
       "points": [
-       63,
        64,
        71,
        69,
        21,
        2,
        3,
-       44
+       44,
+       51
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1793339758
      },
      "resonance": {
@@ -17286,11 +18429,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       45
+       15,
+       52
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17341,11 +18485,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       46
+       17,
+       53
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17395,11 +18540,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       47
+       47,
+       54
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17449,11 +18595,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       48
+       20,
+       55
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17503,11 +18650,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       49
+       49,
+       56
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17557,11 +18705,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       50
+       50,
+       57
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17613,11 +18762,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       51
+       51,
+       58
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17667,11 +18817,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       52
+       21,
+       59
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17721,11 +18872,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       53
+       22,
+       60
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17776,11 +18928,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       54
+       54,
+       61
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17830,11 +18983,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       55
+       55,
+       62
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17884,11 +19038,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       56
+       56,
+       63
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17938,11 +19093,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       57
+       57,
+       64
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -17993,11 +19149,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       58
+       58,
+       65
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -18047,119 +19204,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       59
+       59,
+       66
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-     "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability",
-     "time": "12-09 04:39",
-     "ts": 1796762377,
-     "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 159 # Comments: 47",
-     "source": "Hacker News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "bd6b9b604140",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:bd6b9b604140",
-     "cluster_size": 1,
-     "sources": [
-      "Hacker News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Hacker News",
-       "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       60
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
-     "time": "12-09 04:32",
-     "ts": 1796761933,
-     "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents t",
-     "source": "TechCrunch",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "2580aed38734",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2580aed38734",
-     "cluster_size": 1,
-     "sources": [
-      "TechCrunch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "TechCrunch",
-       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-       "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       61
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -18210,11 +19260,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       62
+       62,
+       67
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -18265,11 +19316,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       63
+       63,
+       68
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -18319,16 +19371,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       64
+       9,
+       69
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 2,
       "languages": [
        "en"
       ],
@@ -18373,11 +19426,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       65
+       65,
+       70
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -18428,11 +19482,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       66
+       66,
+       71
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -18483,11 +19538,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       67
+       67,
+       72
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -18500,61 +19556,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 1
-     }
-    },
-    {
-     "title": "Vampire Survivors is joining Netflix’s TV games lineup",
-     "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-     "time": "12-09 03:23",
-     "ts": 1796757826,
-     "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the",
-     "source": "The Verge",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "bbf2d5fb9377",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:bbf2d5fb9377",
-     "cluster_size": 1,
-     "sources": [
-      "The Verge"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "The Verge",
-       "title": "Vampire Survivors is joining Netflix’s TV games lineup",
-       "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       2,
-       68
-      ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
      }
     },
     {
@@ -18592,11 +19593,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       69
+       69,
+       73
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -18609,61 +19611,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 1
-     }
-    },
-    {
-     "title": "科学家发现一种隐藏生物钟与月球相关",
-     "url": "https://www.solidot.org/story",
-     "time": "12-08 22:57",
-     "ts": 1796741822,
-     "summary": "人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。研究团队分析了三个不同群体 12,597 个夜晚的睡眠数据。这三个群体分别为：美国华盛顿西雅图的 116 位居民，阿根廷 Toba/Qom 社区的 192 位原居民，加州圈养的铜色伶猴(Plecturocebus cupreus) 。数据显示，当月球引力达到峰值时（每 15 天一次），人类平均入睡时间会推迟约 20-30 分钟。西雅图居民身上的关联更为显著——当地的人造",
-     "source": "Solidot",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "2e70ed96363b",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2e70ed96363b",
-     "cluster_size": 1,
-     "sources": [
-      "Solidot"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Solidot",
-       "title": "科学家发现一种隐藏生物钟与月球相关",
-       "url": "https://www.solidot.org/story"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       47,
-       70
-      ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
      }
     },
     {
@@ -18705,9 +19652,10 @@ window.DATA = {
       "points": [
        55,
        60,
-       71
+       71,
+       74
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -18762,9 +19710,10 @@ window.DATA = {
        7,
        27,
        35,
-       72
+       38,
+       75
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -18820,125 +19769,10 @@ window.DATA = {
        10,
        28,
        36,
-       73
-      ],
-      "observations": 5,
-      "first_seen": 1796718522
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-     "url": "https://sspai.com/post/120065",
-     "time": "12-08 11:09",
-     "ts": 1796699387,
-     "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-     "source": "少数派",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "8178539edbd6",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:8178539edbd6",
-     "cluster_size": 1,
-     "sources": [
-      "少数派"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "少数派",
-       "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-       "url": "https://sspai.com/post/120065"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       12,
-       15,
-       32,
-       37,
-       74
-      ],
-      "observations": 5,
-      "first_seen": 1796718522
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-     "url": "https://sspai.com/post/120177",
-     "time": "12-08 08:15",
-     "ts": 1796688921,
-     "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
-     "source": "少数派",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "95f1dbb50bc1",
-     "keywords_zh": [
-      "苹果"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:95f1dbb50bc1",
-     "cluster_size": 1,
-     "sources": [
-      "少数派"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "少数派",
-       "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-       "url": "https://sspai.com/post/120177"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       20,
-       23,
-       34,
        39,
-       75
+       76
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -18988,16 +19822,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        36,
        68,
        70,
        73,
        22,
-       76
+       76,
+       77
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -19048,18 +19883,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       74,
        70,
        69,
        72,
        73,
        76,
        73,
-       77
+       77,
+       78
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -19110,18 +19945,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       75,
        72,
        70,
        73,
        74,
        77,
        74,
-       78
+       78,
+       79
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -19171,16 +20006,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       76,
        73,
        71,
        74,
        75,
        78,
        75,
-       79
+       79,
+       80
       ],
       "observations": 24,
       "first_seen": 1796247571
@@ -19194,68 +20029,6 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 20
-     }
-    },
-    {
-     "title": "AWS re:Invent, Structural Security, Ergo",
-     "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents",
-     "time": "12-02 19:00",
-     "ts": 1796209200,
-     "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-     "source": "Stratechery",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "1b554e5b943c",
-     "keywords_zh": [
-      "亚马逊",
-      "云计算"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:1b554e5b943c",
-     "cluster_size": 1,
-     "sources": [
-      "Stratechery"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Stratechery",
-       "title": "AWS re:Invent, Structural Security, Ergo",
-       "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       77,
-       74,
-       72,
-       75,
-       76,
-       79,
-       76,
-       80
-      ],
-      "observations": 23,
-      "first_seen": 1796288865
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
       "time_windows": 19
      }
     }
@@ -19268,22 +20041,76 @@ window.DATA = {
    "total": 7,
    "items": [
     {
-     "title": "YouTube’s likeness detection is coming to the mobile app, and anyone can use it",
-     "url": "https://www.androidauthority.com/youtube-expands-likeness-detection-mobile-all-users-3744338",
-     "time": "12-09 15:10",
-     "ts": 1796800253,
-     "summary": "YouTube is making it easier to find and remove AI deepfakes of your face.",
-     "source": "Android Authority",
+     "title": "Lava Bold N4 5G and Bold N4 Pro go official",
+     "url": "https://www.gsmarena.com/lava_bold_n4_5g_and_bold_n4_pro_go_official-news-75827.php",
+     "time": "12-09 19:19",
+     "ts": 1796815142,
+     "summary": "Lava has unveiled two new budget smartphones in India, the Bold N4 5G and a 4G variant of the Bold N4 Pro. The phones come with a Unisoc chipset and up to 7,000mAh batteries. The Lava Bold N4 5G features a 6.75-inch LCD display with an HD+ ",
+     "source": "GSMArena",
      "agenda_layer": "media",
      "language": "en",
-     "id": "49f64ad8a341",
+     "id": "5b4a66599b87",
      "keywords_zh": [
-      "人工智能"
+      "消费电子 / 数码"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:49f64ad8a341",
+     "topic_id": "story:5b4a66599b87",
+     "cluster_size": 1,
+     "sources": [
+      "GSMArena"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "GSMArena",
+       "title": "Lava Bold N4 5G and Bold N4 Pro go official",
+       "url": "https://www.gsmarena.com/lava_bold_n4_5g_and_bold_n4_pro_go_official-news-75827.php"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Vote for our Reader’s Choice Award for the best phone of 2026! (Final Round)",
+     "url": "https://www.androidauthority.com/best-phone-2026-readers-choice-voting-3742678",
+     "time": "12-09 19:00",
+     "ts": 1796814039,
+     "summary": "It's time for you to pick the best phone of the year!",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "85992dd06b30",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:85992dd06b30",
      "cluster_size": 1,
      "sources": [
       "Android Authority"
@@ -19297,23 +20124,567 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "Android Authority",
-       "title": "YouTube’s likeness detection is coming to the mobile app, and anyone can use it",
-       "url": "https://www.androidauthority.com/youtube-expands-likeness-detection-mobile-all-users-3744338"
+       "title": "Vote for our Reader’s Choice Award for the best phone of 2026! (Final Round)",
+       "url": "https://www.androidauthority.com/best-phone-2026-readers-choice-voting-3742678"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       1
+       2
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
        "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Google confirms Fitbit Edge and Air don’t support hourly movement reminders",
+     "url": "https://www.androidauthority.com/fitbit-edge-air-hourly-movement-reminders-3744507",
+     "time": "12-09 18:37",
+     "ts": 1796812673,
+     "summary": "Google is open to feedback but isn't committing to bringing the feature to either tracker.",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "00c5498f0b39",
+     "keywords_zh": [
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:00c5498f0b39",
+     "cluster_size": 1,
+     "sources": [
+      "Android Authority"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Android Authority",
+       "title": "Google confirms Fitbit Edge and Air don’t support hourly movement reminders",
+       "url": "https://www.androidauthority.com/fitbit-edge-air-hourly-movement-reminders-3744507"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "vivo V80 FE's India launch date announced",
+     "url": "https://www.gsmarena.com/vivo_v80_fe_india_launch_date-news-75825.php",
+     "time": "12-09 18:19",
+     "ts": 1796811542,
+     "summary": "The vivo V80 FE, unveiled last week, will launch in India on December 17 at 12 PM local time. The V80 FE will come in three colors in India - Canyon Red, Mist Green, and Space Black. While vivo hasn't revealed the memory options Indian cust",
+     "source": "GSMArena",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "2fe4d6f2c477",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "兆易创新"
+     ],
+     "relevance_score": 3,
+     "topic_id": "story:2fe4d6f2c477",
+     "cluster_size": 1,
+     "sources": [
+      "GSMArena"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "GSMArena",
+       "title": "vivo V80 FE's India launch date announced",
+       "url": "https://www.gsmarena.com/vivo_v80_fe_india_launch_date-news-75825.php"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The best gallery app isn’t on the Play Store. Here’s how to install it",
+     "url": "https://www.androidauthority.com/lavender-photos-android-app-how-to-install-3743905",
+     "time": "12-09 18:00",
+     "ts": 1796810438,
+     "summary": "Finally, a gallery app that's a jack of all trades.",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "6f3ddf9b3510",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6f3ddf9b3510",
+     "cluster_size": 1,
+     "sources": [
+      "Android Authority"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Android Authority",
+       "title": "The best gallery app isn’t on the Play Store. Here’s how to install it",
+       "url": "https://www.androidauthority.com/lavender-photos-android-app-how-to-install-3743905"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+     "url": "https://sspai.com/post/120244",
+     "time": "12-09 17:30",
+     "ts": 1796808600,
+     "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文",
+     "source": "少数派",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "1f0304a3d39a",
+     "keywords_zh": [
+      "苹果"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1f0304a3d39a",
+     "cluster_size": 1,
+     "sources": [
+      "少数派"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "少数派",
+       "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+       "url": "https://sspai.com/post/120244"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Motorola’s Pantone partnership is expanding to Lenovo laptops, tablets, and desktop PCs",
+     "url": "https://www.androidauthority.com/motorola-lenovo-pantone-partnership-3744451",
+     "time": "12-09 17:22",
+     "ts": 1796808126,
+     "summary": "Motorola's flair for color is spreading across Lenovo.",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "8aa3723ab0a3",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:8aa3723ab0a3",
+     "cluster_size": 1,
+     "sources": [
+      "Android Authority"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Android Authority",
+       "title": "Motorola’s Pantone partnership is expanding to Lenovo laptops, tablets, and desktop PCs",
+       "url": "https://www.androidauthority.com/motorola-lenovo-pantone-partnership-3744451"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Google Fi Super Network is still missing on some Pixels, but toggling international calling helps",
+     "url": "https://www.androidauthority.com/google-fi-super-network-rollout-toggle-workaround-3744409",
+     "time": "12-09 17:21",
+     "ts": 1796808082,
+     "summary": "Users on Pixel 9 and newer can force the dual-5G switching feature to appear by cycling non-US call settings.",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "672e103e360c",
+     "keywords_zh": [
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:672e103e360c",
+     "cluster_size": 1,
+     "sources": [
+      "Android Authority"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Android Authority",
+       "title": "Google Fi Super Network is still missing on some Pixels, but toggling international calling helps",
+       "url": "https://www.androidauthority.com/google-fi-super-network-rollout-toggle-workaround-3744409"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Spotify Audiobooks Plus gets over 10,000 titles that skip the 15-hour monthly listening cap",
+     "url": "https://www.androidauthority.com/spotify-audiobooks-unlimited-listening-catalog-3744413",
+     "time": "12-09 17:15",
+     "ts": 1796807757,
+     "summary": "You can finally listen to The Lord of the Rings without constantly buying extra listening hours.",
+     "source": "Android Authority",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "c746d820c694",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c746d820c694",
+     "cluster_size": 1,
+     "sources": [
+      "Android Authority"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Android Authority",
+       "title": "Spotify Audiobooks Plus gets over 10,000 titles that skip the 15-hour monthly listening cap",
+       "url": "https://www.androidauthority.com/spotify-audiobooks-unlimited-listening-catalog-3744413"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       9
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "OnePlus Turbo 7's battery capacity may be a record-breaker for the brand",
+     "url": "https://www.gsmarena.com/oneplus_turbo_7s_battery_capacity_may_be_a_recordbreaker_for_the_brand-news-75822.php",
+     "time": "12-09 16:51",
+     "ts": 1796806262,
+     "summary": "The OnePlus Turbo 6 launched in China back in January with a 9,000 mAh battery, and OnePlus has already confirmed that its successor series will arrive this month. Digital Chat Station took to Weibo to share a new detail about it, claiming ",
+     "source": "GSMArena",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "95dc2cab5d99",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:95dc2cab5d99",
+     "cluster_size": 1,
+     "sources": [
+      "GSMArena"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "GSMArena",
+       "title": "OnePlus Turbo 7's battery capacity may be a record-breaker for the brand",
+       "url": "https://www.gsmarena.com/oneplus_turbo_7s_battery_capacity_may_be_a_recordbreaker_for_the_brand-news-75822.php"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Motorola Signature 27 launched in India",
+     "url": "https://www.gsmarena.com/motorola_signature_27_india_price_sale_date-news-75824.php",
+     "time": "12-09 15:47",
+     "ts": 1796802422,
+     "summary": "The Motorola Signature 27, unveiled last month, debuted in India today. It comes in Pantone Coal Smoke and Pantone Capulet Olive colors with two memory options - 12GB/256GB and 12GB/512GB, priced at INR134,999 and INR149,999, respectively. ",
+     "source": "GSMArena",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "8bdf57d4d975",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "兆易创新"
+     ],
+     "relevance_score": 3,
+     "topic_id": "story:8bdf57d4d975",
+     "cluster_size": 1,
+     "sources": [
+      "GSMArena"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "GSMArena",
+       "title": "Motorola Signature 27 launched in India",
+       "url": "https://www.gsmarena.com/motorola_signature_27_india_price_sale_date-news-75824.php"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       11
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+     "url": "https://sspai.com/post/120224",
+     "time": "12-09 15:00",
+     "ts": 1796799600,
+     "summary": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...查看全文",
+     "source": "少数派",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "9663ab52d251",
+     "keywords_zh": [
+      "消费电子 / 数码"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9663ab52d251",
+     "cluster_size": 1,
+     "sources": [
+      "少数派"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "少数派",
+       "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+       "url": "https://sspai.com/post/120224"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       12
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
       ],
       "agenda_layers": [
        "media"
@@ -19356,173 +20727,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       13
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Google Nest Doorbells are going offline due to ‘extreme temperatures’ in mild weather",
-     "url": "https://www.androidauthority.com/google-nest-doorbell-extreme-temperature-offline-3744287",
-     "time": "12-09 14:24",
-     "ts": 1796797487,
-     "summary": "Even temperatures in the 60s are triggering warnings.",
-     "source": "Android Authority",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "d6a508c32832",
-     "keywords_zh": [
-      "谷歌"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:d6a508c32832",
-     "cluster_size": 1,
-     "sources": [
-      "Android Authority"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Android Authority",
-       "title": "Google Nest Doorbells are going offline due to ‘extreme temperatures’ in mild weather",
-       "url": "https://www.androidauthority.com/google-nest-doorbell-extreme-temperature-offline-3744287"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       3
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Lenovo’s wild rotating-screen laptop may be going from concept to store shelves",
-     "url": "https://www.androidauthority.com/lenovo-rotating-screen-laptop-production-3744301",
-     "time": "12-09 14:16",
-     "ts": 1796796998,
-     "summary": "Portrait mode could be great for reading and coding.",
-     "source": "Android Authority",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "5a71a73254ec",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:5a71a73254ec",
-     "cluster_size": 1,
-     "sources": [
-      "Android Authority"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Android Authority",
-       "title": "Lenovo’s wild rotating-screen laptop may be going from concept to store shelves",
-       "url": "https://www.androidauthority.com/lenovo-rotating-screen-laptop-production-3744301"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       4
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "A new Galaxy S26 variant is here, but only for the military",
-     "url": "https://www.androidauthority.com/samsung-galaxy-s26-defence-edition-3744288",
-     "time": "12-09 14:03",
-     "ts": 1796796225,
-     "summary": "This phone is based on the Galaxy S26 Enterprise Edition but packs a variety of tweaks for military usage.",
-     "source": "Android Authority",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "e4749b222de9",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e4749b222de9",
-     "cluster_size": 1,
-     "sources": [
-      "Android Authority"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Android Authority",
-       "title": "A new Galaxy S26 variant is here, but only for the military",
-       "url": "https://www.androidauthority.com/samsung-galaxy-s26-defence-edition-3744288"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       5
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -19572,11 +20782,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       6
+       6,
+       14
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -19584,178 +20795,6 @@ window.DATA = {
       "source_count": 1,
       "languages": [
        "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Here’s a good look at the Moto G Power 2027 and its updated camera island",
-     "url": "https://www.androidauthority.com/motorola-moto-g-power-2027-certification-3744277",
-     "time": "12-09 13:53",
-     "ts": 1796795611,
-     "summary": "Another battery powerhouse from Motorola is gearing up for launch.",
-     "source": "Android Authority",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "291dfe0ee33f",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:291dfe0ee33f",
-     "cluster_size": 1,
-     "sources": [
-      "Android Authority"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Android Authority",
-       "title": "Here’s a good look at the Moto G Power 2027 and its updated camera island",
-       "url": "https://www.androidauthority.com/motorola-moto-g-power-2027-certification-3744277"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       7
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Google Photos could soon handle your photo cleanup on a schedule",
-     "url": "https://www.androidauthority.com/google-photos-ask-photos-scheduled-tasks-3744280",
-     "time": "12-09 13:20",
-     "ts": 1796793618,
-     "summary": "If this works well, it could make Ask Photos seriously useful.",
-     "source": "Android Authority",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "5668c91e25be",
-     "keywords_zh": [
-      "谷歌"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:5668c91e25be",
-     "cluster_size": 1,
-     "sources": [
-      "Android Authority"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Android Authority",
-       "title": "Google Photos could soon handle your photo cleanup on a schedule",
-       "url": "https://www.androidauthority.com/google-photos-ask-photos-scheduled-tasks-3744280"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       8
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Google launches Nano Banana 3 with precise object editing and layered images",
-     "url": "https://www.gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php",
-     "time": "12-09 11:45",
-     "ts": 1796787902,
-     "summary": "Google last updated its Nano Banana image model back in October with Nano Banana 2.1, and the company has been bringing the AI image generator to more of its products throughout the year. Now Google introduced Nano Banana 3, which it calls ",
-     "source": "GSMArena",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "6d22e71db169",
-     "keywords_zh": [
-      "谷歌",
-      "人工智能",
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "topic:ec4a974d4c9d",
-     "cluster_size": 2,
-     "sources": [
-      "GSMArena",
-      "少数派"
-     ],
-     "languages": [
-      "en",
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "GSMArena",
-       "title": "Google launches Nano Banana 3 with precise object editing and layered images",
-       "url": "https://www.gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php"
-      },
-      {
-       "source": "少数派",
-       "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-       "url": "https://sspai.com/post/120249"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 2,
-      "languages": [
-       "en",
-       "zh"
       ],
       "agenda_layers": [
        "media"
@@ -19798,11 +20837,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       10
+       10,
+       15
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -19853,11 +20893,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       11
+       11,
+       16
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -19907,11 +20948,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       12
+       12,
+       17
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -19962,11 +21004,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       13
+       13,
+       18
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20016,11 +21059,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       14
+       14,
+       19
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20028,6 +21072,64 @@ window.DATA = {
       "source_count": 1,
       "languages": [
        "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+     "url": "https://sspai.com/post/120249",
+     "time": "12-09 08:30",
+     "ts": 1796776259,
+     "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。查看全文",
+     "source": "少数派",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "dfa3424b41bc",
+     "keywords_zh": [
+      "谷歌",
+      "人工智能",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:ec4a974d4c9d",
+     "cluster_size": 1,
+     "sources": [
+      "少数派"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "少数派",
+       "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+       "url": "https://sspai.com/post/120249"
+      }
+     ],
+     "trajectory": {
+      "label": "decay",
+      "points": [
+       9,
+       20
+      ],
+      "observations": 2,
+      "first_seen": 1796802627
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 2,
+      "languages": [
+       "en",
+       "zh"
       ],
       "agenda_layers": [
        "media"
@@ -20070,11 +21172,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       15
+       15,
+       21
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20124,11 +21227,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       16
+       16,
+       22
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20179,11 +21283,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       17
+       17,
+       23
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20234,65 +21339,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       18
+       18,
+       24
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Samsung is reportedly testing a bigger battery for the Galaxy S28 series",
-     "url": "https://www.gsmarena.com/samsung_is_reportedly_testing_a_bigger_battery_for_the_galaxy_s28-news-75819.php",
-     "time": "12-09 07:31",
-     "ts": 1796772662,
-     "summary": "Samsung has kept the batteries in its Galaxy S and Galaxy A phones at 5,000 mAh or less for years, with only a few Galaxy M models going past that. That changes next year, when the Galaxy S27 Ultra and the Galaxy S27 Pro are expected to arr",
-     "source": "GSMArena",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "69751a52a691",
-     "keywords_zh": [
-      "三星电子"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:69751a52a691",
-     "cluster_size": 1,
-     "sources": [
-      "GSMArena"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "GSMArena",
-       "title": "Samsung is reportedly testing a bigger battery for the Galaxy S28 series",
-       "url": "https://www.gsmarena.com/samsung_is_reportedly_testing_a_bigger_battery_for_the_galaxy_s28-news-75819.php"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       19
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20342,11 +21394,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       20
+       20,
+       25
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20396,11 +21449,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       21
+       21,
+       26
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20450,11 +21504,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       22
+       22,
+       27
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20504,11 +21559,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       23
+       23,
+       28
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20559,65 +21615,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       24
+       24,
+       29
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "WhatsApp introduces a new feature to warn users about scams",
-     "url": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php",
-     "time": "12-09 06:01",
-     "ts": 1796767262,
-     "summary": "WhatsApp has announced a new feature designed to warn users about potential scams involving messages from unknown contacts. The feature, called Scam Alert, is currently rolling out on iOS and Android in regions where English is widely spoke",
-     "source": "GSMArena",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "7e0fe9d68377",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7e0fe9d68377",
-     "cluster_size": 1,
-     "sources": [
-      "GSMArena"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "GSMArena",
-       "title": "WhatsApp introduces a new feature to warn users about scams",
-       "url": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       25
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20667,11 +21670,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       26
+       26,
+       30
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20721,65 +21725,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       27
+       27,
+       31
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Moto G Power 2027 emerges in listing",
-     "url": "https://www.gsmarena.com/moto_g_power_2027_emerges_in_listing_-news-75815.php",
-     "time": "12-09 04:31",
-     "ts": 1796761862,
-     "summary": "A new Motorola phone emerged in a certification listing online. The Motorola XT2715V, which is believed to be the upcoming Moto G Power 2027, appeared on UL Solutions’ SPOT database. That’s a third-party registry that verifies environmental",
-     "source": "GSMArena",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "873800423c94",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:873800423c94",
-     "cluster_size": 1,
-     "sources": [
-      "GSMArena"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "GSMArena",
-       "title": "Moto G Power 2027 emerges in listing",
-       "url": "https://www.gsmarena.com/moto_g_power_2027_emerges_in_listing_-news-75815.php"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       28
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20829,11 +21780,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       29
+       29,
+       32
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20883,11 +21835,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       30
+       30,
+       33
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20938,11 +21891,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       31
+       31,
+       34
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -20992,11 +21946,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       32
+       32,
+       35
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -21049,9 +22004,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        6,
-       33
+       33,
+       36
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -21104,9 +22060,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        10,
-       34
+       34,
+       37
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -21159,9 +22116,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        17,
-       35
+       35,
+       38
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -21214,9 +22172,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        18,
-       36
+       36,
+       39
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -21270,9 +22229,10 @@ window.DATA = {
       "points": [
        9,
        32,
-       37
+       37,
+       40
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -21327,9 +22287,10 @@ window.DATA = {
        7,
        27,
        35,
-       38
+       38,
+       41
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -21385,125 +22346,10 @@ window.DATA = {
        10,
        28,
        36,
-       39
-      ],
-      "observations": 5,
-      "first_seen": 1796718522
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-     "url": "https://sspai.com/post/120065",
-     "time": "12-08 11:09",
-     "ts": 1796699387,
-     "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-     "source": "少数派",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "8178539edbd6",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:8178539edbd6",
-     "cluster_size": 1,
-     "sources": [
-      "少数派"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "少数派",
-       "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-       "url": "https://sspai.com/post/120065"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       12,
-       15,
-       32,
-       37,
-       40
-      ],
-      "observations": 5,
-      "first_seen": 1796718522
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
-     }
-    },
-    {
-     "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-     "url": "https://sspai.com/post/120177",
-     "time": "12-08 08:15",
-     "ts": 1796688921,
-     "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
-     "source": "少数派",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "95f1dbb50bc1",
-     "keywords_zh": [
-      "苹果"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:95f1dbb50bc1",
-     "cluster_size": 1,
-     "sources": [
-      "少数派"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "少数派",
-       "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-       "url": "https://sspai.com/post/120177"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       20,
-       23,
-       34,
        39,
-       41
+       42
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -21527,37 +22373,42 @@ window.DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Why Boeing is struggling to keep 737 MAX production on track amid wing delays - report",
-     "url": "https://seekingalpha.com/news/4680626-why-boeing-is-struggling-to-keep-737-max-production-on-track-amid-wing-delays---report",
-     "time": "12-09 15:45",
-     "ts": 1796802317,
-     "summary": "",
-     "source": "Seeking Alpha",
+     "title": "【调研快报】恒盛能源接待投资者调研",
+     "url": "https://stock.eastmoney.com/news/11064,202612093951280097.html",
+     "time": "12-09 19:24",
+     "ts": 1796815456,
+     "summary": "恒盛能源12月10日公告称，12月9日接待投资者调研。接待人员包括公司总经理 余恒,独立董事 柴斌锋,财务总监 项红日,董事会秘书 金海。 公司就以下问题进行了回复：问题1:热电企业的成长取决于园区热负荷和管网覆盖。想请教一下,目前机组容量和供热能力是多少,园区主要客户的用汽量是什么变化,管网延伸和新用户接入的进度如何。 答:尊敬的投资者您好!公司母公司及全资子公司恒鑫电力位于龙游经济开发区,承担园区现阶段主要供热业务,近年来园区客户用气量稳中有增。其中,...点击查看PDF",
+     "source": "东方财富股票",
      "agenda_layer": "market",
-     "language": "en",
-     "id": "f42d58ad402e",
+     "language": "zh",
+     "id": "0bf79bcc0cd5",
      "keywords_zh": [
       "财经 / 宏观"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:f42d58ad402e",
-     "cluster_size": 1,
+     "topic_id": "story:0bf79bcc0cd5",
+     "cluster_size": 2,
      "sources": [
-      "Seeking Alpha"
+      "东方财富股票"
      ],
      "languages": [
-      "en"
+      "zh"
      ],
      "agenda_layers": [
       "market"
      ],
      "cluster_urls": [
       {
-       "source": "Seeking Alpha",
-       "title": "Why Boeing is struggling to keep 737 MAX production on track amid wing delays - report",
-       "url": "https://seekingalpha.com/news/4680626-why-boeing-is-struggling-to-keep-737-max-production-on-track-amid-wing-delays---report"
+       "source": "东方财富股票",
+       "title": "【调研快报】恒盛能源接待投资者调研",
+       "url": "https://stock.eastmoney.com/news/11064,202612093951280097.html"
+      },
+      {
+       "source": "东方财富股票",
+       "title": "【调研快报】文投控股接待投资者调研",
+       "url": "https://stock.eastmoney.com/news/11064,202612093951279433.html"
       }
      ],
      "trajectory": {
@@ -21566,13 +22417,13 @@ window.DATA = {
        1
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
-       "en"
+       "zh"
       ],
       "agenda_layers": [
        "market"
@@ -21581,22 +22432,22 @@ window.DATA = {
      }
     },
     {
-     "title": "全国铁路12月28日起实行新的列车运行图 同步实施动车组列车车次变更",
-     "url": "https://finance.eastmoney.com/news/1355,202612093951107786.html",
-     "time": "12-09 15:40",
-     "ts": 1796802034,
-     "summary": "12月28日零时起，全国铁路将实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系，列车将于调图当日同步变为新车次。调图后，全国铁路安排图定旅客列车12418列，均按照2026版《列车车次编排规定》确定新图车次编码。（文章来源：财联社）",
+     "title": "上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策",
+     "url": "https://finance.eastmoney.com/news/1345,202612093951280112.html",
+     "time": "12-09 19:24",
+     "ts": 1796815448,
+     "summary": "12月9日，上交所召开市场专家座谈会，与证券公司、基金公司、保险公司、外资机构及专家学者代表深入交流，就当前资本市场形势充分听取意见建议。 座谈中，与会专家认真学习领会中共中央政治局会议和国务院常务会议精神，结合工作实际交流理解认识，深刻感受到党中央、国务院对资本市场改革发展稳定工作的高度重视。11月27日，国务院常务会议明确指出“资本市场事关经济发展大局”，强调加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，传递出稳市场、稳预期、强信心的鲜明信号，市",
      "source": "东方财富股票",
      "agenda_layer": "market",
      "language": "zh",
-     "id": "3a28225e5ea5",
+     "id": "38ef33472d8b",
      "keywords_zh": [
       "财经 / 宏观"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:3a28225e5ea5",
+     "topic_id": "story:38ef33472d8b",
      "cluster_size": 1,
      "sources": [
       "东方财富股票"
@@ -21610,8 +22461,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "东方财富股票",
-       "title": "全国铁路12月28日起实行新的列车运行图 同步实施动车组列车车次变更",
-       "url": "https://finance.eastmoney.com/news/1355,202612093951107786.html"
+       "title": "上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策",
+       "url": "https://finance.eastmoney.com/news/1345,202612093951280112.html"
       }
      ],
      "trajectory": {
@@ -21620,7 +22471,7 @@ window.DATA = {
        2
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -21635,22 +22486,22 @@ window.DATA = {
      }
     },
     {
-     "title": "继峰股份：取得9000万元股票回购专项贷款承诺函",
-     "url": "https://finance.eastmoney.com/news/11215,202612093951107561.html",
-     "time": "12-09 15:40",
-     "ts": 1796802015,
-     "summary": "继峰股份(603997.SH)公告称，公司近日取得兴业银行宁波分行出具的《贷款承诺函》，贷款金额不超过9000万元，贷款期限36个月，贷款用途专项用于回购公司股票。此前公司董事会审议通过回购方案，拟回购资金总额不低于5000万元，不超过1亿元，回购期限为2026年12月4日至2027年3月3日。（文章来源：财联社）",
+     "title": "库克与特朗普政府正面交锋 美联储独立性悬而未决",
+     "url": "https://finance.eastmoney.com/news/1351,202612093951281014.html",
+     "time": "12-09 19:23",
+     "ts": 1796815427,
+     "summary": "美国总统特朗普试图终结美联储独立性的行动尚未结束。去年夏天，美国最高法院裁定，特朗普不能在没有正当理由的情况下解雇美联储理事库克，但同时为特朗普再次解雇她留下了空间，即通过举行听证会，判断是否存在解雇她的正当理由。听证会定于下周举行，但库克的律师表示，该听证会不会公平，因此库克不会出席。可以说，这场听证会的结果或许早已内定。但无论是对库克本人，还是对美国、乃至美联储而言，她出席听证会并为自己辩护都十分重要。库克的案件几乎肯定会再次提交最高法院审理，届时她的命运，以及美联储的独",
      "source": "东方财富股票",
      "agenda_layer": "market",
      "language": "zh",
-     "id": "955b81faee3c",
+     "id": "7dd767e739f8",
      "keywords_zh": [
-      "财经 / 宏观"
+      "美联储"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:955b81faee3c",
+     "topic_id": "story:7dd767e739f8",
      "cluster_size": 1,
      "sources": [
       "东方财富股票"
@@ -21664,8 +22515,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "东方财富股票",
-       "title": "继峰股份：取得9000万元股票回购专项贷款承诺函",
-       "url": "https://finance.eastmoney.com/news/11215,202612093951107561.html"
+       "title": "库克与特朗普政府正面交锋 美联储独立性悬而未决",
+       "url": "https://finance.eastmoney.com/news/1351,202612093951281014.html"
       }
      ],
      "trajectory": {
@@ -21674,7 +22525,7 @@ window.DATA = {
        3
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -21689,94 +22540,22 @@ window.DATA = {
      }
     },
     {
-     "title": "中信金属：截至11月10日最新股东户数5.86万户，较上期增加1.30%",
-     "url": "https://stock.eastmoney.com/news/11111,202612093951106745.html",
-     "time": "12-09 15:40",
-     "ts": 1796802005,
-     "summary": "中信金属最新披露数据显示，截至11月10日公司股东户数为5.86万户，较上期(2026年10月30日)增加753户，增幅为1.30%。户均持有流通股数量由上期的8.47万股下降至8.36万股，户均持股金额由上期的78.32万元增加至78.49万元。免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因",
+     "title": "海博思创部分募投项目延期",
+     "url": "https://finance.eastmoney.com/news/11134,202612093951280576.html",
+     "time": "12-09 19:22",
+     "ts": 1796815347,
+     "summary": "北京商报讯（记者王蔓蕾）12月9日晚间，海博思创（688411）披露公告称，公司将首次公开发行股票部分募集资金投资项目“储能系统集成设备生产项目”的预定达到可使用状态日期由2027年1月延期至2028年1月。 对于本次募投项目延期的原因，海博思创表示，在项目推进过程中，受前期实施方式由购置生产厂房调整为利用现有土地自建厂房、建设环节相应增多的影响，导致项目建设周期较原计划有所延长。公司结合“储能系统集成设备生产项目”实际进展情况，决定将该项目达到预定可使用状态日期延期至202",
      "source": "东方财富股票",
      "agenda_layer": "market",
      "language": "zh",
-     "id": "396e2c639cf0",
-     "keywords_zh": [
-      "人工智能",
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "topic:44c0bd6213c7",
-     "cluster_size": 3,
-     "sources": [
-      "东方财富股票"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富股票",
-       "title": "中信金属：截至11月10日最新股东户数5.86万户，较上期增加1.30%",
-       "url": "https://stock.eastmoney.com/news/11111,202612093951106745.html"
-      },
-      {
-       "source": "东方财富股票",
-       "title": "中信金属：截至11月20日最新股东户数5.81万户，较上期增加0.44%",
-       "url": "https://stock.eastmoney.com/news/11111,202612093951106629.html"
-      },
-      {
-       "source": "东方财富股票",
-       "title": "中信金属：截至11月30日最新股东户数5.83万户，较上期增加0.72%",
-       "url": "https://stock.eastmoney.com/news/11111,202612093951106527.html"
-      }
-     ],
-     "trajectory": {
-      "label": "surge",
-      "points": [
-       25,
-       14,
-       6,
-       6,
-       24,
-       42,
-       39,
-       4
-      ],
-      "observations": 24,
-      "first_seen": 1785806350
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 4,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 21
-     }
-    },
-    {
-     "title": "【调研快报】森林包装接待森林包装集团股份有限公司调研",
-     "url": "https://stock.eastmoney.com/news/11064,202612093951106476.html",
-     "time": "12-09 15:39",
-     "ts": 1796801949,
-     "summary": "森林包装12月9日公告称，12月9日接待森林包装集团股份有限公司调研。接待人员包括董事长、总经理 林启军,财务总监、董事会秘书 陈清贤,独立董事 方年锁。 公司就以下问题进行了回复：在本次说明会上,公司就投资者关系的问题给予了答复,并对相关问题进行了梳理,主要问题及答复如下: 问题1: 第三季度原材料废纸或纸浆的价格走势如何?对公司成本影响大不大? 回答:造纸的主要原材料废纸或纸浆,第三季度的采购价取于高位水平。第三季度的成品原纸的销售价也趋于上涨态势,有效补充部分原材料上.",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "15d74890b87a",
+     "id": "47d3319e15fe",
      "keywords_zh": [
       "财经 / 宏观"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:15d74890b87a",
+     "topic_id": "story:47d3319e15fe",
      "cluster_size": 1,
      "sources": [
       "东方财富股票"
@@ -21790,8 +22569,62 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "东方财富股票",
-       "title": "【调研快报】森林包装接待森林包装集团股份有限公司调研",
-       "url": "https://stock.eastmoney.com/news/11064,202612093951106476.html"
+       "title": "海博思创部分募投项目延期",
+       "url": "https://finance.eastmoney.com/news/11134,202612093951280576.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "*ST康乐拟转让昆明康乐约2.42%股权，抵偿7200万元债务",
+     "url": "https://finance.eastmoney.com/news/11215,202612093951280853.html",
+     "time": "12-09 19:21",
+     "ts": 1796815314,
+     "summary": "北京商报讯（记者王寅浩宋雨盈）12月9日，*ST康乐发布公告称，为推动公司债务的清偿，公司拟将持有的控股子公司康乐卫士（昆明）生物技术有限公司约2.22%的股权转让给控股股东天狼星控股集团有限公司，用于抵偿公司对天狼星集团6600万元的债务。同时，为推动公司控股子公司昆明康乐债务的清偿，公司拟将持有的控股子公司昆明康乐约0.2%的股权转让给星河生态环境工程有限公司，用于抵偿昆明康乐对星河生态600万元的债务。 *ST康乐在公告中表示，本次交易有利于推动相关债务的清偿与化解，减",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "7792f93cdd46",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7792f93cdd46",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "*ST康乐拟转让昆明康乐约2.42%股权，抵偿7200万元债务",
+       "url": "https://finance.eastmoney.com/news/11215,202612093951280853.html"
       }
      ],
      "trajectory": {
@@ -21800,7 +22633,7 @@ window.DATA = {
        5
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -21815,509 +22648,22 @@ window.DATA = {
      }
     },
     {
-     "title": "KKR, Blackstone target majority stake in TEPCO's non-nuclear businesses - report",
-     "url": "https://seekingalpha.com/news/4680621-kkr-blackstone-target-majority-stake-in-tepcos-non-nuclear-businesses",
-     "time": "12-09 15:37",
-     "ts": 1796801866,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "c5dea060caf8",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c5dea060caf8",
-     "cluster_size": 1,
-     "sources": [
-      "Seeking Alpha"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Seeking Alpha",
-       "title": "KKR, Blackstone target majority stake in TEPCO's non-nuclear businesses - report",
-       "url": "https://seekingalpha.com/news/4680621-kkr-blackstone-target-majority-stake-in-tepcos-non-nuclear-businesses"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       6
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "寻找消费可持续的增长答案｜2026美好生活论坛圆满收官",
-     "url": "http://www.eeo.com.cn/2026/1209/1119048.shtml",
-     "time": "12-09 15:37",
-     "ts": 1796801845,
-     "summary": "“消费向优 品质向上” 2026美好生活论坛圆满落幕，中国消费提质升级的探索仍在继续。",
-     "source": "经济观察网",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "bde2a674b2b4",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:bde2a674b2b4",
-     "cluster_size": 1,
-     "sources": [
-      "经济观察网"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "经济观察网",
-       "title": "寻找消费可持续的增长答案｜2026美好生活论坛圆满收官",
-       "url": "http://www.eeo.com.cn/2026/1209/1119048.shtml"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       7
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容",
-     "url": "https://finance.eastmoney.com/news/1345,202612093951097573.html",
-     "time": "12-09 15:25",
-     "ts": 1796801141,
-     "summary": "12月9日，外交部发言人毛宁主持例行记者会。在回答有关人工智能相关问题时，毛宁表示，我们坚决反对美国国会借《国防授权法案》夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符合任何一方的利益。（文章来源：央视新闻客户端）",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "e54964437d1f",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e54964437d1f",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容",
-       "url": "https://finance.eastmoney.com/news/1345,202612093951097573.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       8
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "欧盟本周将推出新贸易工具 外交部：保护主义无助于提升欧洲竞争力",
-     "url": "https://finance.eastmoney.com/news/1345,202612093951097285.html",
-     "time": "12-09 15:23",
-     "ts": 1796801000,
-     "summary": "12月9日，外交部发言人毛宁主持例行记者会。法新社记者提问，欧盟据称本周将推出新的贸易工具，很多人认为将会影响到中国对欧盟的出口，请问中方对此有何评论？ 毛宁表示，中欧经贸关系的本质是互利共赢，保护主义无助于提升欧洲的竞争力，只会损害企业和消费者的利益。我们希望欧方恪守市场开放承诺和公平竞争原则，避免继续出台限制性歧视性措施，为中欧经贸合作创造有利条件。中方将密切关注欧盟相关工具的推进动向，坚决维护自身的正当权益。（文章来源：澎湃新闻）",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "536026fdf832",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:536026fdf832",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "欧盟本周将推出新贸易工具 外交部：保护主义无助于提升欧洲竞争力",
-       "url": "https://finance.eastmoney.com/news/1345,202612093951097285.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界 对此严重关切",
-     "url": "https://finance.eastmoney.com/news/1345,202612093951096019.html",
-     "time": "12-09 15:22",
-     "ts": 1796800933,
-     "summary": "12月9日，外交部发言人毛宁主持例行记者会。彭博社记者提问，《华盛顿邮报》报道称美国中央情报局（CIA）目前正为多家美国领先人工智能企业提供协助，旨在帮助它们在人工智能领域保持对中国的领先优势。中方对此有何评论？ “中方注意到有关报道，对此表示严重关切。”毛宁表示，人工智能关乎人类共同福祉，各方应当携手推动人工智能开放普惠发展，而非不择手段，谋求绝对优势和技术垄断。 毛宁指出，美方情报机构混淆安全与竞争的边界，窃取别国商业机密是对市场经济和公平竞争的破坏，扰乱全球经贸秩序，中",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "ee74c0e3374b",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ee74c0e3374b",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界 对此严重关切",
-       "url": "https://finance.eastmoney.com/news/1345,202612093951096019.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       10
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Germany’s trade surplus misses expectations as exports decline",
-     "url": "https://seekingalpha.com/news/4680622-germanys-trade-surplus-misses-expectations-as-exports-decline",
-     "time": "12-09 15:19",
-     "ts": 1796800778,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "f33a327baf77",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f33a327baf77",
-     "cluster_size": 1,
-     "sources": [
-      "Seeking Alpha"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Seeking Alpha",
-       "title": "Germany’s trade surplus misses expectations as exports decline",
-       "url": "https://seekingalpha.com/news/4680622-germanys-trade-surplus-misses-expectations-as-exports-decline"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       11
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Mama's Creations expects a material Q4 gross margin improvement after $4.7M Q3 gross profit shortfall",
-     "url": "https://seekingalpha.com/news/4680623-mamas-creations-expects-a-material-q4-gross-margin-improvement-after-4_7m-q3-gross-profit",
-     "time": "12-09 15:16",
-     "ts": 1796800587,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "4e08843568a2",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4e08843568a2",
-     "cluster_size": 1,
-     "sources": [
-      "Seeking Alpha"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Seeking Alpha",
-       "title": "Mama's Creations expects a material Q4 gross margin improvement after $4.7M Q3 gross profit shortfall",
-       "url": "https://seekingalpha.com/news/4680623-mamas-creations-expects-a-material-q4-gross-margin-improvement-after-4_7m-q3-gross-profit"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       12
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "独居无子女老人的晚年，谁来替他做决定、付账单？",
-     "url": "http://www.eeo.com.cn/2026/1209/1118988.shtml",
-     "time": "12-09 15:15",
-     "ts": 1796800509,
-     "summary": "未婚无子女、独自养老的人，在国内并不少见。他们没有子女可以托付，晚年的医疗决策、照护支付、应急救治和财产安全，都需要提前另作安排。",
-     "source": "经济观察网",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "dc74f06fca76",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:dc74f06fca76",
-     "cluster_size": 1,
-     "sources": [
-      "经济观察网"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "经济观察网",
-       "title": "独居无子女老人的晚年，谁来替他做决定、付账单？",
-       "url": "http://www.eeo.com.cn/2026/1209/1118988.shtml"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       13
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "【风口研报】海外巨头密集发声!多股直线涨停  后量子密码产业或进入加速验证窗口期",
-     "url": "https://stock.eastmoney.com/news/1405,202612093951094386.html",
-     "time": "12-09 15:15",
-     "ts": 1796800500,
-     "summary": "A股三大指数今日集体收跌，截止收盘，沪指跌0.12%，收报3635.07点；深证成指跌0.94%，收报10667.45点；创业板指跌1.35%，收报2304.29点。沪深京三市成交额仅有1.43万亿，较昨日缩量1374亿。行业板块多数收跌，旅游及景区、酒店餐饮板块涨幅居前，一般零售、元件、互联网电商、食品饮料、玻璃玻纤、农林牧渔板块跌幅居前。个股方面，上涨股票数量超过1000只，逾50只股票涨停。 12月9日午后，量子科技概念拉升。东信和平、浙江东方、中国长城等多股直线涨停，",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "adc45a7cda6e",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:adc45a7cda6e",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "【风口研报】海外巨头密集发声!多股直线涨停  后量子密码产业或进入加速验证窗口期",
-       "url": "https://stock.eastmoney.com/news/1405,202612093951094386.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       14
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "中国变压器全球爆单！伯恩斯坦坚定看好电网设备需求",
-     "url": "https://wallstreetcn.com/articles/3787683",
-     "time": "12-09 15:02",
-     "ts": 1796799746,
-     "summary": "12月9日，A股电网设备板块震荡反弹，积成电子垂直涨停，报6.46元，封单量13万手。 积成电子涨停带动板块情绪回暖，新能泰山、森源电气涨停后开板，新亚电缆、安靠智电、金盘科技、新特电气等跟涨。市场情绪的直接催化来自央视财经的报道：全球AI算力需求爆发、数据中心建设提速，变压器这一传统电力设备重新成为紧缺品。 据央视财经报道，今年前十个月我国变压器出口总值642亿元，同比增长23%。中国电力企业联合会秘书长郝英杰表示，我国已构建起垂直整合、高效协同的变压器产业集群，产能约占全",
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "url": "https://wallstreetcn.com/articles/3782813",
+     "time": "12-09 19:17",
+     "ts": 1796815039,
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
      "source": "华尔街见闻",
      "agenda_layer": "market",
      "language": "zh",
-     "id": "f87f38a55b6b",
+     "id": "db5e2940a8ad",
      "keywords_zh": [
-      "人工智能",
-      "数据中心"
+      "财经 / 宏观"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:f87f38a55b6b",
+     "topic_id": "story:db5e2940a8ad",
      "cluster_size": 1,
      "sources": [
       "华尔街见闻"
@@ -22331,243 +22677,196 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "华尔街见闻",
-       "title": "中国变压器全球爆单！伯恩斯坦坚定看好电网设备需求",
-       "url": "https://wallstreetcn.com/articles/3787683"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       15
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "A股三大指数收跌 成交额不足1.5万亿 量子科技概念逆市走强",
-     "url": "https://finance.eastmoney.com/news/1345,202612093951082436.html",
-     "time": "12-09 15:00",
-     "ts": 1796799631,
-     "summary": "A股三大指数今日集体收跌，截止收盘，沪指跌0.12%，收报3635.07点；深证成指跌0.94%，收报10667.45点；创业板指跌1.35%，收报2304.29点。沪深京三市成交额仅有1.43万亿，较昨日缩量1374亿。 行业板块多数收跌，旅游及景区、酒店餐饮板块涨幅居前，一般零售、元件、互联网电商、食品饮料、玻璃玻纤、农林牧渔板块跌幅居前。 个股方面，上涨股票数量超过1000只，逾50只股票涨停。量子科技概念股走强，浙江东方、中国长城、电科网安、大豪科技、吉大正元、神州信",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "66c1ff9610e9",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:66c1ff9610e9",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "A股三大指数收跌 成交额不足1.5万亿 量子科技概念逆市走强",
-       "url": "https://finance.eastmoney.com/news/1345,202612093951082436.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       16
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "JPMorgan Chase declares $1.65 dividend",
-     "url": "https://seekingalpha.com/news/4680619-jpmorgan-chase-declares-165-dividend",
-     "time": "12-09 14:58",
-     "ts": 1796799487,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "316c2063f4fd",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:316c2063f4fd",
-     "cluster_size": 1,
-     "sources": [
-      "Seeking Alpha"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Seeking Alpha",
-       "title": "JPMorgan Chase declares $1.65 dividend",
-       "url": "https://seekingalpha.com/news/4680619-jpmorgan-chase-declares-165-dividend"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       17
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Veru outlines Q1 2027 PLATEAU interim readout as it plans Phase II sabizabulin trial following FDA meeting",
-     "url": "https://seekingalpha.com/news/4680618-veru-outlines-q1-2027-plateau-interim-readout-as-it-plans-phase-ii-sabizabulin-trial",
-     "time": "12-09 14:56",
-     "ts": 1796799390,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "b0cbeeb264a4",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "创新药沪港深ETF天弘"
-     ],
-     "relevance_score": 4,
-     "topic_id": "story:b0cbeeb264a4",
-     "cluster_size": 1,
-     "sources": [
-      "Seeking Alpha"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Seeking Alpha",
-       "title": "Veru outlines Q1 2027 PLATEAU interim readout as it plans Phase II sabizabulin trial following FDA meeting",
-       "url": "https://seekingalpha.com/news/4680618-veru-outlines-q1-2027-plateau-interim-readout-as-it-plans-phase-ii-sabizabulin-trial"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       18
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "美联储2026“最后一舞”：今晚这几大看点比加息更重要！",
-     "url": "https://futures.eastmoney.com/news/1765,202612093951080187.html",
-     "time": "12-09 14:54",
-     "ts": 1796799281,
-     "summary": "北京时间周四凌晨3点，美联储即将公布2026年的最后一份利率决议。目前市场普遍预期，美联储料将在这个年度收官议息会议上宣布加息25个基点，而与此同时，许多业内人士的目光已早早地投向了2027年…… 不少华尔街人士表示，鉴于今晚美联储加息本身的悬念不大，而美联储主席沃什也向来倾向于和投资者打“哑谜”，市场届时的核心焦点很可能将落在美联储的利率“点阵图”上——即美联储每季度发布、直观反映各位官员对经济及利率前景预期的图表。尽管这些预测时常调整，但点阵图有望能让投资者窥见更多美联储",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "addf46d62f97",
-     "keywords_zh": [
-      "美联储",
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "topic:9a6c39a882d4",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "美联储2026“最后一舞”：今晚这几大看点比加息更重要！",
-       "url": "https://futures.eastmoney.com/news/1765,202612093951080187.html"
+       "title": "2027见闻历，财经人的桌面必备“神历”",
+       "url": "https://wallstreetcn.com/articles/3782813"
       }
      ],
      "trajectory": {
       "label": "rebound",
       "points": [
-       18,
-       42,
-       12,
-       11,
-       14,
-       29,
-       28,
-       19
+       20,
+       26,
+       32,
+       21,
+       34,
+       19,
+       32,
+       6
       ],
-      "observations": 10,
-      "first_seen": 1795868863
+      "observations": 24,
+      "first_seen": 1794711478
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 22
+     }
+    },
+    {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123",
+     "time": "12-09 19:15",
+     "ts": 1796814900,
+     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "6fa76f09689e",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6fa76f09689e",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+       "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123"
+      }
+     ],
+     "trajectory": {
+      "label": "surge",
+      "points": [
+       26,
+       7
+      ],
+      "observations": 2,
+      "first_seen": 1796758537
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 2
+     }
+    },
+    {
+     "title": "Apple challenges $2B EU antitrust fine over App Store rules",
+     "url": "https://seekingalpha.com/news/4680682-apple-challenges-2b-eu-antitrust-fine-over-app-store-rules",
+     "time": "12-09 19:13",
+     "ts": 1796814817,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "1fe4f1a1b509",
+     "keywords_zh": [
+      "苹果"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1fe4f1a1b509",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "Apple challenges $2B EU antitrust fine over App Store rules",
+       "url": "https://seekingalpha.com/news/4680682-apple-challenges-2b-eu-antitrust-fine-over-app-store-rules"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "中东这只人形机器人ETF新品 优必选、小鹏均进前十 中国上市公司权重32%仅次于美国",
+     "url": "https://stock.eastmoney.com/news/11134,202612093951276876.html",
+     "time": "12-09 19:12",
+     "ts": 1796814758,
+     "summary": "继人工智能、量子计算等科技主题之后，中东资管机构的ETF布局又延伸至人形机器人领域，中国企业在相关产品的跟踪指数中权重超过四分之一。 12月8日，阿布扎比证券交易所正式挂牌海湾地区首只人形机器人ETF，该产品由阿布扎比资产管理机构Lunate推出，交易代码为ROBOTS，年总费用率为0.49%。 据财联社记者查询指数编制机构VettaFi官网，该ETF跟踪指数共有41只成份股，其中，中国企业合计权重达27.02%（含中国台湾地区的5.21%），仅次于美国的31.78%。截至1",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "304d868c684c",
+     "keywords_zh": [
+      "人工智能",
+      "机器人",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:36c7b155046b",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "中东这只人形机器人ETF新品 优必选、小鹏均进前十 中国上市公司权重32%仅次于美国",
+       "url": "https://stock.eastmoney.com/news/11134,202612093951276876.html"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       10,
+       28,
+       29,
+       23,
+       31,
+       10,
+       13,
+       9
+      ],
+      "observations": 19,
+      "first_seen": 1791216446
      },
      "resonance": {
       "confirmed": false,
@@ -22578,26 +22877,516 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 8
+      "time_windows": 18
      }
     },
     {
-     "title": "字节阿里前后脚调整组织架构",
-     "url": "http://www.eeo.com.cn/2026/1209/1118924.shtml",
-     "time": "12-09 14:45",
-     "ts": 1796798700,
-     "summary": "两家互联网大厂组织架构调整，都是为了适应AI时代。",
-     "source": "经济观察网",
+     "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+     "url": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e",
+     "time": "12-09 19:08",
+     "ts": 1796814480,
+     "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
+     "source": "MarketWatch",
      "agenda_layer": "market",
-     "language": "zh",
-     "id": "9c8c34ddbc03",
+     "language": "en",
+     "id": "ea0e6105f507",
      "keywords_zh": [
+      "微软",
       "人工智能"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:9c8c34ddbc03",
+     "topic_id": "story:ea0e6105f507",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+       "url": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "变压器出海“量稳价升” 5只概念股获融资净买入",
+     "url": "https://finance.eastmoney.com/news/1345,202612093951268676.html",
+     "time": "12-09 19:07",
+     "ts": 1796814451,
+     "summary": "12月9日，A股市场主要股指震荡走弱，沪指收跌0.12%，深证成指跌0.94%，创业板指跌1.35%，科创50指数上涨1.09%。 从板块来看，网络安全、油服工程、金融科技涨幅居前，量子科技概念连续多日上涨，乳业、电路板、教育板块跌幅居前。 *ST启环上演“地天板” 12月9日，连续跌停多日的*ST启环（000826）盘中直线拉升，接近11时封死涨停板，截至收盘，仍有超20万手买单封板，盘中出现罕见“地天板”走势。 盘后数据显示，12月9日参与*ST启环交易的主要为营业部席位",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "2d6ae76c55f2",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2d6ae76c55f2",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "变压器出海“量稳价升” 5只概念股获融资净买入",
+       "url": "https://finance.eastmoney.com/news/1345,202612093951268676.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       11
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+     "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+     "time": "12-09 19:06",
+     "ts": 1796814409,
+     "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+     "source": "CNBC",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "2713b077d5ff",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2713b077d5ff",
+     "cluster_size": 1,
+     "sources": [
+      "CNBC"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CNBC",
+       "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+       "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       12
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Boeing prepares to issue 2,500 layoff notices as 737 production bottlenecks persist - report",
+     "url": "https://seekingalpha.com/news/4680680-boeing-prepares-to-issue-2500-layoff-notices-as-737-production-bottlenecks-persist---report",
+     "time": "12-09 19:06",
+     "ts": 1796814366,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "9978c8930c3a",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9978c8930c3a",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "Boeing prepares to issue 2,500 layoff notices as 737 production bottlenecks persist - report",
+       "url": "https://seekingalpha.com/news/4680680-boeing-prepares-to-issue-2500-layoff-notices-as-737-production-bottlenecks-persist---report"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "中小银行年末密集下调存款利率！这些机构却上调 什么原因？",
+     "url": "https://stock.eastmoney.com/news/11219,202612093951269019.html",
+     "time": "12-09 19:03",
+     "ts": 1796814180,
+     "summary": "近日，多家地方中小银行密集下调存款挂牌利率，范围覆盖短、中、长期多个期限，部分银行五年期定存利率甚至已低于国有大行水平。 但在利率下行的大趋势下，亦有部分银行选择逆势上调，银行业存款利率的差异化调整格局进一步凸显。 证券时报记者注意到，江苏、辽宁等多地中小银行近期宣布，调整存款利率。 其中，江苏银行在北京地区下调部分存款利率，三年期整存整取利率由最高1.75%调整至最高1.6%，起存金额从5万元降至1万元；五年期整存整取利率由最高1.6%调整至最高1.5%。 辽宁振兴银行也自",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "cc809905172b",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:cc809905172b",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "中小银行年末密集下调存款利率！这些机构却上调 什么原因？",
+       "url": "https://stock.eastmoney.com/news/11219,202612093951269019.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       14
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "深圳证监局联合多部门推动辖区上市公司稳市值稳预期",
+     "url": "https://finance.eastmoney.com/news/1345,202612093951259742.html",
+     "time": "12-09 19:01",
+     "ts": 1796814119,
+     "summary": "近日，深圳证监局联合深圳市委金融办、人民银行深圳市分行、深圳金融监管局组织辖区上市公司座谈，传达证监会关于稳市场稳预期相关工作部署，引导上市公司用好用足股票回购增持再贷款等各项政策工具开展回购增持，鼓励上市公司结合三季报经营业绩等情况充分展示良好发展态势，稳定市场预期、提振投资者信心。辖区40家重点上市公司及多家头部银行、证券公司代表参加。2026年前三季度，辖区432家上市公司营业收入及净利润分别同比增长12.61%、8.67%，两项核心指标增速均优于全国平均水平，创近五年",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "5f84cc6aafb8",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5f84cc6aafb8",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "深圳证监局联合多部门推动辖区上市公司稳市值稳预期",
+       "url": "https://finance.eastmoney.com/news/1345,202612093951259742.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       15
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+     "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323",
+     "time": "12-09 19:00",
+     "ts": 1796814000,
+     "summary": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "377564608553",
+     "keywords_zh": [
+      "英伟达"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:377564608553",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+       "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       16
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Enerflex gets TSX approval for normal course issuer bid to repurchase up to 12.16M shares",
+     "url": "https://seekingalpha.com/news/4680679-enerflex-gets-tsx-approval-for-normal-course-issuer-bid-to-repurchase-up-to-1216m-shares",
+     "time": "12-09 18:58",
+     "ts": 1796813910,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "b50a39225555",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:b50a39225555",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "Enerflex gets TSX approval for normal course issuer bid to repurchase up to 12.16M shares",
+       "url": "https://seekingalpha.com/news/4680679-enerflex-gets-tsx-approval-for-normal-course-issuer-bid-to-repurchase-up-to-1216m-shares"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       17
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "全球股市谁最“火热”？A股不输华尔街",
+     "url": "https://finance.eastmoney.com/news/11137,202612093951259632.html",
+     "time": "12-09 18:57",
+     "ts": 1796813872,
+     "summary": "临近年末，回顾今年全球股市的表现，除了涨跌幅，交易活跃度也是一个值得关注的维度。从今年前10个月的数据来看，无论是日均成交额，还是换手率，沪深交易所均跻身前列。 根据东方财富Choice、世界交易所联合会（WFE）及伦敦证券交易所（LSE）相关数据统计和测算，2026年1—10月，在纳入统计的15家主要交易所中，仅有四家交易所的股票日均成交额超过千亿美元，沪深交易所占据两席。 纳斯达克、纽交所分别以2481亿美元、2051亿美元位居第一、第二；深交所、上交所紧随其后，日均成交",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "2440311bc9ff",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "国投白银LOF",
+      "黄金ETF华安"
+     ],
+     "relevance_score": 3,
+     "topic_id": "story:2440311bc9ff",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "全球股市谁最“火热”？A股不输华尔街",
+       "url": "https://finance.eastmoney.com/news/11137,202612093951259632.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       18
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "加速裁员！大众设立“冲刺奖励”，最高5万欧元",
+     "url": "http://www.eeo.com.cn/2026/1209/1119384.shtml",
+     "time": "12-09 18:52",
+     "ts": 1796813579,
+     "summary": "本文来源：时代财经 12月9日，大众集团在官网披露信息显示，大众股份公司已经开始为非生产部门的员工提供自愿解雇协议，并在限定时间内新增冲刺奖励，试图以此降低人力成本，加快兑现《大众汽车未来协议》中的裁员安排。上述冲刺奖励即，任何决定在2027年2月28日前签订终止协议的人，将获得最高5万欧元的毛额补助；若在该时间后作出决定，奖金将缩水，最高2.5万欧元。该项目（包括冲刺奖励）将于2027年6月30日结...",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "60931cb3c85e",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:60931cb3c85e",
      "cluster_size": 1,
      "sources": [
       "经济观察网"
@@ -22611,8 +23400,62 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "经济观察网",
-       "title": "字节阿里前后脚调整组织架构",
-       "url": "http://www.eeo.com.cn/2026/1209/1118924.shtml"
+       "title": "加速裁员！大众设立“冲刺奖励”，最高5万欧元",
+       "url": "http://www.eeo.com.cn/2026/1209/1119384.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       19
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "国投电子：关于召开2026年第三季度业绩说明会的预告公告",
+     "url": "http://www.eeo.com.cn/2026/1209/1119383.shtml",
+     "time": "12-09 18:52",
+     "ts": 1796813543,
+     "summary": "证券日报网讯12月9日，国投电子发布公告称，公司计划于2026年12月17日15:00-16:00举行2026年第三季度业绩说明会。（编辑 任世碧）",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "53a2f4aa4c31",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:53a2f4aa4c31",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "国投电子：关于召开2026年第三季度业绩说明会的预告公告",
+       "url": "http://www.eeo.com.cn/2026/1209/1119383.shtml"
       }
      ],
      "trajectory": {
@@ -22621,7 +23464,7 @@ window.DATA = {
        20
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -22636,353 +23479,22 @@ window.DATA = {
      }
     },
     {
-     "title": "韩国芯片出口额暴增，背后全靠涨价！",
-     "url": "https://wallstreetcn.com/articles/3787682",
-     "time": "12-09 14:36",
-     "ts": 1796798171,
-     "summary": "韩国出口在2026年11月登上历史高峰，但支撑这一繁荣的，几乎全是价格而非产量。 韩国贸易通商资源部数据显示，11月出口总额同比增长100.2%，达到1216亿美元的历史纪录，半导体出口额同比大增264.9%，至629.8亿美元，占全国出口的51.8%——这是单一品类首次突破总额的一半，而一年前这一比例仅为28%。高盛韩国科技团队追踪显示，存储芯片出口额同比增长346%，连续十个月维持200%以上增速，连续三个月超过300%。 芯片出口的爆炸式增长已对韩国宏观经济产生直接影响",
-     "source": "华尔街见闻",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "28e4649981bc",
-     "keywords_zh": [
-      "存储芯片",
-      "涨价"
-     ],
-     "event_type": "涨价",
-     "related_assets": [
-      "国投白银LOF",
-      "黄金ETF华安"
-     ],
-     "relevance_score": 5,
-     "topic_id": "topic:b784d68a6000",
-     "cluster_size": 1,
-     "sources": [
-      "华尔街见闻"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "华尔街见闻",
-       "title": "韩国芯片出口额暴增，背后全靠涨价！",
-       "url": "https://wallstreetcn.com/articles/3787682"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       21
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "今夜美联储加息已成定局，1月加息“五五开”：周四的CPI将无比关键！",
-     "url": "https://wallstreetcn.com/articles/3787677",
-     "time": "12-09 14:35",
-     "ts": 1796798119,
-     "summary": "美联储将于北京时间周四凌晨2点公布利率决议，加息25个基点至4.00%-4.25%几乎没有悬念。路透调查的93位经济学家全部预期加息25个基点，货币市场对加息50个基点的定价仅约5%。真正的不确定性在于2027年的点阵图、投票分歧，以及1月27日会议是否再度加息——目前市场定价约17个基点，接近“五五开”。 相比决议本身，华尔街更关注18.5小时后公布的11月CPI。多数策略师认为，这份通胀数据的重要性高于美联储决议。而在周五，纽约联储预计将重启短期国债购买，市场对月度购债规",
-     "source": "华尔街见闻",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "efc87323118e",
-     "keywords_zh": [
-      "美联储"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:efc87323118e",
-     "cluster_size": 1,
-     "sources": [
-      "华尔街见闻"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "华尔街见闻",
-       "title": "今夜美联储加息已成定局，1月加息“五五开”：周四的CPI将无比关键！",
-       "url": "https://wallstreetcn.com/articles/3787677"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       22
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "特朗普AI工作组紧急开会，应对网络安全危机",
-     "url": "https://wallstreetcn.com/articles/3787680",
-     "time": "12-09 14:30",
-     "ts": 1796797812,
-     "summary": "人工智能引发的网络安全威胁正倒逼美国政商两界加速协调。 据彭博9日报道，特朗普政府AI工作组本周三召集金融、物流、能源等多个领域顶级企业负责人举行圆桌会议，就AI技术对关键基础设施构成的潜在风险寻求应对之策。 此次会议召集了摩根大通首席执行官Jamie Dimon、高盛首席执行官David Solomon等华尔街巨头，以及科技、能源领域的多位企业掌门人。据报道援引一位要求匿名的政府官员透露，会议旨在深化私营部门与政府之间的协调，推动加强美国关键基础设施的安全防护能力，并非临时",
-     "source": "华尔街见闻",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "8c592e8ea727",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:8c592e8ea727",
-     "cluster_size": 1,
-     "sources": [
-      "华尔街见闻"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "华尔街见闻",
-       "title": "特朗普AI工作组紧急开会，应对网络安全危机",
-       "url": "https://wallstreetcn.com/articles/3787680"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       23
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-     "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
-     "time": "12-09 14:24",
-     "ts": 1796797455,
-     "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
-     "source": "CNBC",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "b5aa885f0f1c",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b5aa885f0f1c",
-     "cluster_size": 1,
-     "sources": [
-      "CNBC"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CNBC",
-       "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-       "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       24
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "真正决定黄仁勋去留的，可能是普华永道",
-     "url": "https://wallstreetcn.com/articles/3787676",
-     "time": "12-09 14:18",
-     "ts": 1796797106,
-     "summary": "英伟达推迟季报，内部控制曝出重大缺陷，审计机构普华永道将成为决定黄仁勋能否留任的关键一方。黄仁勋的公信力已严重受损，普华永道必须在相信其陈述与放弃这位客户之间做出选择。 据《华尔街日报》报道，英伟达上周五申请将季报提交期限延长五天，称无法按时完成相关工作，新的截止日为本周三。公司在延迟申报的公告中警告投资者，其财务报告流程存在严重失灵，但同时表示历史数据仍然可靠。自10月初以来，英伟达市值已蒸发2.6万亿美元。 问题的核心落在普华永道身上。审计流程要求客户首席执行官和首席财务",
-     "source": "华尔街见闻",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "00eeff04b613",
-     "keywords_zh": [
-      "英伟达"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "国投白银LOF",
-      "黄金ETF华安"
-     ],
-     "relevance_score": 3,
-     "topic_id": "story:00eeff04b613",
-     "cluster_size": 1,
-     "sources": [
-      "华尔街见闻"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "华尔街见闻",
-       "title": "真正决定黄仁勋去留的，可能是普华永道",
-       "url": "https://wallstreetcn.com/articles/3787676"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       25
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-     "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-     "time": "12-09 14:03",
-     "ts": 1796796191,
-     "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-     "source": "CNBC",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "d809148afbae",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:d809148afbae",
-     "cluster_size": 1,
-     "sources": [
-      "CNBC"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CNBC",
-       "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-       "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       26
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "伟伟道来 俄乌冲突会不会延续到2029年",
-     "url": "http://www.eeo.com.cn/2026/1209/1118852.shtml",
-     "time": "12-09 14:02",
-     "ts": 1796796120,
-     "summary": "历经接近5年的俄乌冲突，欧盟主要国家的领导人不得不承认，没有美国的支撑，欧洲的安全体系会坍塌。",
+     "title": "百洋制药：关于增加2026年度日常关联交易预计额度的公告",
+     "url": "http://www.eeo.com.cn/2026/1209/1119382.shtml",
+     "time": "12-09 18:52",
+     "ts": 1796813537,
+     "summary": "证券日报网讯12月9日，百洋制药发布公告称，公司于2026年12月9日召开第四届董事会第十四次会议，审议通过《关于增加2026年度日常关联交易预计额度的议案》。公司增加向关联人安士制药（中山）有限公司采购商品的交易额度3600万元。本事项无需提交公司股东会审议。（编辑 赵思卓）",
      "source": "经济观察网",
      "agenda_layer": "market",
      "language": "zh",
-     "id": "110027179053",
+     "id": "221951df01f0",
      "keywords_zh": [
-      "财经 / 宏观"
+      "产品发布"
      ],
-     "event_type": "",
+     "event_type": "产品发布",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:110027179053",
+     "topic_id": "story:221951df01f0",
      "cluster_size": 1,
      "sources": [
       "经济观察网"
@@ -22996,8 +23508,333 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "经济观察网",
-       "title": "伟伟道来 俄乌冲突会不会延续到2029年",
-       "url": "http://www.eeo.com.cn/2026/1209/1118852.shtml"
+       "title": "百洋制药：关于增加2026年度日常关联交易预计额度的公告",
+       "url": "http://www.eeo.com.cn/2026/1209/1119382.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       21
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+     "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+     "time": "12-09 18:48",
+     "ts": 1796813316,
+     "summary": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+     "source": "CNBC",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "16237ab7081e",
+     "keywords_zh": [
+      "并购"
+     ],
+     "event_type": "并购",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:16237ab7081e",
+     "cluster_size": 1,
+     "sources": [
+      "CNBC"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CNBC",
+       "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+       "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       22
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "AI贝塔泡沫破裂：闭眼买AI的时代结束了",
+     "url": "https://wallstreetcn.com/articles/3787703",
+     "time": "12-09 18:43",
+     "ts": 1796813034,
+     "summary": "人工智能概念股无差别上涨的时代正在结束，市场正从追逐AI概念转向检验企业的实际盈利能力。 随着投资者开始重新审视AI企业的现金流、资本回报和估值，半导体股此前相对软件股积累的年内超额收益已全部回吐。按照标普500 GICS行业分类衡量，这笔年内备受关注的行业轮动交易已经完成一轮完整回撤。 这一变化反映出市场对AI投资逻辑的重新评估。此前，AI基础设施建设带来的需求预期足以支撑相关股票上涨，如今投资者则更加关注资本开支能否转化为持续的商业回报。研究机构TS Lombard甚至警",
+     "source": "华尔街见闻",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "a7fb2f6fcc9d",
+     "keywords_zh": [
+      "人工智能",
+      "AI资本开支"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:a7fb2f6fcc9d",
+     "cluster_size": 1,
+     "sources": [
+      "华尔街见闻"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "华尔街见闻",
+       "title": "AI贝塔泡沫破裂：闭眼买AI的时代结束了",
+       "url": "https://wallstreetcn.com/articles/3787703"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       23
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "那些吃糖成瘾的人 | 控糖时代",
+     "url": "http://www.eeo.com.cn/2026/1209/1119374.shtml",
+     "time": "12-09 18:33",
+     "ts": 1796812380,
+     "summary": "在医院，刘思博遇到过不少有相似经历的年轻病友，有的双目失明，有的坐在轮椅上，有的身上扎满管子，还有的已经截肢。有一次，她听见一位病友对母亲说，如果能重活一遍，再也不吃糖了。她也见过一位眼睛已经看不见的病友，还在央求母亲帮自己买一瓶可乐。",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "94ae051ef2ba",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:94ae051ef2ba",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "那些吃糖成瘾的人 | 控糖时代",
+       "url": "http://www.eeo.com.cn/2026/1209/1119374.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       24
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Prestige Wealth reports Q4 results",
+     "url": "https://seekingalpha.com/news/4680678-prestige-wealth-reports-q4-results",
+     "time": "12-09 18:29",
+     "ts": 1796812179,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "23614d1f173f",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:23614d1f173f",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "Prestige Wealth reports Q4 results",
+       "url": "https://seekingalpha.com/news/4680678-prestige-wealth-reports-q4-results"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       25
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "CANPR Technology reports FY and Q1 results",
+     "url": "https://seekingalpha.com/news/4680677-canpr-technology-reports-fy-and-q1-results",
+     "time": "12-09 18:28",
+     "ts": 1796812084,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "35da04f12d1f",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:35da04f12d1f",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "CANPR Technology reports FY and Q1 results",
+       "url": "https://seekingalpha.com/news/4680677-canpr-technology-reports-fy-and-q1-results"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       26
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+     "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+     "time": "12-09 18:27",
+     "ts": 1796812058,
+     "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
+     "source": "CNBC",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "918c722e78ee",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:918c722e78ee",
+     "cluster_size": 1,
+     "sources": [
+      "CNBC"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CNBC",
+       "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+       "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html"
       }
      ],
      "trajectory": {
@@ -23006,13 +23843,558 @@ window.DATA = {
        27
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "AeroVironment rallies as record backlog and revenue lift earnings outlook",
+     "url": "https://seekingalpha.com/news/4680675-aerovironment-rallies-as-record-backlog-and-revenue-lift-earnings-outlook",
+     "time": "12-09 18:21",
+     "ts": 1796811698,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "688fa5257ff0",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:688fa5257ff0",
+     "cluster_size": 1,
+     "sources": [
+      "Seeking Alpha"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Seeking Alpha",
+       "title": "AeroVironment rallies as record backlog and revenue lift earnings outlook",
+       "url": "https://seekingalpha.com/news/4680675-aerovironment-rallies-as-record-backlog-and-revenue-lift-earnings-outlook"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       28
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+     "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876",
+     "time": "12-09 18:15",
+     "ts": 1796811300,
+     "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "cb8602c73f42",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:cb8602c73f42",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+       "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       29
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "亚马逊Trainium3是英伟达GB300“平替”？",
+     "url": "https://wallstreetcn.com/articles/3787699",
+     "time": "12-09 18:01",
+     "ts": 1796810519,
+     "summary": "亚马逊正试图将自研AI芯片从云业务的成本替代方案，推向能够与英伟达高端产品竞争的算力平台。随着新一代Trainium芯片亮相，其在内存配置、推理速度和集群扩展能力上的进展，开始引发市场关注。 据SemiAnalysis近日播客节目，亚马逊Trainium3被形容为“Amazon Basics GB300”。其中，Trainium3SR单封装集成4GB SRAM，约为英伟达Groq LP30的八倍；下一代Trainium4则宣称算力提升10倍，并支持最多1152颗芯片互联。 不",
+     "source": "华尔街见闻",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "3a00b75d7a7e",
+     "keywords_zh": [
+      "亚马逊",
+      "英伟达",
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3a00b75d7a7e",
+     "cluster_size": 1,
+     "sources": [
+      "华尔街见闻"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "华尔街见闻",
+       "title": "亚马逊Trainium3是英伟达GB300“平替”？",
+       "url": "https://wallstreetcn.com/articles/3787699"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       30
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
        "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "苹果被曝2027年底前推出桌面机器人：9英寸屏幕、搭载机械臂，瞄准家庭AI入口",
+     "url": "https://wallstreetcn.com/articles/3787690",
+     "time": "12-09 18:00",
+     "ts": 1796810412,
+     "summary": "苹果正加速布局AI智能家居，试图通过机器人硬件为新版Siri和AI服务寻找新的应用入口。 12月9日，据彭博援引知情人士消息，苹果计划在2027年底前推出智能显示器HomeView的机器人版本，内部代号J595。该设备配备约9英寸屏幕，并安装在可上下、左右移动的机械臂上，底座支持360度旋转。苹果希望借此展示其在AI硬件领域的进展。 报道称，苹果工程团队正以2027年底前达到上市条件为目标，营销团队也已开始为2027年发布做准备。公司内部讨论过最早于明年6月全球开发者大会（W",
+     "source": "华尔街见闻",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "fc4c47b7faad",
+     "keywords_zh": [
+      "苹果",
+      "人工智能",
+      "机器人",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:b8b95d045f8c",
+     "cluster_size": 1,
+     "sources": [
+      "华尔街见闻"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "华尔街见闻",
+       "title": "苹果被曝2027年底前推出桌面机器人：9英寸屏幕、搭载机械臂，瞄准家庭AI入口",
+       "url": "https://wallstreetcn.com/articles/3787690"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       31
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
+     "url": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5",
+     "time": "12-09 18:00",
+     "ts": 1796810400,
+     "summary": "Kristen Wiig has bid farewell to her picturesque Pasadena, Calif., retreat for $4.675 million, less than a year after snapping it up.",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "10008dc0325c",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:10008dc0325c",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
+       "url": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       32
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "理想高管称马赫芯片正常出货，下一代也有新进展",
+     "url": "https://wallstreetcn.com/articles/3787701",
+     "time": "12-09 17:57",
+     "ts": 1796810277,
+     "summary": "作者 | 周智宇 12月9日，理想汽车首席技术官谢炎表示，公司自研芯片马赫M100目前“每月正常生产和出货”，累计装车已超过25万颗。他还透露，下一代马赫M200已经取得美国商务部工业与安全局（BIS）的商品分类认证。 就在前一天，《晚点Auto》援引多位汽车供应链人士称，台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目，其中既有在研芯片，也有已进入流片、封装或测试阶段的产品。 理想的马赫M100采用5纳米车规工艺，由台积电代工。 这次规则变化，关系到代工厂能否交货。",
+     "source": "华尔街见闻",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "1ac6c4c5df4d",
+     "keywords_zh": [
+      "台积电"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1ac6c4c5df4d",
+     "cluster_size": 1,
+     "sources": [
+      "华尔街见闻"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "华尔街见闻",
+       "title": "理想高管称马赫芯片正常出货，下一代也有新进展",
+       "url": "https://wallstreetcn.com/articles/3787701"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       33
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "US tech stocks under pressure ahead of Fed decision",
+     "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c",
+     "time": "12-09 17:55",
+     "ts": 1796810132,
+     "summary": "Nasdaq futures fall as investors await deadline for Nvidia’s delayed quarterly report",
+     "source": "Financial Times",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "20315296da2a",
+     "keywords_zh": [
+      "英伟达"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:20315296da2a",
+     "cluster_size": 1,
+     "sources": [
+      "Financial Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Financial Times",
+       "title": "US tech stocks under pressure ahead of Fed decision",
+       "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       34
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+     "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab",
+     "time": "12-09 17:19",
+     "ts": 1796807940,
+     "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+     "source": "MarketWatch",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "6c229de0637a",
+     "keywords_zh": [
+      "美联储"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6c229de0637a",
+     "cluster_size": 1,
+     "sources": [
+      "MarketWatch"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MarketWatch",
+       "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+       "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       35
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "宏胜饮料申请“天选AD人”商标，宗馥莉自有品牌矩阵再添一员",
+     "url": "https://wallstreetcn.com/articles/3787698",
+     "time": "12-09 17:11",
+     "ts": 1796807474,
+     "summary": "AD钙奶里的“AD”，出现在了一个新的商标名称中。 12月9日，公开商标注册信息显示，宏胜饮料集团有限公司（下称“宏胜饮料”）提交了3件“天选AD人”商标注册申请，申请日期均为11月4日，分别涉及第29类食品（申请号94782444）、第30类方便食品（申请号94782443）和第32类啤酒饮料（申请号94782465）。 目前三件商标均处于“等待实质审查”阶段。 宏胜饮料由宗馥莉全资控制。AD钙奶是娃哈哈已卖了近30年的招牌产品，而“娃哈哈”商标的归属仍留在娃哈哈集团。 在",
+     "source": "华尔街见闻",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "4418ac593759",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4418ac593759",
+     "cluster_size": 1,
+     "sources": [
+      "华尔街见闻"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "华尔街见闻",
+       "title": "宏胜饮料申请“天选AD人”商标，宗馥莉自有品牌矩阵再添一员",
+       "url": "https://wallstreetcn.com/articles/3787698"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       36
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The tax scheme that funded a coal baron’s private jets",
+     "url": "https://www.ft.com/content/b07b7109-424e-4886-a457-f5fe7e4db576",
+     "time": "12-09 15:59",
+     "ts": 1796803141,
+     "summary": "Documents reveal two Indonesian cabinet ministers were involved in a tycoon’s suspected tax evasion before they took office",
+     "source": "Financial Times",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "b8ad8f7abf98",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:b8ad8f7abf98",
+     "cluster_size": 1,
+     "sources": [
+      "Financial Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Financial Times",
+       "title": "The tax scheme that funded a coal baron’s private jets",
+       "url": "https://www.ft.com/content/b07b7109-424e-4886-a457-f5fe7e4db576"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       37
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
       ],
       "agenda_layers": [
        "market"
@@ -23055,11 +24437,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       28
+       28,
+       38
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -23067,61 +24450,6 @@ window.DATA = {
       "source_count": 1,
       "languages": [
        "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，科网股普跌",
-     "url": "https://wallstreetcn.com/articles/3787665",
-     "time": "12-09 13:57",
-     "ts": 1796795856,
-     "summary": "12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。生物科技、零售、房地产等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌超1%，权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等跌幅居前。债市方面，国债期货多数下跌，商品方面，国内商品期货涨跌参半。核心市场走势： A股：截至发稿，沪指跌0.13%，深成",
-     "source": "华尔街见闻",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "1bd130fd4a13",
-     "keywords_zh": [
-      "光模块",
-      "机器人"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:1bd130fd4a13",
-     "cluster_size": 1,
-     "sources": [
-      "华尔街见闻"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "华尔街见闻",
-       "title": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，科网股普跌",
-       "url": "https://wallstreetcn.com/articles/3787665"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       29
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
       ],
       "agenda_layers": [
        "market"
@@ -23164,11 +24492,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       30
+       30,
+       39
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -23218,11 +24547,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       31
+       31,
+       40
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -23272,65 +24602,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       32
+       32,
+       41
       ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Beijing’s bid to control the South China Sea",
-     "url": "https://ig.ft.com/south-china-sea",
-     "time": "12-09 13:00",
-     "ts": 1796792406,
-     "summary": "The country is stepping up maritime patrols and land reclamation in one of the Pacific’s most strategic waterways",
-     "source": "Financial Times",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "7d567a3e053f",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7d567a3e053f",
-     "cluster_size": 1,
-     "sources": [
-      "Financial Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Financial Times",
-       "title": "Beijing’s bid to control the South China Sea",
-       "url": "https://ig.ft.com/south-china-sea"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       33
-      ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -23350,7 +24627,7 @@ window.DATA = {
      "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36",
      "time": "12-09 12:51",
      "ts": 1796791918,
-     "summary": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House",
+     "summary": "Attempt set to reignite concerns that US central bank’s independence is under threat from White House",
      "source": "Financial Times",
      "agenda_layer": "market",
      "language": "en",
@@ -23386,11 +24663,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       34
+       34,
+       42
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -23406,132 +24684,22 @@ window.DATA = {
      }
     },
     {
-     "title": "How to stop money anxiety from ruining your holidays",
-     "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95",
-     "time": "12-09 12:08",
-     "ts": 1796789280,
-     "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "5c43c014a7bc",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:5c43c014a7bc",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "How to stop money anxiety from ruining your holidays",
-       "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       35
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-     "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6",
-     "time": "12-09 10:30",
-     "ts": 1796783400,
-     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "ad311af342e5",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ad311af342e5",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-       "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6"
-      }
-     ],
-     "trajectory": {
-      "label": "rebound",
-      "points": [
-       1,
-       38,
-       36
-      ],
-      "observations": 3,
-      "first_seen": 1796487950
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-     "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-     "time": "12-09 10:19",
-     "ts": 1796782787,
-     "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+     "title": "Lululemon says it will exit footwear category, reports declining sales",
+     "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+     "time": "12-09 07:19",
+     "ts": 1796771991,
+     "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
      "source": "CNBC",
      "agenda_layer": "market",
      "language": "en",
-     "id": "2daae66cf2d7",
+     "id": "c7827c948544",
      "keywords_zh": [
       "财经 / 宏观"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:2daae66cf2d7",
+     "topic_id": "story:c7827c948544",
      "cluster_size": 1,
      "sources": [
       "CNBC"
@@ -23545,339 +24713,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "CNBC",
-       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-       "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       37
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-     "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1",
-     "time": "12-09 10:15",
-     "ts": 1796782500,
-     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "e8ec8e13a1d9",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e8ec8e13a1d9",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-       "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       8,
-       5,
-       36,
-       33,
-       35,
-       39,
-       38
-      ],
-      "observations": 7,
-      "first_seen": 1796474498
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 6
-     }
-    },
-    {
-     "title": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13",
-     "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc",
-     "time": "12-09 10:00",
-     "ts": 1796781627,
-     "summary": "Strike is latest to target skyscrapers in the heart of Riyadh",
-     "source": "Financial Times",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "d2d015fca456",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:d2d015fca456",
-     "cluster_size": 1,
-     "sources": [
-      "Financial Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Financial Times",
-       "title": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13",
-       "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       39
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-     "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56",
-     "time": "12-09 09:03",
-     "ts": 1796778180,
-     "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "c1bdc28475c6",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c1bdc28475c6",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-       "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       40
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-     "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-     "time": "12-09 08:43",
-     "ts": 1796776998,
-     "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
-     "source": "CNBC",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "8b8c3a568ef0",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:8b8c3a568ef0",
-     "cluster_size": 1,
-     "sources": [
-      "CNBC"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CNBC",
-       "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-       "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       41
-      ],
-      "observations": 1,
-      "first_seen": 1796802627
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-     "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304",
-     "time": "12-09 08:31",
-     "ts": 1796776260,
-     "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "72877cf99f96",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:72877cf99f96",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-       "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       11,
-       42
-      ],
-      "observations": 2,
-      "first_seen": 1796741835
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-     "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982",
-     "time": "12-09 07:15",
-     "ts": 1796771700,
-     "summary": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off.",
-     "source": "MarketWatch",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "d1142cd0dea1",
-     "keywords_zh": [
-      "并购"
-     ],
-     "event_type": "并购",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:d1142cd0dea1",
-     "cluster_size": 1,
-     "sources": [
-      "MarketWatch"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MarketWatch",
-       "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-       "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982"
+       "title": "Lululemon says it will exit footwear category, reports declining sales",
+       "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
       }
      ],
      "trajectory": {
@@ -23886,7 +24723,7 @@ window.DATA = {
        43
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -23935,12 +24772,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        33,
+       44,
        44
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -23990,12 +24828,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        35,
+       45,
        45
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -24045,13 +24884,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        27,
        37,
+       46,
        46
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -24101,13 +24941,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        45,
        42,
+       47,
        47
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -24163,9 +25004,10 @@ window.DATA = {
        38,
        49,
        46,
+       48,
        48
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -24221,9 +25063,10 @@ window.DATA = {
        48,
        51,
        47,
+       49,
        49
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -24280,9 +25123,10 @@ window.DATA = {
        51,
        53,
        48,
+       50,
        50
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -24339,9 +25183,10 @@ window.DATA = {
        52,
        54,
        49,
+       51,
        51
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -24398,9 +25243,10 @@ window.DATA = {
        53,
        55,
        50,
+       52,
        52
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -24452,16 +25298,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       48,
        39,
        48,
        44,
        57,
        58,
        51,
+       53,
        53
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -24513,16 +25359,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       43,
        52,
        56,
        45,
        58,
        59,
        52,
+       54,
        54
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1796400092
      },
      "resonance": {
@@ -24574,16 +25420,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       44,
        53,
        57,
        46,
        59,
        60,
        53,
+       55,
        55
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1796400092
      },
      "resonance": {
@@ -24635,13 +25481,13 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       48,
        56,
        58,
        47,
        60,
        61,
        54,
+       56,
        56
       ],
       "observations": 24,
@@ -24656,7 +25502,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -24705,9 +25551,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        1,
+       1,
        1
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -24720,6 +25567,222 @@ window.DATA = {
        "media"
       ],
       "time_windows": 2
+     }
+    },
+    {
+     "title": "Don’t miss this bleak but inspiring documentary about the dangers of PFAS",
+     "url": "https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas",
+     "time": "12-09 19:00",
+     "ts": 1796814000,
+     "summary": "This hard-hitting ITV documentary, In Our Blood, explores how high levels of forever chemicals were found in the blood of residents of a Yorkshire town, says Shosha Adie",
+     "source": "New Scientist",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "beb4ac1e4754",
+     "keywords_zh": [
+      "科学 / 前沿"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:beb4ac1e4754",
+     "cluster_size": 1,
+     "sources": [
+      "New Scientist"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "New Scientist",
+       "title": "Don’t miss this bleak but inspiring documentary about the dangers of PFAS",
+       "url": "https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "A woman swallowed a pair of scissors that lodged in her intestines for 5 years",
+     "url": "https://www.livescience.com/health/a-woman-swallowed-a-pair-of-scissors-that-lodged-in-her-intestines-for-5-years-diagnostic-dilemma",
+     "time": "12-09 19:00",
+     "ts": 1796814000,
+     "summary": "The patient: A 45-year-old woman in the U.K.The symptoms: The woman visited the hospital after four days of constipation, vomiting and abdominal pain. What happened next: When doctors examined the woman, they found that her abdomen was tend",
+     "source": "Live Science",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "ce128aa35250",
+     "keywords_zh": [
+      "科学 / 前沿"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ce128aa35250",
+     "cluster_size": 1,
+     "sources": [
+      "Live Science"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Live Science",
+       "title": "A woman swallowed a pair of scissors that lodged in her intestines for 5 years",
+       "url": "https://www.livescience.com/health/a-woman-swallowed-a-pair-of-scissors-that-lodged-in-her-intestines-for-5-years-diagnostic-dilemma"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "We are closer than ever to building synthetic life",
+     "url": "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life",
+     "time": "12-09 18:00",
+     "ts": 1796810400,
+     "summary": "SpudCell, a not-quite-living cell assembled from the ground up, is a step towards synthetic life that could one day be capable of churning out all kinds of useful products",
+     "source": "New Scientist",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "326564ced4a6",
+     "keywords_zh": [
+      "科学 / 前沿"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:326564ced4a6",
+     "cluster_size": 1,
+     "sources": [
+      "New Scientist"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "New Scientist",
+       "title": "We are closer than ever to building synthetic life",
+       "url": "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "A better way to identify unknown molecules",
+     "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+     "time": "12-09 18:00",
+     "ts": 1796810400,
+     "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+     "source": "MIT News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "f054e8846eea",
+     "keywords_zh": [
+      "科学 / 前沿"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f054e8846eea",
+     "cluster_size": 1,
+     "sources": [
+      "MIT News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "MIT News",
+       "title": "A better way to identify unknown molecules",
+       "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
      }
     },
     {
@@ -24757,11 +25820,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -24811,11 +25875,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
+       3,
+       7
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -24865,11 +25930,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       4,
+       8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -24919,11 +25985,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       5
+       5,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -24973,11 +26040,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       6
+       6,
+       10
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -25027,12 +26095,121 @@ window.DATA = {
       }
      ],
      "trajectory": {
+      "label": "decay",
+      "points": [
+       7,
+       11
+      ],
+      "observations": 2,
+      "first_seen": 1796802627
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+     "url": "https://www.nature.com/articles/d41586-026-03962-8",
+     "time": "12-09 08:00",
+     "ts": 1796774400,
+     "summary": "",
+     "source": "Nature News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "fa26b673f15d",
+     "keywords_zh": [
+      "科学 / 前沿"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fa26b673f15d",
+     "cluster_size": 1,
+     "sources": [
+      "Nature News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Nature News",
+       "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+       "url": "https://www.nature.com/articles/d41586-026-03962-8"
+      }
+     ],
+     "trajectory": {
       "label": "new",
       "points": [
-       7
+       12
       ],
       "observations": 1,
-      "first_seen": 1796802627
+      "first_seen": 1796816135
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "AI’s water use is colossal — scientists are now revealing just how big",
+     "url": "https://www.nature.com/articles/d41586-026-04017-8",
+     "time": "12-09 08:00",
+     "ts": 1796774400,
+     "summary": "",
+     "source": "Nature News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "5554341d0d2d",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5554341d0d2d",
+     "cluster_size": 1,
+     "sources": [
+      "Nature News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Nature News",
+       "title": "AI’s water use is colossal — scientists are now revealing just how big",
+       "url": "https://www.nature.com/articles/d41586-026-04017-8"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -25081,11 +26258,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       14
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -25135,11 +26313,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       9
+       9,
+       15
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1796802627
      },
      "resonance": {
@@ -25192,9 +26371,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        2,
-       10
+       10,
+       16
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -25210,22 +26390,22 @@ window.DATA = {
      }
     },
     {
-     "title": "Covid variants like perijove emerge in people with persistent infections",
+     "title": "Covid ‘super-evolvers’ are the main source of major variants – but we could stop them",
      "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections",
      "time": "12-09 03:00",
      "ts": 1796756400,
-     "summary": "New covid-19 variants like PJ.2.1, also known as perijove, emerge in “super-evolvers” – immunocompromised people with persistent infections",
+     "summary": "Significant jumps in covid-19 evolution mostly take place in people who have persistent infections that can last for years. But there are ways to track these individuals and help them clear the virus",
      "source": "New Scientist",
      "agenda_layer": "media",
      "language": "en",
-     "id": "99055c119cac",
+     "id": "7c929024a337",
      "keywords_zh": [
       "科学 / 前沿"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:99055c119cac",
+     "topic_id": "story:7c929024a337",
      "cluster_size": 1,
      "sources": [
       "New Scientist"
@@ -25239,18 +26419,17 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "New Scientist",
-       "title": "Covid variants like perijove emerge in people with persistent infections",
+       "title": "Covid ‘super-evolvers’ are the main source of major variants – but we could stop them",
        "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections"
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "new",
       "points": [
-       3,
-       11
+       17
       ],
-      "observations": 2,
-      "first_seen": 1796758537
+      "observations": 1,
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -25261,7 +26440,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 1
      }
     },
     {
@@ -25302,9 +26481,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        4,
-       12
+       12,
+       18
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -25357,9 +26537,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        5,
-       13
+       13,
+       19
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -25375,7 +26556,7 @@ window.DATA = {
      }
     },
     {
-     "title": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
+     "title": "‘The end of the world as we know it’ – AI drops another maths bombshell",
      "url": "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions",
      "time": "12-09 01:31",
      "ts": 1796751061,
@@ -25383,14 +26564,14 @@ window.DATA = {
      "source": "New Scientist",
      "agenda_layer": "media",
      "language": "en",
-     "id": "5db14818bb15",
+     "id": "5972cffbc5fd",
      "keywords_zh": [
       "人工智能"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:5db14818bb15",
+     "topic_id": "story:5972cffbc5fd",
      "cluster_size": 1,
      "sources": [
       "New Scientist"
@@ -25404,18 +26585,17 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "New Scientist",
-       "title": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
+       "title": "‘The end of the world as we know it’ – AI drops another maths bombshell",
        "url": "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions"
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "new",
       "points": [
-       6,
-       14
+       20
       ],
-      "observations": 2,
-      "first_seen": 1796758537
+      "observations": 1,
+      "first_seen": 1796816135
      },
      "resonance": {
       "confirmed": false,
@@ -25426,7 +26606,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 1
      }
     },
     {
@@ -25467,64 +26647,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        7,
-       15
+       15,
+       21
       ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
-     "url": "https://www.newscientist.com/article/2603152-swarm-of-injectable-pacemakers-could-regulate-heartbeats-with-fewer-risks",
-     "time": "12-09 01:00",
-     "ts": 1796749200,
-     "summary": "Pacemakers are generally safe, but can cause clots and infections. A study in a rat's heart suggests that injecting thousands of particles that regulate how it beats is an even less risky approach",
-     "source": "New Scientist",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "b9085631bc93",
-     "keywords_zh": [
-      "科学 / 前沿"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b9085631bc93",
-     "cluster_size": 1,
-     "sources": [
-      "New Scientist"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "New Scientist",
-       "title": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
-       "url": "https://www.newscientist.com/article/2603152-swarm-of-injectable-pacemakers-could-regulate-heartbeats-with-fewer-risks"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       8,
-       16
-      ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -25577,64 +26703,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        9,
-       17
+       17,
+       22
       ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Five mysteries of the deep Earth – and how we’re digging up answers",
-     "url": "https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers",
-     "time": "12-09 00:00",
-     "ts": 1796745600,
-     "summary": "There is a surprising amount we still don't know about the dark interior of our planet, from what lies beneath volcanoes to how far down life survives",
-     "source": "New Scientist",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "da790c872926",
-     "keywords_zh": [
-      "科学 / 前沿"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:da790c872926",
-     "cluster_size": 1,
-     "sources": [
-      "New Scientist"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "New Scientist",
-       "title": "Five mysteries of the deep Earth – and how we’re digging up answers",
-       "url": "https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       10,
-       18
-      ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -25687,9 +26759,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        11,
-       19
+       19,
+       23
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -25743,9 +26816,10 @@ window.DATA = {
       "points": [
        2,
        13,
-       20
+       20,
+       24
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -25799,9 +26873,10 @@ window.DATA = {
       "points": [
        5,
        14,
-       21
+       21,
+       25
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -25855,9 +26930,10 @@ window.DATA = {
       "points": [
        9,
        15,
-       22
+       22,
+       26
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -25870,64 +26946,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 3
-     }
-    },
-    {
-     "title": "Near-identical twin spirals spin side by side in Canadian fjord",
-     "url": "https://www.livescience.com/planet-earth/near-identical-twin-spirals-spin-side-by-side-in-canadian-fjord-earth-from-space",
-     "time": "12-08 16:00",
-     "ts": 1796716800,
-     "summary": "QUICK FACTSWhere is it? Cañon Fiord, Ellesmere Island, Canada [79.86784148, -82.25050561]What's in the photo? A pair of color-inverted spirals spinning in a narrow fjordWhich satellite took the photo? Landsat 8When was it taken? Aug. 9, 202",
-     "source": "Live Science",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "6a93b24e1f64",
-     "keywords_zh": [
-      "科学 / 前沿"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:6a93b24e1f64",
-     "cluster_size": 1,
-     "sources": [
-      "Live Science"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Live Science",
-       "title": "Near-identical twin spirals spin side by side in Canadian fjord",
-       "url": "https://www.livescience.com/planet-earth/near-identical-twin-spirals-spin-side-by-side-in-canadian-fjord-earth-from-space"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       1,
-       4,
-       10,
-       16,
-       23
-      ],
-      "observations": 5,
-      "first_seen": 1796718522
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
      }
     },
     {
@@ -25969,9 +26987,10 @@ window.DATA = {
       "points": [
        12,
        18,
-       24
+       24,
+       27
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -26027,9 +27046,10 @@ window.DATA = {
        5,
        13,
        19,
-       25
+       25,
+       28
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -26083,9 +27103,10 @@ window.DATA = {
       "points": [
        16,
        22,
-       26
+       26,
+       29
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1796741835
      },
      "resonance": {
@@ -26140,9 +27161,10 @@ window.DATA = {
        7,
        17,
        23,
-       27
+       27,
+       30
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -26197,9 +27219,10 @@ window.DATA = {
        8,
        18,
        24,
-       28
+       28,
+       31
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1796727547
      },
      "resonance": {
@@ -26252,9 +27275,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        25,
-       29
+       29,
+       32
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1796758537
      },
      "resonance": {
@@ -26267,118 +27291,6 @@ window.DATA = {
        "media"
       ],
       "time_windows": 2
-     }
-    },
-    {
-     "title": "One-step azetidine synthesis by C(sp<sup>3</sup>)–H amination of free amines",
-     "url": "https://www.nature.com/articles/s41586-026-11516-1",
-     "time": "12-08 08:00",
-     "ts": 1796688000,
-     "summary": "",
-     "source": "Nature News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "ea2ebbf65a20",
-     "keywords_zh": [
-      "科学 / 前沿"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ea2ebbf65a20",
-     "cluster_size": 1,
-     "sources": [
-      "Nature News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Nature News",
-       "title": "One-step azetidine synthesis by C(sp<sup>3</sup>)–H amination of free amines",
-       "url": "https://www.nature.com/articles/s41586-026-11516-1"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       26,
-       30
-      ],
-      "observations": 2,
-      "first_seen": 1796758537
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Clinical guidelines should flag pivotal trials",
-     "url": "https://www.nature.com/articles/d41586-026-04007-w",
-     "time": "12-08 08:00",
-     "ts": 1796688000,
-     "summary": "",
-     "source": "Nature News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "888327e23fe3",
-     "keywords_zh": [
-      "科学 / 前沿"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:888327e23fe3",
-     "cluster_size": 1,
-     "sources": [
-      "Nature News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Nature News",
-       "title": "Clinical guidelines should flag pivotal trials",
-       "url": "https://www.nature.com/articles/d41586-026-04007-w"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       9,
-       19,
-       27,
-       31
-      ],
-      "observations": 4,
-      "first_seen": 1796727547
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 4
      }
     },
     {
@@ -26416,15 +27328,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        12,
        22,
        28,
-       32
+       32,
+       33
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -26474,15 +27387,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        5,
        13,
        23,
        29,
-       33
+       33,
+       34
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1796718522
      },
      "resonance": {
@@ -26532,16 +27446,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
        14,
        19,
        27,
        31,
-       34
+       34,
+       35
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1796676615
      },
      "resonance": {
@@ -26591,7 +27506,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        8,
@@ -26599,9 +27514,10 @@ window.DATA = {
        20,
        28,
        32,
-       35
+       35,
+       36
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1796653103
      },
      "resonance": {
@@ -26651,7 +27567,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        8,
        12,
@@ -26659,9 +27575,10 @@ window.DATA = {
        23,
        30,
        33,
-       36
+       36,
+       37
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1796653103
      },
      "resonance": {
@@ -26711,7 +27628,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        9,
        13,
@@ -26719,9 +27636,10 @@ window.DATA = {
        24,
        31,
        34,
-       37
+       37,
+       38
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1796653103
      },
      "resonance": {
@@ -26771,18 +27689,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       12,
        26,
        29,
        32,
        32,
        32,
        35,
-       38
+       38,
+       39
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -26832,18 +27750,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       13,
        27,
        30,
        33,
        33,
        33,
        36,
-       39
+       39,
+       40
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1796445524
      },
      "resonance": {
@@ -26893,18 +27811,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       15,
        29,
        31,
        34,
        34,
        34,
        37,
-       40
+       40,
+       41
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1796400092
      },
      "resonance": {
@@ -26954,18 +27872,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       16,
        30,
        32,
        35,
        35,
        35,
        38,
-       41
+       41,
+       42
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1796400092
      },
      "resonance": {
@@ -27015,18 +27933,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       18,
        32,
        33,
        36,
        36,
        36,
        39,
-       42
+       42,
+       43
       ],
-      "observations": 18,
+      "observations": 19,
       "first_seen": 1796400092
      },
      "resonance": {
@@ -27078,77 +27996,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       29,
        34,
        35,
        38,
        38,
        38,
        41,
-       43
-      ],
-      "observations": 22,
-      "first_seen": 1796336062
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 18
-     }
-    },
-    {
-     "title": "Could AI be used to predict pregnancy complications?",
-     "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-     "time": "12-04 06:00",
-     "ts": 1796335200,
-     "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-     "source": "MIT News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "4abda702db59",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4abda702db59",
-     "cluster_size": 1,
-     "sources": [
-      "MIT News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "MIT News",
-       "title": "Could AI be used to predict pregnancy complications?",
-       "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
-      }
-     ],
-     "trajectory": {
-      "label": "steady",
-      "points": [
-       30,
-       35,
-       36,
-       39,
-       39,
-       39,
-       42,
+       43,
        44
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1796336062
      },
      "resonance": {
@@ -27200,9 +28057,9 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       41,
        43,
        44,
+       45,
        45,
        45,
        45,
@@ -27221,7 +28078,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 20
+      "time_windows": 19
      }
     }
    ]
@@ -27273,7 +28130,7 @@ window.DATA = {
     "成交量放大且收盘站稳",
     "利好后不出现冲高回落"
    ],
-   "news_hits": 2
+   "news_hits": 5
   },
   {
    "code": "001309",
@@ -27355,7 +28212,7 @@ window.DATA = {
     "海外AI硬件与A股CPO同步走强",
     "高位放量后能维持强势"
    ],
-   "news_hits": 0
+   "news_hits": 1
   },
   {
    "code": "002384",
@@ -27434,7 +28291,7 @@ window.DATA = {
     "半导体工程板块同步走强",
     "事件后股价摆脱弱势结构"
    ],
-   "news_hits": 5
+   "news_hits": 4
   },
   {
    "code": "000636",
@@ -27515,7 +28372,7 @@ window.DATA = {
     "银价上涨时场内溢价未继续扩大",
     "基金公告未新增交易限制"
    ],
-   "news_hits": 2
+   "news_hits": 1
   },
   {
    "code": "518880",
@@ -27556,7 +28413,7 @@ window.DATA = {
     "ETF成交量与价格同步确认",
     "结合人民币汇率判断内外盘差异"
    ],
-   "news_hits": 2
+   "news_hits": 1
   },
   {
    "code": "517380",
@@ -27601,7 +28458,7 @@ window.DATA = {
     "利好由成交量与持续性确认",
     "避免把单一公司事件外推至全行业"
    ],
-   "news_hits": 5
+   "news_hits": 4
   }
  ],
  "profile": {
@@ -27625,18 +28482,18 @@ window.DATA = {
  "stats": {
   "industries": 12,
   "total_sources": 108,
-  "raw_items": 511,
-  "unique_items": 489,
-  "failed_sources": 13,
-  "event_cards": 483,
-  "trajectory_signals": 0,
+  "raw_items": 524,
+  "unique_items": 501,
+  "failed_sources": 10,
+  "event_cards": 496,
+  "trajectory_signals": 1,
   "history": {
-   "updated_at": "2026-12-09 15:50",
-   "sampling_windows": 196,
-   "previous_sample_at": "2026-12-09 03:35",
-   "latest_sample_at": "2026-12-09 15:50",
-   "tracked_topics": 8152,
-   "comparable_topics": 4009,
+   "updated_at": "2026-12-09 19:35",
+   "sampling_windows": 197,
+   "previous_sample_at": "2026-12-09 15:50",
+   "latest_sample_at": "2026-12-09 19:35",
+   "tracked_topics": 8117,
+   "comparable_topics": 4038,
    "coalesce_minutes": 30
   }
  }
