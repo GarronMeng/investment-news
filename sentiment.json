@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T19:10:58+08:00",
+  "generated_at": "2026-12-10T22:22:30+08:00",
   "timezone": "Asia/Shanghai",
   "states": {
     "overseas_risk": {
@@ -26,16 +26,16 @@
     {
       "id": "vix",
       "label": "VIX海外风险",
-      "value": 22.81,
+      "value": 21.95,
       "unit": "点",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "lag_days": 0,
       "status": "fresh",
       "confidence": "medium",
       "source": "OpenBB/YFinance",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "change_1d_pct": 4.49,
-      "percentile_20d": 45.0,
+      "change_1d_pct": 5.89,
+      "percentile_20d": 40.0,
       "level": "elevated",
       "state_label": "偏高",
       "tone": "warning",
@@ -44,19 +44,19 @@
     {
       "id": "margin_balance",
       "label": "A股杠杆情绪",
-      "value": 21806.18,
-      "total_margin_balance": 22108.39,
-      "financing_buy_amount": 1409.5,
+      "value": 21879.61,
+      "total_margin_balance": 22186.01,
+      "financing_buy_amount": 1557.98,
       "unit": "亿元",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "lag_days": 2,
       "status": "fresh",
       "confidence": "high",
       "source": "SSE+SZSE via AKShare",
       "source_url": "https://www.sse.com.cn/market/othersdata/margin/sum/",
-      "change_1d_pct": -0.65,
-      "change_5d_pct": 2.14,
-      "zscore_20d": -0.48,
+      "change_1d_pct": 0.34,
+      "change_5d_pct": 3.48,
+      "zscore_20d": -0.28,
       "level": "stable",
       "state_label": "中性",
       "tone": "neutral",
@@ -65,12 +65,6 @@
   ],
   "history": {
     "margin_balance": [
-      {
-        "date": "2026-10-15",
-        "financing": 24661.60521459,
-        "total": 24951.56363628,
-        "buy": 1238.2877137199998
-      },
       {
         "date": "2026-10-16",
         "financing": 24517.5594885,
@@ -244,6 +238,12 @@
         "financing": 21806.184833270003,
         "total": 22108.38975255,
         "buy": 1409.49649352
+      },
+      {
+        "date": "2026-12-08",
+        "financing": 21879.60664559,
+        "total": 22186.011973790002,
+        "buy": 1557.97976466
       }
     ]
   },
