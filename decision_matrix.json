@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T22:58:35+08:00",
+  "generated_at": "2026-12-11T23:17:22+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -805,36 +805,7 @@
     "000636",
     "518880"
   ],
-  "state_changes": [
-    {
-      "code": "518880",
-      "name": "黄金ETF华安",
-      "field": "matrix_direction",
-      "from": "neutral",
-      "to": "bearish"
-    },
-    {
-      "code": "518880",
-      "name": "黄金ETF华安",
-      "field": "thesis_state",
-      "from": "no_directional_thesis",
-      "to": "supported"
-    },
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "matrix_direction",
-      "from": "bullish",
-      "to": "neutral"
-    },
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "thesis_state",
-      "from": "supported",
-      "to": "under_test"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
