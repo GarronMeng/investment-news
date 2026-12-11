@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T08:33:01+08:00",
+  "generated_at": "2026-12-11T08:45:37+08:00",
   "timezone": "Asia/Shanghai",
   "southbound": {
     "status": "fresh",
     "as_of": "2026-12-10",
-    "net_buy_cny_100m": -76.36,
+    "net_buy_cny_100m": -53.05,
     "net_inflow_cny_100m": 840.0,
     "closed": true,
     "legs": [
       {
         "name": "港股通(沪)",
-        "net_buy_cny_100m": -23.311475,
+        "net_buy_cny_100m": 0.0,
         "net_inflow_cny_100m": 420.0
       },
       {
