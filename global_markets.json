@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T06:55:24+08:00",
+  "generated_at": "2026-12-14T06:56:06+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 14,
@@ -145,7 +145,7 @@
       "raw_value": 6.6859,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-12-14T06:55:24+08:00",
+      "as_of": "2026-12-14T06:56:05+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
