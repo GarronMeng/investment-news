@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T21:34:02+08:00",
+  "generated_at": "2026-12-14T02:33:17+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 14,
@@ -141,11 +141,11 @@
       "symbol": "CNH=X",
       "group": "汇率",
       "unit": "fx",
-      "value": 6.6841,
-      "raw_value": 6.6841,
+      "value": 6.6831,
+      "raw_value": 6.6831,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-12-12T05:59:31+08:00",
+      "as_of": "2026-12-14T02:33:04+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
