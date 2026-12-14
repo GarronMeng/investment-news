@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T22:57:43+08:00",
+  "generated_at": "2026-12-14T21:56:44+08:00",
   "timezone": "Asia/Shanghai",
   "states": {
     "overseas_risk": {
       "title": "海外风险",
-      "level": "high",
-      "label": "高风险",
+      "level": "elevated",
+      "label": "偏高",
       "tone": "warning",
       "status": "fresh",
       "summary": "用于校准海外风险环境，不直接触发A股买卖。",
@@ -26,37 +26,37 @@
     {
       "id": "vix",
       "label": "VIX海外风险",
-      "value": 26.02,
+      "value": 23.56,
       "unit": "点",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "lag_days": 0,
       "status": "fresh",
       "confidence": "medium",
       "source": "OpenBB/YFinance",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "change_1d_pct": -0.8,
-      "percentile_20d": 65.0,
-      "level": "high",
-      "state_label": "高风险",
+      "change_1d_pct": 1.33,
+      "percentile_20d": 50.0,
+      "level": "elevated",
+      "state_label": "偏高",
       "tone": "warning",
       "sample_size": 20
     },
     {
       "id": "margin_balance",
       "label": "A股杠杆情绪",
-      "value": 21898.65,
-      "total_margin_balance": 22204.74,
-      "financing_buy_amount": 1353.57,
+      "value": 21985.77,
+      "total_margin_balance": 22287.76,
+      "financing_buy_amount": 1785.21,
       "unit": "亿元",
-      "as_of": "2026-12-09",
-      "lag_days": 2,
+      "as_of": "2026-12-10",
+      "lag_days": 4,
       "status": "fresh",
       "confidence": "high",
       "source": "SSE+SZSE via AKShare",
       "source_url": "https://www.sse.com.cn/market/othersdata/margin/sum/",
-      "change_1d_pct": 0.09,
-      "change_5d_pct": 4.35,
-      "zscore_20d": -0.17,
+      "change_1d_pct": 0.4,
+      "change_5d_pct": 1.59,
+      "zscore_20d": 0.05,
       "level": "stable",
       "state_label": "中性",
       "tone": "neutral",
@@ -65,12 +65,6 @@
   ],
   "history": {
     "margin_balance": [
-      {
-        "date": "2026-10-19",
-        "financing": 24454.96034771,
-        "total": 24746.637013469997,
-        "buy": 1178.69854244
-      },
       {
         "date": "2026-10-20",
         "financing": 24433.56189862,
@@ -244,6 +238,12 @@
         "financing": 21898.65333658,
         "total": 22204.744109,
         "buy": 1353.5682577
+      },
+      {
+        "date": "2026-12-10",
+        "financing": 21985.76580365,
+        "total": 22287.76452308,
+        "buy": 1785.21322932
       }
     ]
   },
