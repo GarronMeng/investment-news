@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T11:58:54+08:00",
-  "score": 44.8,
+  "generated_at": "2026-12-16T07:27:23+08:00",
+  "score": 45.8,
   "label": "balanced",
   "coverage": 100.0,
   "available_weight": 100,
@@ -22,37 +22,37 @@
       "score": 73.0,
       "weight": 20,
       "available": true,
-      "evidence": "MA60 below/falling；MACD bullish；RSI neutral"
+      "evidence": "MA60 below/falling；MACD bullish；RSI weak"
     },
     "leverage": {
-      "score": 50.9,
+      "score": 49.1,
       "weight": 15,
       "available": true,
-      "evidence": "两融20日Z 0.05"
+      "evidence": "两融20日Z -0.05"
     },
     "overseas": {
-      "score": 49.1,
+      "score": 61.4,
       "weight": 10,
       "available": true,
-      "evidence": "VIX 23.56；20日分位 50.0%"
+      "evidence": "VIX 24.68；20日分位 65.0%"
     },
     "concentration": {
       "score": 30.0,
       "weight": 10,
       "available": true,
-      "evidence": "regime=risk_on；指数均值 -0.39% / 上涨占比 96.5%"
+      "evidence": "regime=risk_on；指数均值 -0.05% / 上涨占比 96.5%"
     }
   },
   "drivers": [
     {
       "component": "trend",
       "score": 73.0,
-      "evidence": "MA60 below/falling；MACD bullish；RSI neutral"
+      "evidence": "MA60 below/falling；MACD bullish；RSI weak"
     },
     {
-      "component": "leverage",
-      "score": 50.9,
-      "evidence": "两融20日Z 0.05"
+      "component": "overseas",
+      "score": 61.4,
+      "evidence": "VIX 24.68；20日分位 65.0%"
     },
     {
       "component": "valuation",
