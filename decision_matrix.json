@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T22:19:48+08:00",
+  "generated_at": "2026-12-17T22:27:20+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -809,22 +809,7 @@
     "300308",
     "002384"
   ],
-  "state_changes": [
-    {
-      "code": "518880",
-      "name": "黄金ETF华安",
-      "field": "matrix_direction",
-      "from": "bearish",
-      "to": "neutral"
-    },
-    {
-      "code": "518880",
-      "name": "黄金ETF华安",
-      "field": "thesis_state",
-      "from": "supported",
-      "to": "under_test"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
