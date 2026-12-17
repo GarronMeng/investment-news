@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T15:46:47+08:00",
+  "generated_at": "2026-12-17T18:38:13+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -809,36 +809,7 @@
     "300308",
     "002384"
   ],
-  "state_changes": [
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "field": "matrix_direction",
-      "from": "neutral",
-      "to": "bullish"
-    },
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "supported"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "matrix_direction",
-      "from": "neutral",
-      "to": "bearish"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "supported"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
