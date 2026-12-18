@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T13:32:23+08:00",
+  "generated_at": "2026-12-18T13:41:41+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
     "confirmed": 0,
     "supported": 5,
     "contradicted": 0,
-    "conflicted": 3,
+    "conflicted": 2,
     "emerging": 0,
     "insufficient": 9,
     "top_attention": [
       "603986",
       "518880",
-      "000636",
       "161226",
-      "001309"
+      "001309",
+      "517380"
     ]
   },
   "assets": {
@@ -28,9 +28,9 @@
       "as_of": "2026-12-18",
       "base_bias": "bullish",
       "matrix_direction": "neutral",
-      "composite_score": 13.2,
+      "composite_score": 12.6,
       "coverage": 50.0,
-      "confluence": 19.9,
+      "confluence": 19.0,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -48,13 +48,13 @@
           "available": true,
           "score": -20.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 46.24 (neutral)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bullish；RSI 46.02 (neutral)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 63.1,
+          "score": 61.6,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.039832；20日相对强弱 0.09483。"
+          "evidence": "5日相对强弱 0.037726；20日相对强弱 0.092596。"
         },
         "industry": {
           "available": false,
@@ -78,15 +78,15 @@
         "positive": [
           {
             "layer": "relative_strength",
-            "score": 63.1,
-            "evidence": "5日相对强弱 0.039832；20日相对强弱 0.09483。"
+            "score": 61.6,
+            "evidence": "5日相对强弱 0.037726；20日相对强弱 0.092596。"
           }
         ],
         "negative": [
           {
             "layer": "technical",
             "score": -20.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 46.24 (neutral)；量能 contraction；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 46.02 (neutral)；量能 contraction；20日结构 inside_range。"
           }
         ]
       },
@@ -104,9 +104,9 @@
           "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
         }
       ],
-      "positive_direction_mass": 12.6,
+      "positive_direction_mass": 12.3,
       "negative_direction_mass": 6.0,
-      "conflict_score": 64.4
+      "conflict_score": 65.5
     },
     "001309": {
       "code": "001309",
@@ -117,9 +117,9 @@
       "as_of": "2026-12-18",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -27.0,
+      "composite_score": -28.7,
       "coverage": 50.0,
-      "confluence": 78.1,
+      "confluence": 78.6,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -137,13 +137,13 @@
           "available": true,
           "score": -34.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 40.26 (weak)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bullish；RSI 39.87 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": -16.6,
+          "score": -20.7,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.02898；20日相对强弱 -0.001571。"
+          "evidence": "5日相对强弱 -0.033117；20日相对强弱 -0.005859。"
         },
         "industry": {
           "available": false,
@@ -170,12 +170,12 @@
           {
             "layer": "technical",
             "score": -34.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 40.26 (weak)；量能 contraction；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 39.87 (weak)；量能 contraction；20日结构 inside_range。"
           },
           {
             "layer": "relative_strength",
-            "score": -16.6,
-            "evidence": "5日相对强弱 -0.02898；20日相对强弱 -0.001571。"
+            "score": -20.7,
+            "evidence": "5日相对强弱 -0.033117；20日相对强弱 -0.005859。"
           }
         ]
       },
@@ -194,7 +194,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 13.5,
+      "negative_direction_mass": 14.3,
       "conflict_score": 0.0
     },
     "300308": {
@@ -206,7 +206,7 @@
       "as_of": "2026-12-18",
       "base_bias": "bullish",
       "matrix_direction": "bullish",
-      "composite_score": 23.2,
+      "composite_score": 23.0,
       "coverage": 50.0,
       "confluence": 34.9,
       "available_layers": 2,
@@ -226,13 +226,13 @@
           "available": true,
           "score": -20.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 48.27 (neutral)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bullish；RSI 48.11 (neutral)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 87.9,
+          "score": 87.4,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.096014；20日相对强弱 0.153226。"
+          "evidence": "5日相对强弱 0.093902；20日相对强弱 0.150988。"
         },
         "industry": {
           "available": false,
@@ -256,15 +256,15 @@
         "positive": [
           {
             "layer": "relative_strength",
-            "score": 87.9,
-            "evidence": "5日相对强弱 0.096014；20日相对强弱 0.153226。"
+            "score": 87.4,
+            "evidence": "5日相对强弱 0.093902；20日相对强弱 0.150988。"
           }
         ],
         "negative": [
           {
             "layer": "technical",
             "score": -20.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 48.27 (neutral)；量能 contraction；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 48.11 (neutral)；量能 contraction；20日结构 inside_range。"
           }
         ]
       },
@@ -282,9 +282,9 @@
           "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
         }
       ],
-      "positive_direction_mass": 17.6,
+      "positive_direction_mass": 17.5,
       "negative_direction_mass": 6.0,
-      "conflict_score": 50.9
+      "conflict_score": 51.1
     },
     "002384": {
       "code": "002384",
@@ -295,9 +295,9 @@
       "as_of": "2026-12-18",
       "base_bias": "bullish",
       "matrix_direction": "bullish",
-      "composite_score": 23.6,
+      "composite_score": 23.2,
       "coverage": 50.0,
-      "confluence": 35.1,
+      "confluence": 35.0,
       "available_layers": 2,
       "opposing_weight_share": 60.0,
       "evidence_state": "insufficient",
@@ -315,13 +315,13 @@
           "available": true,
           "score": -20.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 46.17 (neutral)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bullish；RSI 45.88 (neutral)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 89.1,
+          "score": 88.1,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.091224；20日相对强弱 0.165831。"
+          "evidence": "5日相对强弱 0.087238；20日相对强弱 0.161541。"
         },
         "industry": {
           "available": false,
@@ -346,15 +346,15 @@
         "positive": [
           {
             "layer": "relative_strength",
-            "score": 89.1,
-            "evidence": "5日相对强弱 0.091224；20日相对强弱 0.165831。"
+            "score": 88.1,
+            "evidence": "5日相对强弱 0.087238；20日相对强弱 0.161541。"
           }
         ],
         "negative": [
           {
             "layer": "technical",
             "score": -20.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 46.17 (neutral)；量能 contraction；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 45.88 (neutral)；量能 contraction；20日结构 inside_range。"
           }
         ]
       },
@@ -372,9 +372,9 @@
           "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
         }
       ],
-      "positive_direction_mass": 17.8,
+      "positive_direction_mass": 17.6,
       "negative_direction_mass": 6.0,
-      "conflict_score": 50.4
+      "conflict_score": 50.8
     },
     "600667": {
       "code": "600667",
@@ -385,14 +385,14 @@
       "as_of": "2026-12-18",
       "base_bias": "neutral",
       "matrix_direction": "neutral",
-      "composite_score": -12.0,
+      "composite_score": -14.1,
       "coverage": 50.0,
-      "confluence": 17.9,
+      "confluence": 21.2,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "no_directional_thesis",
-      "attention_score": 58.2,
+      "attention_score": 58.4,
       "research_focus": "数据或证据覆盖不足，先补齐关键层。",
       "layers": {
         "event": {
@@ -405,13 +405,13 @@
           "available": true,
           "score": -34.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 43.2 (weak)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bullish；RSI 42.65 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 21.1,
+          "score": 15.7,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.005862；20日相对强弱 0.047605。"
+          "evidence": "5日相对强弱 -0.010887；20日相对强弱 0.042267。"
         },
         "industry": {
           "available": false,
@@ -435,15 +435,15 @@
         "positive": [
           {
             "layer": "relative_strength",
-            "score": 21.1,
-            "evidence": "5日相对强弱 -0.005862；20日相对强弱 0.047605。"
+            "score": 15.7,
+            "evidence": "5日相对强弱 -0.010887；20日相对强弱 0.042267。"
           }
         ],
         "negative": [
           {
             "layer": "technical",
             "score": -34.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 43.2 (weak)；量能 contraction；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 42.65 (weak)；量能 contraction；20日结构 inside_range。"
           }
         ]
       },
@@ -461,9 +461,9 @@
           "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
         }
       ],
-      "positive_direction_mass": 4.2,
+      "positive_direction_mass": 3.1,
       "negative_direction_mass": 10.2,
-      "conflict_score": 58.5
+      "conflict_score": 47.1
     },
     "000636": {
       "code": "000636",
@@ -472,17 +472,17 @@
       "role": "MLCC周期观察",
       "priority": 3,
       "as_of": "2026-12-18",
-      "base_bias": "bullish",
+      "base_bias": "neutral",
       "matrix_direction": "neutral",
-      "composite_score": 3.4,
+      "composite_score": 1.7,
       "coverage": 50.0,
-      "confluence": 5.0,
+      "confluence": 2.5,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
-      "thesis_state": "under_test",
-      "attention_score": 70.3,
-      "research_focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。",
+      "thesis_state": "no_directional_thesis",
+      "attention_score": 57.2,
+      "research_focus": "数据或证据覆盖不足，先补齐关键层。",
       "layers": {
         "event": {
           "available": false,
@@ -494,13 +494,13 @@
           "available": true,
           "score": -34.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 44.74 (weak)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bullish；RSI 44.23 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 59.4,
+          "score": 55.2,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.009525；20日相对强弱 0.141996。"
+          "evidence": "5日相对强弱 0.004199；20日相对强弱 0.135924。"
         },
         "industry": {
           "available": false,
@@ -524,15 +524,15 @@
         "positive": [
           {
             "layer": "relative_strength",
-            "score": 59.4,
-            "evidence": "5日相对强弱 0.009525；20日相对强弱 0.141996。"
+            "score": 55.2,
+            "evidence": "5日相对强弱 0.004199；20日相对强弱 0.135924。"
           }
         ],
         "negative": [
           {
             "layer": "technical",
             "score": -34.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 44.74 (weak)；量能 contraction；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 44.23 (weak)；量能 contraction；20日结构 inside_range。"
           }
         ]
       },
@@ -550,9 +550,9 @@
           "reason": "行业强弱与行业资金均非 fresh；该层暂不参与当前矩阵。"
         }
       ],
-      "positive_direction_mass": 11.9,
+      "positive_direction_mass": 11.0,
       "negative_direction_mass": 10.2,
-      "conflict_score": 92.4
+      "conflict_score": 96.0
     },
     "161226": {
       "code": "161226",
@@ -802,21 +802,21 @@
   "ranking": [
     "603986",
     "518880",
-    "000636",
     "161226",
     "001309",
     "517380",
     "300308",
     "002384",
-    "600667"
+    "600667",
+    "000636"
   ],
   "state_changes": [
     {
-      "code": "001309",
-      "name": "德明利",
+      "code": "000636",
+      "name": "风华高科",
       "field": "thesis_state",
-      "from": "no_directional_thesis",
-      "to": "supported"
+      "from": "under_test",
+      "to": "no_directional_thesis"
     }
   ],
   "methodology": {
