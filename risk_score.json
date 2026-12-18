@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T22:33:37+08:00",
-  "score": 46.4,
+  "generated_at": "2026-12-18T13:12:35+08:00",
+  "score": 42.8,
   "label": "balanced",
   "coverage": 100.0,
   "available_weight": 100,
@@ -25,16 +25,16 @@
       "evidence": "MA60 below/falling；MACD bullish；RSI neutral"
     },
     "leverage": {
-      "score": 53.1,
+      "score": 54.3,
       "weight": 15,
       "available": true,
-      "evidence": "两融20日Z 0.17"
+      "evidence": "两融20日Z 0.24"
     },
     "overseas": {
-      "score": 62.1,
+      "score": 23.4,
       "weight": 10,
       "available": true,
-      "evidence": "VIX 25.40；20日分位 65.0%"
+      "evidence": "VIX 20.38；20日分位 20.0%"
     },
     "concentration": {
       "score": 30.0,
@@ -50,14 +50,14 @@
       "evidence": "MA60 below/falling；MACD bullish；RSI neutral"
     },
     {
-      "component": "overseas",
-      "score": 62.1,
-      "evidence": "VIX 25.40；20日分位 65.0%"
+      "component": "leverage",
+      "score": 54.3,
+      "evidence": "两融20日Z 0.24"
     },
     {
-      "component": "leverage",
-      "score": 53.1,
-      "evidence": "两融20日Z 0.17"
+      "component": "valuation",
+      "score": 49.1,
+      "evidence": "沪深300滚动PE十年分位 49.1%"
     }
   ],
   "state_changes": [],
