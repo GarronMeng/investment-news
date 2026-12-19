@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T17:41:36+08:00",
-  "source_generated_at": "2026-12-19T17:41:36+08:00",
+  "generated_at": "2026-12-19T21:20:46+08:00",
+  "source_generated_at": "2026-12-19T21:20:46+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -25,7 +25,7 @@
       "cross_age": 15
     },
     "volume": {
-      "ratio20": 2.203,
+      "ratio20": 2.204,
       "state": "expansion"
     },
     "breakout_20d": "inside_range",
