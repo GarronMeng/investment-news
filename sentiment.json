@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T13:11:39+08:00",
+  "generated_at": "2026-12-21T13:27:11+08:00",
   "timezone": "Asia/Shanghai",
   "states": {
     "overseas_risk": {
       "title": "海外风险",
-      "level": "elevated",
-      "label": "偏高",
-      "tone": "warning",
+      "level": "normal",
+      "label": "正常",
+      "tone": "neutral",
       "status": "fresh",
       "summary": "用于校准海外风险环境，不直接触发A股买卖。",
       "metric_id": "vix"
@@ -17,7 +17,7 @@
       "level": "stable",
       "label": "中性",
       "tone": "neutral",
-      "status": "fresh",
+      "status": "stale",
       "summary": "观察融资余额5日变化与20日位置，资金流不在本阶段计分。",
       "metric_id": "margin_balance"
     }
@@ -26,19 +26,19 @@
     {
       "id": "vix",
       "label": "VIX海外风险",
-      "value": 20.38,
+      "value": 17.39,
       "unit": "点",
-      "as_of": "2026-12-17",
-      "lag_days": 1,
+      "as_of": "2026-12-18",
+      "lag_days": 3,
       "status": "fresh",
       "confidence": "medium",
       "source": "OpenBB/YFinance",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "change_1d_pct": -14.26,
-      "percentile_20d": 20.0,
-      "level": "elevated",
-      "state_label": "偏高",
-      "tone": "warning",
+      "change_1d_pct": -14.67,
+      "percentile_20d": 5.0,
+      "level": "normal",
+      "state_label": "正常",
+      "tone": "neutral",
       "sample_size": 20
     },
     {
@@ -49,8 +49,8 @@
       "financing_buy_amount": 1383.41,
       "unit": "亿元",
       "as_of": "2026-12-16",
-      "lag_days": 2,
-      "status": "fresh",
+      "lag_days": 5,
+      "status": "stale",
       "confidence": "high",
       "source": "SSE+SZSE via AKShare",
       "source_url": "https://www.sse.com.cn/market/othersdata/margin/sum/",
@@ -60,7 +60,8 @@
       "level": "stable",
       "state_label": "中性",
       "tone": "neutral",
-      "sample_size": 20
+      "sample_size": 20,
+      "error": "SZSE margin snapshot unavailable: 2026-12-18: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')); 2026-12-17: HTTPSConnectionPool(host='www.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowRepo"
     }
   ],
   "history": {
@@ -247,7 +248,9 @@
       }
     ]
   },
-  "warnings": [],
+  "warnings": [
+    "Margin refresh failed: SZSE margin snapshot unavailable: 2026-12-18: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')); 2026-12-17: HTTPSConnectionPool(host='www.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=1837_xxpl&txtDate=2026-12-17&tab1PAGENO=1&random=0.7425245522795993 (Caused by NewConnectionError(\"HTTPSConnection(host='www.szse.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); 2026-12-16: HTTPSConnectionPool(host='www.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=1837_xxpl&txtDate=2026-12-16&tab1PAGENO=1&random=0.7425245522795993 (Caused by NewConnectionError(\"HTTPSConnection(host='www.szse.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  ],
   "methodology": {
     "vix": "优先使用OpenBB/YFinance标准化接口，限流或失败时切换CBOE官方历史数据；显示最新值、单日变化和20日分位。",
     "margin_balance": "AKShare封装上交所与深交所官方汇总；合并融资余额，显示1日/5日变化和20日Z-score。",
