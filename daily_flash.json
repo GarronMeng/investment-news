@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T15:55:55+08:00",
+  "generated_at": "2026-12-21T18:53:46+08:00",
   "timezone": "Asia/Shanghai",
   "title": "Daily Flash · 每日投资驾驶舱",
-  "core_conclusion": "A股状态为 Risk-on，上涨家数占比 96.5%，风险温度 41/100（balanced）。沪深300 PE-TTM 13.14；10年分位 49.1%；强势：半导体设备、半导体材料、集成电路制造；弱势：水产养殖、国有大型银行Ⅲ、电信运营商。研究复核优先关注 兆易创新、中际旭创、黄金ETF华安；该排序代表证据变化与复核优先级，不代表交易优先级。资金/期指：融资余额21932亿元，5日+0.15%（stale）；南向成交净买额-5.1亿元。 主线财报已确认披露 21/21 个研究样本。",
+  "core_conclusion": "A股状态为 Risk-on，上涨家数占比 96.5%，风险温度 41/100（balanced）。沪深300 PE-TTM 13.14；10年分位 49.1%；强势：半导体设备、半导体材料、集成电路制造；弱势：水产养殖、国有大型银行Ⅲ、电信运营商。研究复核优先关注 兆易创新、中际旭创、黄金ETF华安；该排序代表证据变化与复核优先级，不代表交易优先级。资金/期指：融资余额21932亿元，5日+0.15%（stale）；南向成交净买额+13.5亿元。 主线财报已确认披露 21/21 个研究样本。",
   "market": {
     "regime": {
       "label": "Risk-on",
       "code": "risk_on",
-      "score": 85.3,
+      "score": 85.0,
       "components": {
         "breadth": 100.0,
-        "indices": 52.0,
+        "indices": 50.9,
         "limit_structure": 98.2
       },
       "methodology": "市场广度55% + 核心指数30% + 涨跌停结构15%；仅用于状态分类，不是收益概率。"
@@ -79,16 +79,16 @@
       {
         "name": "恒生指数",
         "code": null,
-        "value": 22218.13,
-        "change_pct": 0.96,
+        "value": 22214.8,
+        "change_pct": 0.95,
         "status": "fresh",
         "source": "腾讯行情"
       },
       {
         "name": "恒生科技指数",
         "code": null,
-        "value": 3646.83,
-        "change_pct": 2.65,
+        "value": 3642.78,
+        "change_pct": 2.53,
         "status": "fresh",
         "source": "腾讯行情"
       }
@@ -122,18 +122,18 @@
       "southbound": {
         "status": "fresh",
         "as_of": "2026-12-21",
-        "net_buy_cny_100m": -5.08,
+        "net_buy_cny_100m": 13.51,
         "net_inflow_cny_100m": 840.0,
-        "closed": false,
+        "closed": true,
         "legs": [
           {
             "name": "港股通(沪)",
-            "net_buy_cny_100m": -3.6712849999999997,
+            "net_buy_cny_100m": 14.788964000000002,
             "net_inflow_cny_100m": 420.0
           },
           {
             "name": "港股通(深)",
-            "net_buy_cny_100m": -1.405443,
+            "net_buy_cny_100m": -1.2794299999999998,
             "net_inflow_cny_100m": 420.0
           }
         ],
@@ -407,10 +407,10 @@
       "symbol": "^HSI",
       "group": "港股",
       "unit": "index",
-      "value": 22212.8496,
-      "raw_value": 22212.8496,
+      "value": 22214.8008,
+      "raw_value": 22214.8008,
       "previous_close": 22006.6406,
-      "change_pct": 0.94,
+      "change_pct": 0.95,
       "as_of": "2026-12-21T09:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -449,11 +449,11 @@
       "symbol": "^VIX",
       "group": "风险",
       "unit": "index",
-      "value": 17.39,
-      "raw_value": 17.39,
-      "previous_close": 20.38,
-      "change_pct": -14.67,
-      "as_of": "2026-12-18T16:00:00+08:00",
+      "value": 17.7,
+      "raw_value": 17.7,
+      "previous_close": 17.39,
+      "change_pct": 1.78,
+      "as_of": "2026-12-21T16:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -477,10 +477,10 @@
       "symbol": "DX-Y.NYB",
       "group": "汇率",
       "unit": "index",
-      "value": 106.331,
-      "raw_value": 106.331,
+      "value": 106.179,
+      "raw_value": 106.179,
       "previous_close": 106.29,
-      "change_pct": 0.04,
+      "change_pct": -0.1,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -491,11 +491,11 @@
       "symbol": "CNH=X",
       "group": "汇率",
       "unit": "fx",
-      "value": 6.7113,
-      "raw_value": 6.7113,
+      "value": 6.7087,
+      "raw_value": 6.7087,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-12-21T15:55:49+08:00",
+      "as_of": "2026-12-21T18:53:39+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -505,10 +505,10 @@
       "symbol": "GC=F",
       "group": "商品",
       "unit": "usd",
-      "value": 3670.8999,
-      "raw_value": 3670.8999,
+      "value": 3661.8,
+      "raw_value": 3661.8,
       "previous_close": 3677.8999,
-      "change_pct": -0.19,
+      "change_pct": -0.44,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -519,10 +519,10 @@
       "symbol": "SI=F",
       "group": "商品",
       "unit": "usd",
-      "value": 43.055,
-      "raw_value": 43.055,
+      "value": 42.9,
+      "raw_value": 42.9,
       "previous_close": 42.746,
-      "change_pct": 0.72,
+      "change_pct": 0.36,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -533,10 +533,10 @@
       "symbol": "CL=F",
       "group": "商品",
       "unit": "usd",
-      "value": 80.54,
-      "raw_value": 80.54,
+      "value": 80.74,
+      "raw_value": 80.74,
       "previous_close": 81.25,
-      "change_pct": -0.87,
+      "change_pct": -0.63,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -547,10 +547,10 @@
       "symbol": "BZ=F",
       "group": "商品",
       "unit": "usd",
-      "value": 87.54,
-      "raw_value": 87.54,
+      "value": 87.85,
+      "raw_value": 87.85,
       "previous_close": 90.02,
-      "change_pct": -2.75,
+      "change_pct": -2.41,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -622,7 +622,7 @@
   "dimensions": [
     {
       "name": "A股盘面",
-      "score": 85.3,
+      "score": 85.0,
       "label": "偏多",
       "weight": 5,
       "evidence": "Market Regime=risk_on"
@@ -636,14 +636,14 @@
     },
     {
       "name": "美债 / 美元",
-      "score": -1.6,
+      "score": -0.2,
       "label": "中性",
       "weight": 5,
       "evidence": "收益率与美元上行对长久期风险资产偏压制"
     },
     {
       "name": "商品避险",
-      "score": -11.6,
+      "score": -11.7,
       "label": "中性",
       "weight": 3,
       "evidence": "黄金/白银/原油组合变化"
@@ -861,17 +861,17 @@
     }
   ],
   "sources": {
-    "market_state": "2026-12-21T15:54:07+08:00",
+    "market_state": "2026-12-21T18:52:53+08:00",
     "risk": "2026-12-21T15:55:14+08:00",
     "valuation": "2026-12-21T15:55:13+08:00",
     "decision_matrix": "2026-12-21T15:55:14+08:00",
-    "global_markets": "2026-12-21T15:55:50+08:00",
-    "catalysts": "2026-12-21T15:55:53+08:00",
+    "global_markets": "2026-12-21T18:53:40+08:00",
+    "catalysts": "2026-12-21T18:53:44+08:00",
     "ai_signals": "2026-08-26 13:33",
     "sentiment": "2026-12-21T13:27:11+08:00",
-    "market_extras": "2026-12-21T15:55:51+08:00",
-    "macro_calendar": "2026-12-21T15:55:54+08:00",
-    "theme_earnings": "2026-12-21T15:55:55+08:00"
+    "market_extras": "2026-12-21T18:53:41+08:00",
+    "macro_calendar": "2026-12-21T18:53:44+08:00",
+    "theme_earnings": "2026-12-21T18:53:45+08:00"
   },
   "boundary": "Daily Flash用于信息压缩、研究排序与条件验证；缺失数据保持缺失，不生成无条件买卖、仓位或止损指令。",
   "integrity": {
