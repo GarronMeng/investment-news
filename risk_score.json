@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T10:30:10+08:00",
-  "score": 42.8,
+  "generated_at": "2026-12-21T13:28:08+08:00",
+  "score": 41.3,
   "label": "balanced",
   "coverage": 100.0,
   "available_weight": 100,
@@ -31,10 +31,10 @@
       "evidence": "两融20日Z 0.24"
     },
     "overseas": {
-      "score": 23.4,
+      "score": 9.1,
       "weight": 10,
       "available": true,
-      "evidence": "VIX 20.38；20日分位 20.0%"
+      "evidence": "VIX 17.39；20日分位 5.0%"
     },
     "concentration": {
       "score": 30.0,
