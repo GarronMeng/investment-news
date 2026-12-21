@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T15:55:15+08:00",
+  "generated_at": "2026-12-21T15:55:55+08:00",
   "timezone": "Asia/Shanghai",
   "title": "Daily Flash · 每日投资驾驶舱",
-  "core_conclusion": "A股状态为 Risk-on，上涨家数占比 96.5%，风险温度 41/100（balanced）。沪深300 PE-TTM 13.14；10年分位 49.1%；强势：半导体设备、半导体材料、集成电路制造；弱势：水产养殖、国有大型银行Ⅲ、电信运营商。研究复核优先关注 兆易创新、中际旭创、太极实业；该排序代表证据变化与复核优先级，不代表交易优先级。资金/期指：融资余额21932亿元，5日+0.15%（stale）；南向成交净买额-5.4亿元。 主线财报已确认披露 21/21 个研究样本。",
+  "core_conclusion": "A股状态为 Risk-on，上涨家数占比 96.5%，风险温度 41/100（balanced）。沪深300 PE-TTM 13.14；10年分位 49.1%；强势：半导体设备、半导体材料、集成电路制造；弱势：水产养殖、国有大型银行Ⅲ、电信运营商。研究复核优先关注 兆易创新、中际旭创、黄金ETF华安；该排序代表证据变化与复核优先级，不代表交易优先级。资金/期指：融资余额21932亿元，5日+0.15%（stale）；南向成交净买额-5.1亿元。 主线财报已确认披露 21/21 个研究样本。",
   "market": {
     "regime": {
       "label": "Risk-on",
@@ -122,18 +122,18 @@
       "southbound": {
         "status": "fresh",
         "as_of": "2026-12-21",
-        "net_buy_cny_100m": -5.37,
+        "net_buy_cny_100m": -5.08,
         "net_inflow_cny_100m": 840.0,
         "closed": false,
         "legs": [
           {
             "name": "港股通(沪)",
-            "net_buy_cny_100m": -4.220633,
+            "net_buy_cny_100m": -3.6712849999999997,
             "net_inflow_cny_100m": 420.0
           },
           {
             "name": "港股通(深)",
-            "net_buy_cny_100m": -1.146863,
+            "net_buy_cny_100m": -1.405443,
             "net_inflow_cny_100m": 420.0
           }
         ],
@@ -407,8 +407,8 @@
       "symbol": "^HSI",
       "group": "港股",
       "unit": "index",
-      "value": 22213.7695,
-      "raw_value": 22213.7695,
+      "value": 22212.8496,
+      "raw_value": 22212.8496,
       "previous_close": 22006.6406,
       "change_pct": 0.94,
       "as_of": "2026-12-21T09:30:00+08:00",
@@ -477,8 +477,8 @@
       "symbol": "DX-Y.NYB",
       "group": "汇率",
       "unit": "index",
-      "value": 106.332,
-      "raw_value": 106.332,
+      "value": 106.331,
+      "raw_value": 106.331,
       "previous_close": 106.29,
       "change_pct": 0.04,
       "as_of": "2026-12-21T13:00:00+08:00",
@@ -491,11 +491,11 @@
       "symbol": "CNH=X",
       "group": "汇率",
       "unit": "fx",
-      "value": 6.7112,
-      "raw_value": 6.7112,
+      "value": 6.7113,
+      "raw_value": 6.7113,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-12-21T15:55:09+08:00",
+      "as_of": "2026-12-21T15:55:49+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -505,10 +505,10 @@
       "symbol": "GC=F",
       "group": "商品",
       "unit": "usd",
-      "value": 3669.6001,
-      "raw_value": 3669.6001,
+      "value": 3670.8999,
+      "raw_value": 3670.8999,
       "previous_close": 3677.8999,
-      "change_pct": -0.23,
+      "change_pct": -0.19,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -519,10 +519,10 @@
       "symbol": "SI=F",
       "group": "商品",
       "unit": "usd",
-      "value": 43.035,
-      "raw_value": 43.035,
+      "value": 43.055,
+      "raw_value": 43.055,
       "previous_close": 42.746,
-      "change_pct": 0.68,
+      "change_pct": 0.72,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -533,10 +533,10 @@
       "symbol": "CL=F",
       "group": "商品",
       "unit": "usd",
-      "value": 80.51,
-      "raw_value": 80.51,
+      "value": 80.54,
+      "raw_value": 80.54,
       "previous_close": 81.25,
-      "change_pct": -0.91,
+      "change_pct": -0.87,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -547,10 +547,10 @@
       "symbol": "BZ=F",
       "group": "商品",
       "unit": "usd",
-      "value": 87.55,
-      "raw_value": 87.55,
+      "value": 87.54,
+      "raw_value": 87.54,
       "previous_close": 90.02,
-      "change_pct": -2.74,
+      "change_pct": -2.75,
       "as_of": "2026-12-21T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -643,7 +643,7 @@
     },
     {
       "name": "商品避险",
-      "score": -12.0,
+      "score": -11.6,
       "label": "中性",
       "weight": 3,
       "evidence": "黄金/白银/原油组合变化"
@@ -676,7 +676,7 @@
         "德明利"
       ],
       "direction": "mixed",
-      "score": -16.3,
+      "score": -16.4,
       "event_score": null,
       "technical_score": -27.0,
       "industry_score": null
@@ -706,7 +706,7 @@
         "东山精密"
       ],
       "direction": "neutral",
-      "score": 12.8,
+      "score": 14.0,
       "event_score": null,
       "technical_score": -20.0,
       "industry_score": null
@@ -721,9 +721,9 @@
         "太极实业"
       ],
       "direction": "neutral",
-      "score": -18.2,
+      "score": -8.3,
       "event_score": null,
-      "technical_score": -34.0,
+      "technical_score": -20.0,
       "industry_score": null
     },
     {
@@ -736,7 +736,7 @@
         "风华高科"
       ],
       "direction": "neutral",
-      "score": -5.0,
+      "score": -4.4,
       "event_score": null,
       "technical_score": -20.0,
       "industry_score": null
@@ -798,10 +798,10 @@
       "name": "兆易创新",
       "thesis_state": "under_test",
       "direction": "neutral",
-      "attention_score": 74.4,
-      "composite_score": 3.6,
-      "confluence": 5.3,
-      "conflict_score": 87.1,
+      "attention_score": 74.3,
+      "composite_score": 3.3,
+      "confluence": 5.0,
+      "conflict_score": 87.8,
       "focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。"
     },
     {
@@ -811,19 +811,8 @@
       "direction": "neutral",
       "attention_score": 73.0,
       "composite_score": 9.6,
-      "confluence": 14.3,
-      "conflict_score": 71.5,
-      "focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "thesis_state": "under_test",
-      "direction": "neutral",
-      "attention_score": 71.8,
-      "composite_score": -18.2,
-      "confluence": 27.4,
-      "conflict_score": 0.0,
+      "confluence": 14.5,
+      "conflict_score": 71.3,
       "focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。"
     },
     {
@@ -842,10 +831,21 @@
       "name": "东山精密",
       "thesis_state": "under_test",
       "direction": "neutral",
-      "attention_score": 71.3,
-      "composite_score": 12.8,
-      "confluence": 19.1,
-      "conflict_score": 65.3,
+      "attention_score": 71.4,
+      "composite_score": 14.0,
+      "confluence": 21.1,
+      "conflict_score": 63.1,
+      "focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。"
+    },
+    {
+      "code": "600667",
+      "name": "太极实业",
+      "thesis_state": "under_test",
+      "direction": "neutral",
+      "attention_score": 70.8,
+      "composite_score": -8.3,
+      "confluence": 12.5,
+      "conflict_score": 0.0,
       "focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。"
     },
     {
@@ -853,25 +853,25 @@
       "name": "风华高科",
       "thesis_state": "under_test",
       "direction": "neutral",
-      "attention_score": 70.5,
-      "composite_score": -5.0,
-      "confluence": 7.4,
-      "conflict_score": 73.9,
+      "attention_score": 70.4,
+      "composite_score": -4.4,
+      "confluence": 6.5,
+      "conflict_score": 77.8,
       "focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。"
     }
   ],
   "sources": {
     "market_state": "2026-12-21T15:54:07+08:00",
-    "risk": "2026-12-21T13:58:45+08:00",
-    "valuation": "2026-12-21T13:58:44+08:00",
-    "decision_matrix": "2026-12-21T13:58:45+08:00",
-    "global_markets": "2026-12-21T15:55:10+08:00",
-    "catalysts": "2026-12-21T15:55:13+08:00",
+    "risk": "2026-12-21T15:55:14+08:00",
+    "valuation": "2026-12-21T15:55:13+08:00",
+    "decision_matrix": "2026-12-21T15:55:14+08:00",
+    "global_markets": "2026-12-21T15:55:50+08:00",
+    "catalysts": "2026-12-21T15:55:53+08:00",
     "ai_signals": "2026-08-26 13:33",
     "sentiment": "2026-12-21T13:27:11+08:00",
-    "market_extras": "2026-12-21T15:55:11+08:00",
-    "macro_calendar": "2026-12-21T15:55:14+08:00",
-    "theme_earnings": "2026-12-21T15:55:15+08:00"
+    "market_extras": "2026-12-21T15:55:51+08:00",
+    "macro_calendar": "2026-12-21T15:55:54+08:00",
+    "theme_earnings": "2026-12-21T15:55:55+08:00"
   },
   "boundary": "Daily Flash用于信息压缩、研究排序与条件验证；缺失数据保持缺失，不生成无条件买卖、仓位或止损指令。",
   "integrity": {
