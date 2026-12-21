@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T13:58:44+08:00",
-  "source_generated_at": "2026-12-21T13:58:44+08:00",
+  "generated_at": "2026-12-21T15:55:13+08:00",
+  "source_generated_at": "2026-12-21T15:55:13+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -39,24 +39,24 @@
       "as_of": "2026-12-21",
       "source_status": "fresh",
       "observations": 140,
-      "close": 225.87,
+      "close": 225.73,
       "ma60": {
-        "value": 264.8208,
+        "value": 264.8185,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.010112
+        "slope_pct": -0.010121
       },
-      "rsi14": 46.34,
+      "rsi14": 46.26,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -6.54964,
-        "dea": -9.09308,
-        "hist": 5.08688,
+        "dif": -6.56081,
+        "dea": -9.09531,
+        "hist": 5.06901,
         "state": "bullish",
         "cross_age": 16
       },
       "volume": {
-        "ratio20": 0.447,
+        "ratio20": 0.552,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -69,24 +69,24 @@
       "as_of": "2026-12-21",
       "source_status": "fresh",
       "observations": 140,
-      "close": 168.79,
+      "close": 168.91,
       "ma60": {
-        "value": 206.6908,
+        "value": 206.6928,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.01008
+        "slope_pct": -0.01007
       },
-      "rsi14": 39.58,
+      "rsi14": 39.68,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -6.8391,
-        "dea": -7.34929,
-        "hist": 1.02037,
+        "dif": -6.82953,
+        "dea": -7.34737,
+        "hist": 1.03569,
         "state": "bullish",
         "cross_age": 16
       },
       "volume": {
-        "ratio20": 0.514,
+        "ratio20": 0.649,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -99,24 +99,24 @@
       "as_of": "2026-12-21",
       "source_status": "fresh",
       "observations": 140,
-      "close": 445.48,
+      "close": 445.58,
       "ma60": {
-        "value": 559.0162,
+        "value": 559.0178,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.014136
+        "slope_pct": -0.014134
       },
-      "rsi14": 46.58,
+      "rsi14": 46.6,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -18.55397,
-        "dea": -27.04343,
-        "hist": 16.97892,
+        "dif": -18.546,
+        "dea": -27.04183,
+        "hist": 16.99168,
         "state": "bullish",
         "cross_age": 20
       },
       "volume": {
-        "ratio20": 0.402,
+        "ratio20": 0.525,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -129,24 +129,24 @@
       "as_of": "2026-12-21",
       "source_status": "fresh",
       "observations": 140,
-      "close": 77.82,
+      "close": 78.21,
       "ma60": {
-        "value": 103.0935,
+        "value": 103.1,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.018771
+        "slope_pct": -0.018709
       },
-      "rsi14": 45.03,
+      "rsi14": 45.43,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -3.93914,
-        "dea": -5.61711,
-        "hist": 3.35594,
+        "dif": -3.90803,
+        "dea": -5.61089,
+        "hist": 3.40572,
         "state": "bullish",
         "cross_age": 29
       },
       "volume": {
-        "ratio20": 0.491,
+        "ratio20": 0.608,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -159,24 +159,24 @@
       "as_of": "2026-12-21",
       "source_status": "fresh",
       "observations": 140,
-      "close": 11.9,
+      "close": 11.94,
       "ma60": {
-        "value": 13.7427,
+        "value": 13.7433,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.010275
+        "slope_pct": -0.010227
       },
-      "rsi14": 44.83,
-      "rsi_zone": "weak",
+      "rsi14": 45.29,
+      "rsi_zone": "neutral",
       "macd": {
-        "dif": -0.31234,
-        "dea": -0.36835,
-        "hist": 0.11203,
+        "dif": -0.30915,
+        "dea": -0.36771,
+        "hist": 0.11714,
         "state": "bullish",
         "cross_age": 16
       },
       "volume": {
-        "ratio20": 0.517,
+        "ratio20": 0.657,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -189,24 +189,24 @@
       "as_of": "2026-12-21",
       "source_status": "fresh",
       "observations": 140,
-      "close": 30.26,
+      "close": 30.3,
       "ma60": {
-        "value": 36.213,
+        "value": 36.2137,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.012696
+        "slope_pct": -0.012678
       },
-      "rsi14": 45.54,
+      "rsi14": 45.7,
       "rsi_zone": "neutral",
       "macd": {
-        "dif": -0.83927,
-        "dea": -1.05464,
-        "hist": 0.43074,
+        "dif": -0.83608,
+        "dea": -1.05401,
+        "hist": 0.43585,
         "state": "bullish",
         "cross_age": 29
       },
       "volume": {
-        "ratio20": 0.341,
+        "ratio20": 0.44,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -309,8 +309,8 @@
       "code": "600667",
       "name": "太极实业",
       "field": "rsi_zone",
-      "from": "neutral",
-      "to": "weak"
+      "from": "weak",
+      "to": "neutral"
     }
   ],
   "methodology": {
