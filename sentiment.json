@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T13:27:11+08:00",
+  "generated_at": "2026-12-22T14:38:41+08:00",
   "timezone": "Asia/Shanghai",
   "states": {
     "overseas_risk": {
@@ -17,7 +17,7 @@
       "level": "stable",
       "label": "中性",
       "tone": "neutral",
-      "status": "stale",
+      "status": "fresh",
       "summary": "观察融资余额5日变化与20日位置，资金流不在本阶段计分。",
       "metric_id": "margin_balance"
     }
@@ -26,15 +26,15 @@
     {
       "id": "vix",
       "label": "VIX海外风险",
-      "value": 17.39,
+      "value": 17.0,
       "unit": "点",
-      "as_of": "2026-12-18",
-      "lag_days": 3,
+      "as_of": "2026-12-21",
+      "lag_days": 1,
       "status": "fresh",
       "confidence": "medium",
       "source": "OpenBB/YFinance",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "change_1d_pct": -14.67,
+      "change_1d_pct": -2.24,
       "percentile_20d": 5.0,
       "level": "normal",
       "state_label": "正常",
@@ -44,34 +44,27 @@
     {
       "id": "margin_balance",
       "label": "A股杠杆情绪",
-      "value": 21931.92,
-      "total_margin_balance": 22226.54,
-      "financing_buy_amount": 1383.41,
+      "value": 21901.04,
+      "total_margin_balance": 22186.6,
+      "financing_buy_amount": 1328.1,
       "unit": "亿元",
-      "as_of": "2026-12-16",
-      "lag_days": 5,
-      "status": "stale",
+      "as_of": "2026-12-18",
+      "lag_days": 4,
+      "status": "fresh",
       "confidence": "high",
       "source": "SSE+SZSE via AKShare",
       "source_url": "https://www.sse.com.cn/market/othersdata/margin/sum/",
-      "change_1d_pct": -0.03,
-      "change_5d_pct": 0.15,
-      "zscore_20d": 0.24,
+      "change_1d_pct": -0.14,
+      "change_5d_pct": -0.39,
+      "zscore_20d": 0.29,
       "level": "stable",
       "state_label": "中性",
       "tone": "neutral",
-      "sample_size": 20,
-      "error": "SZSE margin snapshot unavailable: 2026-12-18: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')); 2026-12-17: HTTPSConnectionPool(host='www.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowRepo"
+      "sample_size": 20
     }
   ],
   "history": {
     "margin_balance": [
-      {
-        "date": "2026-10-27",
-        "financing": 23731.96129148,
-        "total": 24019.62294388,
-        "buy": 1134.6371586599998
-      },
       {
         "date": "2026-10-28",
         "financing": 23752.60094566,
@@ -245,12 +238,16 @@
         "financing": 21931.91820657,
         "total": 22226.5403276,
         "buy": 1383.40605783
+      },
+      {
+        "date": "2026-12-18",
+        "financing": 21901.040838679997,
+        "total": 22186.60128006,
+        "buy": 1328.1013553900002
       }
     ]
   },
-  "warnings": [
-    "Margin refresh failed: SZSE margin snapshot unavailable: 2026-12-18: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')); 2026-12-17: HTTPSConnectionPool(host='www.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=1837_xxpl&txtDate=2026-12-17&tab1PAGENO=1&random=0.7425245522795993 (Caused by NewConnectionError(\"HTTPSConnection(host='www.szse.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); 2026-12-16: HTTPSConnectionPool(host='www.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=1837_xxpl&txtDate=2026-12-16&tab1PAGENO=1&random=0.7425245522795993 (Caused by NewConnectionError(\"HTTPSConnection(host='www.szse.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-  ],
+  "warnings": [],
   "methodology": {
     "vix": "优先使用OpenBB/YFinance标准化接口，限流或失败时切换CBOE官方历史数据；显示最新值、单日变化和20日分位。",
     "margin_balance": "AKShare封装上交所与深交所官方汇总；合并融资余额，显示1日/5日变化和20日Z-score。",
