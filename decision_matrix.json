@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T22:59:27+08:00",
+  "generated_at": "2026-12-22T23:04:46+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -806,29 +806,7 @@
     "000636",
     "518880"
   ],
-  "state_changes": [
-    {
-      "code": "603986",
-      "name": "兆易创新",
-      "field": "thesis_state",
-      "from": "supported",
-      "to": "no_directional_thesis"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "thesis_state",
-      "from": "supported",
-      "to": "no_directional_thesis"
-    },
-    {
-      "code": "518880",
-      "name": "黄金ETF华安",
-      "field": "thesis_state",
-      "from": "no_directional_thesis",
-      "to": "supported"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
