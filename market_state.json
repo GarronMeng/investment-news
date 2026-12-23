@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T15:50:38+08:00",
+  "generated_at": "2026-12-23T18:25:44+08:00",
   "timezone": "Asia/Shanghai",
   "breadth": {
     "total": 5578,
@@ -62,15 +62,15 @@
     {
       "symbol": "hkHSI",
       "name": "恒生指数",
-      "price": 22648.59,
-      "change_pct": 1.88,
+      "price": 22593.49,
+      "change_pct": 1.63,
       "source": "腾讯行情"
     },
     {
       "symbol": "hkHSTECH",
       "name": "恒生科技指数",
-      "price": 3605.38,
-      "change_pct": 1.68,
+      "price": 3592.58,
+      "change_pct": 1.32,
       "source": "腾讯行情"
     }
   ],
@@ -393,10 +393,10 @@
   "regime": {
     "label": "Risk-on",
     "code": "risk_on",
-    "score": 53.7,
+    "score": 52.2,
     "components": {
       "breadth": 100.0,
-      "indices": -53.3,
+      "indices": -58.3,
       "limit_structure": 98.2
     },
     "methodology": "市场广度55% + 核心指数30% + 涨跌停结构15%；仅用于状态分类，不是收益概率。"
