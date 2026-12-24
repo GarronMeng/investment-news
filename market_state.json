@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T22:51:48+08:00",
+  "generated_at": "2026-12-24T15:52:35+08:00",
   "timezone": "Asia/Shanghai",
   "breadth": {
     "total": 5578,
@@ -20,57 +20,57 @@
     {
       "symbol": "sh000001",
       "name": "上证指数",
-      "price": 3578.63,
-      "change_pct": -0.68,
+      "price": 3583.72,
+      "change_pct": 0.14,
       "source": "腾讯行情"
     },
     {
       "symbol": "sz399001",
       "name": "深证成指",
-      "price": 10437.29,
-      "change_pct": -1.73,
+      "price": 10478.06,
+      "change_pct": 0.39,
       "source": "腾讯行情"
     },
     {
       "symbol": "sz399006",
       "name": "创业板指",
-      "price": 2227.33,
-      "change_pct": -2.52,
+      "price": 2238.04,
+      "change_pct": 0.48,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000688",
       "name": "科创50",
-      "price": 1246.21,
-      "change_pct": -2.67,
+      "price": 1263.06,
+      "change_pct": 1.35,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000300",
       "name": "沪深300",
-      "price": 3929.45,
-      "change_pct": -0.68,
+      "price": 3929.5,
+      "change_pct": 0.0,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000905",
       "name": "中证500",
-      "price": 6376.7,
-      "change_pct": -1.67,
+      "price": 6411.65,
+      "change_pct": 0.55,
       "source": "腾讯行情"
     },
     {
       "symbol": "hkHSI",
       "name": "恒生指数",
-      "price": 22593.49,
-      "change_pct": 1.63,
+      "price": 22697.41,
+      "change_pct": 0.46,
       "source": "腾讯行情"
     },
     {
       "symbol": "hkHSTECH",
       "name": "恒生科技指数",
-      "price": 3592.58,
-      "change_pct": 1.32,
+      "price": 3621.78,
+      "change_pct": 0.81,
       "source": "腾讯行情"
     }
   ],
@@ -393,10 +393,10 @@
   "regime": {
     "label": "Risk-on",
     "code": "risk_on",
-    "score": 52.2,
+    "score": 80.2,
     "components": {
       "breadth": 100.0,
-      "indices": -58.3,
+      "indices": 34.8,
       "limit_structure": 98.2
     },
     "methodology": "市场广度55% + 核心指数30% + 涨跌停结构15%；仅用于状态分类，不是收益概率。"
