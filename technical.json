@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T14:17:10+08:00",
-  "source_generated_at": "2026-12-24T14:17:10+08:00",
+  "generated_at": "2026-12-24T14:30:03+08:00",
+  "source_generated_at": "2026-12-24T14:30:02+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -39,24 +39,24 @@
       "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 205.8,
+      "close": 205.69,
       "ma60": {
-        "value": 255.3695,
+        "value": 255.3677,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.012434
+        "slope_pct": -0.012441
       },
-      "rsi14": 37.21,
+      "rsi14": 37.16,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -8.3656,
-        "dea": -8.47254,
-        "hist": 0.21389,
+        "dif": -8.37437,
+        "dea": -8.4743,
+        "hist": 0.19985,
         "state": "bullish",
         "cross_age": 19
       },
       "volume": {
-        "ratio20": 0.38,
+        "ratio20": 0.392,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -69,24 +69,24 @@
       "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 151.07,
+      "close": 151.2,
       "ma60": {
-        "value": 199.6599,
+        "value": 199.662,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.011716
+        "slope_pct": -0.011705
       },
-      "rsi14": 31.09,
+      "rsi14": 31.15,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -9.57402,
-        "dea": -8.05147,
-        "hist": -3.04509,
+        "dif": -9.56365,
+        "dea": -8.0494,
+        "hist": -3.0285,
         "state": "bearish",
         "cross_age": 2
       },
       "volume": {
-        "ratio20": 0.502,
+        "ratio20": 0.515,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -99,24 +99,24 @@
       "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 375.63,
+      "close": 377.51,
       "ma60": {
-        "value": 531.7123,
+        "value": 531.7437,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.016853
+        "slope_pct": -0.016795
       },
-      "rsi14": 35.5,
+      "rsi14": 35.94,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -25.68801,
-        "dea": -25.33452,
-        "hist": -0.70698,
+        "dif": -25.53804,
+        "dea": -25.30452,
+        "hist": -0.46703,
         "state": "bearish",
         "cross_age": 0
       },
       "volume": {
-        "ratio20": 0.588,
+        "ratio20": 0.602,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -129,24 +129,24 @@
       "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 67.26,
+      "close": 67.32,
       "ma60": {
-        "value": 96.7685,
+        "value": 96.7695,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.021197
+        "slope_pct": -0.021187
       },
-      "rsi14": 35.65,
+      "rsi14": 35.7,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -4.83105,
-        "dea": -5.088,
-        "hist": 0.5139,
+        "dif": -4.82626,
+        "dea": -5.08704,
+        "hist": 0.52156,
         "state": "bullish",
         "cross_age": null
       },
       "volume": {
-        "ratio20": 0.5,
+        "ratio20": 0.513,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -176,7 +176,7 @@
         "cross_age": 1
       },
       "volume": {
-        "ratio20": 0.451,
+        "ratio20": 0.467,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -189,24 +189,24 @@
       "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 27.06,
+      "close": 27.08,
       "ma60": {
-        "value": 34.6582,
+        "value": 34.6585,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.015006
+        "slope_pct": -0.014996
       },
-      "rsi14": 36.35,
+      "rsi14": 36.44,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -1.24652,
-        "dea": -1.0895,
-        "hist": -0.31404,
+        "dif": -1.24493,
+        "dea": -1.08918,
+        "hist": -0.31149,
         "state": "bearish",
         "cross_age": 1
       },
       "volume": {
-        "ratio20": 0.279,
+        "ratio20": 0.288,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
