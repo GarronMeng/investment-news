@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T23:06:09+08:00",
-  "source_generated_at": "2026-12-23T23:06:09+08:00",
+  "generated_at": "2026-12-24T11:37:26+08:00",
+  "source_generated_at": "2026-12-24T11:37:26+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -36,27 +36,27 @@
     "603986": {
       "code": "603986",
       "name": "兆易创新",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 206.89,
+      "close": 206.73,
       "ma60": {
-        "value": 258.5848,
+        "value": 255.385,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.012426
+        "slope_pct": -0.012374
       },
-      "rsi14": 37.66,
+      "rsi14": 37.59,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -7.77392,
-        "dea": -8.4987,
-        "hist": 1.44955,
+        "dif": -8.29141,
+        "dea": -8.4577,
+        "hist": 0.33259,
         "state": "bullish",
-        "cross_age": 18
+        "cross_age": 19
       },
       "volume": {
-        "ratio20": 0.632,
+        "ratio20": 0.276,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -66,117 +66,117 @@
     "001309": {
       "code": "001309",
       "name": "德明利",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 151.35,
+      "close": 152.37,
       "ma60": {
-        "value": 202.0268,
+        "value": 199.6815,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.01163
+        "slope_pct": -0.011609
       },
-      "rsi14": 31.21,
+      "rsi14": 32.16,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -8.75491,
-        "dea": -7.67053,
-        "hist": -2.16876,
+        "dif": -9.47031,
+        "dea": -8.03073,
+        "hist": -2.87916,
         "state": "bearish",
-        "cross_age": 1
+        "cross_age": 2
       },
       "volume": {
-        "ratio20": 0.814,
-        "state": "normal"
+        "ratio20": 0.37,
+        "state": "contraction"
       },
-      "breakout_20d": "new_low_20d",
+      "breakout_20d": "inside_range",
       "data_quality": "usable",
       "condition_state": "conditions_not_met"
     },
     "300308": {
       "code": "300308",
       "name": "中际旭创",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 375.83,
+      "close": 374.38,
       "ma60": {
-        "value": 540.8268,
+        "value": 531.6915,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.016723
+        "slope_pct": -0.016891
       },
-      "rsi14": 35.52,
+      "rsi14": 35.33,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -23.4533,
-        "dea": -25.24338,
-        "hist": 3.58016,
-        "state": "bullish",
-        "cross_age": 22
+        "dif": -25.78773,
+        "dea": -25.35446,
+        "hist": -0.86653,
+        "state": "bearish",
+        "cross_age": 0
       },
       "volume": {
-        "ratio20": 1.086,
-        "state": "normal"
+        "ratio20": 0.417,
+        "state": "contraction"
       },
-      "breakout_20d": "new_low_20d",
+      "breakout_20d": "inside_range",
       "data_quality": "usable",
       "condition_state": "conditions_not_met"
     },
     "002384": {
       "code": "002384",
       "name": "东山精密",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 67.35,
+      "close": 67.33,
       "ma60": {
-        "value": 98.8642,
+        "value": 96.7697,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.02157
+        "slope_pct": -0.021186
       },
-      "rsi14": 35.72,
+      "rsi14": 35.71,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -4.53097,
-        "dea": -5.1518,
-        "hist": 1.24166,
+        "dif": -4.82547,
+        "dea": -5.08688,
+        "hist": 0.52283,
         "state": "bullish",
         "cross_age": null
       },
       "volume": {
-        "ratio20": 0.956,
-        "state": "normal"
+        "ratio20": 0.365,
+        "state": "contraction"
       },
-      "breakout_20d": "new_low_20d",
+      "breakout_20d": "inside_range",
       "data_quality": "usable",
       "condition_state": "conditions_not_met"
     },
     "600667": {
       "code": "600667",
       "name": "太极实业",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 10.92,
+      "close": 10.82,
       "ma60": {
-        "value": 13.4453,
+        "value": 13.2825,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.010973
+        "slope_pct": -0.012111
       },
-      "rsi14": 36.56,
+      "rsi14": 35.8,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -0.39191,
-        "dea": -0.36778,
-        "hist": -0.04826,
+        "dif": -0.43797,
+        "dea": -0.38182,
+        "hist": -0.1123,
         "state": "bearish",
-        "cross_age": 0
+        "cross_age": 1
       },
       "volume": {
-        "ratio20": 0.64,
+        "ratio20": 0.345,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -186,27 +186,27 @@
     "000636": {
       "code": "000636",
       "name": "风华高科",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source_status": "fresh",
       "observations": 140,
-      "close": 27.01,
+      "close": 27.07,
       "ma60": {
-        "value": 35.1862,
+        "value": 34.6583,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.014352
+        "slope_pct": -0.015001
       },
-      "rsi14": 36.12,
+      "rsi14": 36.39,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -1.12279,
-        "dea": -1.05023,
-        "hist": -0.14512,
+        "dif": -1.24572,
+        "dea": -1.08934,
+        "hist": -0.31276,
         "state": "bearish",
-        "cross_age": 0
+        "cross_age": 1
       },
       "volume": {
-        "ratio20": 0.51,
+        "ratio20": 0.209,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -304,7 +304,57 @@
       "condition_state": "partial_conditions"
     }
   },
-  "state_changes": [],
+  "state_changes": [
+    {
+      "code": "001309",
+      "name": "德明利",
+      "field": "volume",
+      "from": "normal",
+      "to": "contraction"
+    },
+    {
+      "code": "001309",
+      "name": "德明利",
+      "field": "breakout_20d",
+      "from": "new_low_20d",
+      "to": "inside_range"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "field": "macd",
+      "from": "bullish",
+      "to": "bearish"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "field": "volume",
+      "from": "normal",
+      "to": "contraction"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "field": "breakout_20d",
+      "from": "new_low_20d",
+      "to": "inside_range"
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "field": "volume",
+      "from": "normal",
+      "to": "contraction"
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "field": "breakout_20d",
+      "from": "new_low_20d",
+      "to": "inside_range"
+    }
+  ],
   "methodology": {
     "rsi14": "Wilder RSI(14)",
     "macd": "EMA12/EMA26 DIF, EMA9 signal, histogram=(DIF-DEA)*2",

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-23T23:06:09+08:00",
+  "generated_at": "2026-12-24T11:37:26+08:00",
   "timezone": "Asia/Shanghai",
   "benchmark": {
     "code": "510300",
@@ -1289,18 +1289,9 @@
       "kind": "stock",
       "status": "fresh",
       "source": "Yahoo Finance chart",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "observations": 140,
       "rows": [
-        {
-          "date": "2026-06-02",
-          "open": 471.0,
-          "high": 480.6600036621094,
-          "low": 448.1099853515625,
-          "close": 474.69000244140625,
-          "volume": 49019277.0,
-          "amount": null
-        },
         {
           "date": "2026-06-03",
           "open": 478.8900146484375,
@@ -2551,6 +2542,15 @@
           "close": 206.88999938964844,
           "volume": 20387349.0,
           "amount": null
+        },
+        {
+          "date": "2026-12-24",
+          "open": 208.47000122070312,
+          "high": 209.66000366210938,
+          "low": 206.0,
+          "close": 206.72999572753906,
+          "volume": 8678289.0,
+          "amount": null
         }
       ],
       "fallback_reason": "AKShare=stock_zh_a_hist 已在 1.20.46 更名为 stock_zh_a_hist_em，请改用 ak.stock_zh_a_hist_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_zh_a_hist_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename; Sina=stock_zh_a_daily 已在 1.20"
@@ -2562,18 +2562,9 @@
       "kind": "stock",
       "status": "fresh",
       "source": "Yahoo Finance chart",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "observations": 140,
       "rows": [
-        {
-          "date": "2026-06-02",
-          "open": 428.5714416503906,
-          "high": 436.8999938964844,
-          "low": 416.4285583496094,
-          "close": 432.78570556640625,
-          "volume": 15438311.0,
-          "amount": null
-        },
         {
           "date": "2026-06-03",
           "open": 428.5714416503906,
@@ -3818,11 +3809,20 @@
         },
         {
           "date": "2026-12-23",
-          "open": 178.35000610351562,
+          "open": 159.11000061035156,
           "high": 159.8800048828125,
           "low": 150.64999389648438,
           "close": 151.35000610351562,
-          "volume": 12092252.0,
+          "volume": 11939652.0,
+          "amount": null
+        },
+        {
+          "date": "2026-12-24",
+          "open": 178.35000610351562,
+          "high": 154.3300018310547,
+          "low": 150.0,
+          "close": 152.3699951171875,
+          "volume": 5329116.0,
           "amount": null
         }
       ],
@@ -3835,18 +3835,9 @@
       "kind": "stock",
       "status": "fresh",
       "source": "Yahoo Finance chart",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "observations": 140,
       "rows": [
-        {
-          "date": "2026-06-02",
-          "open": 1153.5999755859375,
-          "high": 1205.5799560546875,
-          "low": 1140.010009765625,
-          "close": 1191.81005859375,
-          "volume": 29006342.0,
-          "amount": null
-        },
         {
           "date": "2026-06-03",
           "open": 1220.0,
@@ -5091,11 +5082,20 @@
         },
         {
           "date": "2026-12-23",
-          "open": 467.9800109863281,
+          "open": 402.0,
           "high": 404.989990234375,
           "low": 373.5,
           "close": 375.8299865722656,
           "volume": 45378797.0,
+          "amount": null
+        },
+        {
+          "date": "2026-12-24",
+          "open": 467.9800109863281,
+          "high": 384.8999938964844,
+          "low": 374.3299865722656,
+          "close": 374.3800048828125,
+          "volume": 16818024.0,
           "amount": null
         }
       ],
@@ -5108,18 +5108,9 @@
       "kind": "stock",
       "status": "fresh",
       "source": "Yahoo Finance chart",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "observations": 140,
       "rows": [
-        {
-          "date": "2026-06-02",
-          "open": 200.0,
-          "high": 210.92999267578125,
-          "low": 196.89999389648438,
-          "close": 210.92999267578125,
-          "volume": 108148134.0,
-          "amount": null
-        },
         {
           "date": "2026-06-03",
           "open": 219.60000610351562,
@@ -6364,11 +6355,20 @@
         },
         {
           "date": "2026-12-23",
-          "open": 83.4000015258789,
+          "open": 71.7699966430664,
           "high": 72.27999877929688,
           "low": 66.80000305175781,
           "close": 67.3499984741211,
-          "volume": 118257452.0,
+          "volume": 117050152.0,
+          "amount": null
+        },
+        {
+          "date": "2026-12-24",
+          "open": 83.4000015258789,
+          "high": 68.9000015258789,
+          "low": 66.87999725341797,
+          "close": 67.33000183105469,
+          "volume": 43659057.0,
           "amount": null
         }
       ],
@@ -6381,18 +6381,9 @@
       "kind": "stock",
       "status": "fresh",
       "source": "Yahoo Finance chart",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "observations": 140,
       "rows": [
-        {
-          "date": "2026-06-02",
-          "open": 13.630000114440918,
-          "high": 14.9399995803833,
-          "low": 13.489999771118164,
-          "close": 14.9399995803833,
-          "volume": 390863475.0,
-          "amount": null
-        },
         {
           "date": "2026-06-03",
           "open": 15.0,
@@ -7643,6 +7634,15 @@
           "close": 10.920000076293945,
           "volume": 60498335.0,
           "amount": null
+        },
+        {
+          "date": "2026-12-24",
+          "open": 10.920000076293945,
+          "high": 11.079999923706055,
+          "low": 10.800000190734863,
+          "close": 10.819999694824219,
+          "volume": 31502240.0,
+          "amount": null
         }
       ],
       "fallback_reason": "AKShare=stock_zh_a_hist 已在 1.20.46 更名为 stock_zh_a_hist_em，请改用 ak.stock_zh_a_hist_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_zh_a_hist_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename; Sina=stock_zh_a_daily 已在 1.20"
@@ -7654,18 +7654,9 @@
       "kind": "stock",
       "status": "fresh",
       "source": "Yahoo Finance chart",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "observations": 140,
       "rows": [
-        {
-          "date": "2026-06-02",
-          "open": 53.47999954223633,
-          "high": 60.560001373291016,
-          "low": 52.5,
-          "close": 59.90999984741211,
-          "volume": 189966587.0,
-          "amount": null
-        },
         {
           "date": "2026-06-03",
           "open": 59.09000015258789,
@@ -8910,11 +8901,20 @@
         },
         {
           "date": "2026-12-23",
-          "open": 31.15999984741211,
+          "open": 28.280000686645508,
           "high": 28.549999237060547,
           "low": 26.81999969482422,
           "close": 27.010000228881836,
-          "volume": 41255759.0,
+          "volume": 40912269.0,
+          "amount": null
+        },
+        {
+          "date": "2026-12-24",
+          "open": 31.15999984741211,
+          "high": 27.5,
+          "low": 26.90999984741211,
+          "close": 27.06999969482422,
+          "volume": 16430789.0,
           "amount": null
         }
       ],
