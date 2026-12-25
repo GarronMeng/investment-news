@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T20:16:46+08:00",
+  "generated_at": "2026-12-25T22:46:05+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
     "confirmed": 0,
     "supported": 7,
     "contradicted": 0,
-    "conflicted": 0,
+    "conflicted": 2,
     "emerging": 0,
     "insufficient": 9,
     "top_attention": [
+      "161226",
+      "518880",
       "001309",
       "603986",
-      "300308",
-      "002384",
-      "600667"
+      "300308"
     ]
   },
   "assets": {
@@ -28,14 +28,14 @@
       "as_of": "2026-12-25",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -78.9,
+      "composite_score": -69.3,
       "coverage": 50.0,
-      "confluence": 93.7,
+      "confluence": 90.8,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 67.2,
+      "attention_score": 67.1,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -52,9 +52,9 @@
         },
         "relative_strength": {
           "available": true,
-          "score": -74.2,
+          "score": -50.3,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.096413；20日相对强弱 -0.091977。"
+          "evidence": "5日相对强弱 -0.087374；20日相对强弱 -0.035895。"
         },
         "industry": {
           "available": false,
@@ -84,8 +84,8 @@
           },
           {
             "layer": "relative_strength",
-            "score": -74.2,
-            "evidence": "5日相对强弱 -0.096413；20日相对强弱 -0.091977。"
+            "score": -50.3,
+            "evidence": "5日相对强弱 -0.087374；20日相对强弱 -0.035895。"
           }
         ]
       },
@@ -104,7 +104,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 39.4,
+      "negative_direction_mass": 34.7,
       "conflict_score": 0.0
     },
     "001309": {
@@ -116,9 +116,9 @@
       "as_of": "2026-12-25",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -89.0,
+      "composite_score": -85.8,
       "coverage": 50.0,
-      "confluence": 96.7,
+      "confluence": 95.7,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -140,9 +140,9 @@
         },
         "relative_strength": {
           "available": true,
-          "score": -93.6,
+          "score": -85.5,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.133593；20日相对强弱 -0.185775。"
+          "evidence": "5日相对强弱 -0.124555；20日相对强弱 -0.129693。"
         },
         "industry": {
           "available": false,
@@ -173,8 +173,8 @@
           },
           {
             "layer": "relative_strength",
-            "score": -93.6,
-            "evidence": "5日相对强弱 -0.133593；20日相对强弱 -0.185775。"
+            "score": -85.5,
+            "evidence": "5日相对强弱 -0.124555；20日相对强弱 -0.129693。"
           }
         ]
       },
@@ -193,7 +193,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 44.5,
+      "negative_direction_mass": 42.9,
       "conflict_score": 0.0
     },
     "300308": {
@@ -205,9 +205,9 @@
       "as_of": "2026-12-25",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -96.0,
+      "composite_score": -95.6,
       "coverage": 50.0,
-      "confluence": 98.8,
+      "confluence": 98.7,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -229,9 +229,9 @@
         },
         "relative_strength": {
           "available": true,
-          "score": -99.1,
+          "score": -98.0,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.184207；20日相对强弱 -0.311029。"
+          "evidence": "5日相对强弱 -0.175168；20日相对强弱 -0.254948。"
         },
         "industry": {
           "available": false,
@@ -261,8 +261,8 @@
           },
           {
             "layer": "relative_strength",
-            "score": -99.1,
-            "evidence": "5日相对强弱 -0.184207；20日相对强弱 -0.311029。"
+            "score": -98.0,
+            "evidence": "5日相对强弱 -0.175168；20日相对强弱 -0.254948。"
           }
         ]
       },
@@ -281,7 +281,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 48.0,
+      "negative_direction_mass": 47.8,
       "conflict_score": 0.0
     },
     "002384": {
@@ -293,14 +293,14 @@
       "as_of": "2026-12-25",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -94.8,
+      "composite_score": -92.5,
       "coverage": 50.0,
-      "confluence": 98.4,
+      "confluence": 97.8,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 63.6,
+      "attention_score": 63.5,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -317,9 +317,9 @@
         },
         "relative_strength": {
           "available": true,
-          "score": -95.9,
+          "score": -90.3,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.168271；20日相对强弱 -0.20944。"
+          "evidence": "5日相对强弱 -0.159232；20日相对强弱 -0.153358。"
         },
         "industry": {
           "available": false,
@@ -350,8 +350,8 @@
           },
           {
             "layer": "relative_strength",
-            "score": -95.9,
-            "evidence": "5日相对强弱 -0.168271；20日相对强弱 -0.20944。"
+            "score": -90.3,
+            "evidence": "5日相对强弱 -0.159232；20日相对强弱 -0.153358。"
           }
         ]
       },
@@ -370,7 +370,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 47.4,
+      "negative_direction_mass": 46.3,
       "conflict_score": 0.0
     },
     "600667": {
@@ -382,14 +382,14 @@
       "as_of": "2026-12-25",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -92.3,
+      "composite_score": -87.6,
       "coverage": 50.0,
-      "confluence": 97.7,
+      "confluence": 96.3,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 63.5,
+      "attention_score": 63.4,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -406,9 +406,9 @@
         },
         "relative_strength": {
           "available": true,
-          "score": -89.8,
+          "score": -78.1,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.111229；20日相对强弱 -0.159741。"
+          "evidence": "5日相对强弱 -0.102191；20日相对强弱 -0.10366。"
         },
         "industry": {
           "available": false,
@@ -438,8 +438,8 @@
           },
           {
             "layer": "relative_strength",
-            "score": -89.8,
-            "evidence": "5日相对强弱 -0.111229；20日相对强弱 -0.159741。"
+            "score": -78.1,
+            "evidence": "5日相对强弱 -0.102191；20日相对强弱 -0.10366。"
           }
         ]
       },
@@ -458,7 +458,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 46.2,
+      "negative_direction_mass": 43.8,
       "conflict_score": 0.0
     },
     "000636": {
@@ -470,14 +470,14 @@
       "as_of": "2026-12-25",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -91.7,
+      "composite_score": -86.2,
       "coverage": 50.0,
-      "confluence": 97.5,
+      "confluence": 95.9,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 63.5,
+      "attention_score": 63.4,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -494,9 +494,9 @@
         },
         "relative_strength": {
           "available": true,
-          "score": -88.3,
+          "score": -74.5,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.124161；20日相对强弱 -0.145115。"
+          "evidence": "5日相对强弱 -0.115122；20日相对强弱 -0.089034。"
         },
         "industry": {
           "available": false,
@@ -526,8 +526,8 @@
           },
           {
             "layer": "relative_strength",
-            "score": -88.3,
-            "evidence": "5日相对强弱 -0.124161；20日相对强弱 -0.145115。"
+            "score": -74.5,
+            "evidence": "5日相对强弱 -0.115122；20日相对强弱 -0.089034。"
           }
         ]
       },
@@ -546,7 +546,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 45.9,
+      "negative_direction_mass": 43.1,
       "conflict_score": 0.0
     },
     "161226": {
@@ -555,18 +555,18 @@
       "group": "贵金属对冲",
       "role": "高波动商品仓观察",
       "priority": 5,
-      "as_of": "2026-12-24",
-      "base_bias": "neutral",
+      "as_of": "2026-12-25",
+      "base_bias": "bearish",
       "matrix_direction": "neutral",
-      "composite_score": -12.0,
+      "composite_score": -12.4,
       "coverage": 50.0,
-      "confluence": 17.9,
+      "confluence": 18.5,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
-      "thesis_state": "no_directional_thesis",
-      "attention_score": 62.2,
-      "research_focus": "数据或证据覆盖不足，先补齐关键层。",
+      "thesis_state": "under_test",
+      "attention_score": 75.2,
+      "research_focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。",
       "layers": {
         "event": {
           "available": false,
@@ -578,13 +578,13 @@
           "available": true,
           "score": -34.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 40.73 (weak)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bullish；RSI 39.15 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 21.1,
+          "score": 20.1,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.008484；20日相对强弱 0.030577。"
+          "evidence": "5日相对强弱 0.010503；20日相对强弱 0.026366。"
         },
         "industry": {
           "available": false,
@@ -605,15 +605,15 @@
         "positive": [
           {
             "layer": "relative_strength",
-            "score": 21.1,
-            "evidence": "5日相对强弱 0.008484；20日相对强弱 0.030577。"
+            "score": 20.1,
+            "evidence": "5日相对强弱 0.010503；20日相对强弱 0.026366。"
           }
         ],
         "negative": [
           {
             "layer": "technical",
             "score": -34.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 40.73 (weak)；量能 contraction；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 39.15 (weak)；量能 contraction；20日结构 inside_range。"
           }
         ]
       },
@@ -626,9 +626,9 @@
         "美元与实际利率上行"
       ],
       "excluded_layers": [],
-      "positive_direction_mass": 4.2,
+      "positive_direction_mass": 4.0,
       "negative_direction_mass": 10.2,
-      "conflict_score": 58.5
+      "conflict_score": 56.5
     },
     "518880": {
       "code": "518880",
@@ -636,18 +636,18 @@
       "group": "贵金属对冲",
       "role": "低波动避险映射",
       "priority": 3,
-      "as_of": "2026-12-24",
-      "base_bias": "neutral",
+      "as_of": "2026-12-25",
+      "base_bias": "bearish",
       "matrix_direction": "neutral",
-      "composite_score": -16.0,
+      "composite_score": -10.0,
       "coverage": 50.0,
-      "confluence": 24.1,
+      "confluence": 15.0,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
-      "thesis_state": "no_directional_thesis",
-      "attention_score": 58.6,
-      "research_focus": "数据或证据覆盖不足，先补齐关键层。",
+      "thesis_state": "under_test",
+      "attention_score": 71.0,
+      "research_focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。",
       "layers": {
         "event": {
           "available": false,
@@ -658,14 +658,14 @@
         "technical": {
           "available": true,
           "score": -34.0,
-          "confidence": "high",
-          "evidence": "MA60 below/falling；MACD bullish；RSI 43.92 (weak)；量能 normal；20日结构 inside_range。"
+          "confidence": "medium",
+          "evidence": "MA60 below/falling；MACD bullish；RSI 41.43 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 10.9,
+          "score": 26.0,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.004103；20日相对强弱 0.015776。"
+          "evidence": "5日相对强弱 0.009102；20日相对强弱 0.03964。"
         },
         "industry": {
           "available": false,
@@ -686,15 +686,15 @@
         "positive": [
           {
             "layer": "relative_strength",
-            "score": 10.9,
-            "evidence": "5日相对强弱 0.004103；20日相对强弱 0.015776。"
+            "score": 26.0,
+            "evidence": "5日相对强弱 0.009102；20日相对强弱 0.03964。"
           }
         ],
         "negative": [
           {
             "layer": "technical",
             "score": -34.0,
-            "evidence": "MA60 below/falling；MACD bullish；RSI 43.92 (weak)；量能 normal；20日结构 inside_range。"
+            "evidence": "MA60 below/falling；MACD bullish；RSI 41.43 (weak)；量能 contraction；20日结构 inside_range。"
           }
         ]
       },
@@ -707,9 +707,9 @@
         "实际利率上行"
       ],
       "excluded_layers": [],
-      "positive_direction_mass": 0.0,
+      "positive_direction_mass": 5.2,
       "negative_direction_mass": 10.2,
-      "conflict_score": 0.0
+      "conflict_score": 67.5
     },
     "517380": {
       "code": "517380",
@@ -717,12 +717,12 @@
       "group": "医疗成长",
       "role": "创新药分散配置",
       "priority": 3,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "base_bias": "bullish",
       "matrix_direction": "bullish",
-      "composite_score": 43.6,
+      "composite_score": 43.2,
       "coverage": 50.0,
-      "confluence": 83.1,
+      "confluence": 83.0,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -738,15 +738,15 @@
         },
         "technical": {
           "available": true,
-          "score": 38.0,
+          "score": 46.0,
           "confidence": "medium",
-          "evidence": "MA60 above/falling；MACD bullish；RSI 56.45 (strong)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 above/flat；MACD bullish；RSI 53.11 (neutral)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": 52.0,
+          "score": 39.1,
           "confidence": "high",
-          "evidence": "5日相对强弱 0.035794；20日相对强弱 0.067774。"
+          "evidence": "5日相对强弱 0.020988；20日相对强弱 0.053756。"
         },
         "industry": {
           "available": false,
@@ -771,13 +771,13 @@
         "positive": [
           {
             "layer": "technical",
-            "score": 38.0,
-            "evidence": "MA60 above/falling；MACD bullish；RSI 56.45 (strong)；量能 contraction；20日结构 inside_range。"
+            "score": 46.0,
+            "evidence": "MA60 above/flat；MACD bullish；RSI 53.11 (neutral)；量能 contraction；20日结构 inside_range。"
           },
           {
             "layer": "relative_strength",
-            "score": 52.0,
-            "evidence": "5日相对强弱 0.035794；20日相对强弱 0.067774。"
+            "score": 39.1,
+            "evidence": "5日相对强弱 0.020988；20日相对强弱 0.053756。"
           }
         ],
         "negative": []
@@ -791,23 +791,38 @@
         "监管或支付政策收紧"
       ],
       "excluded_layers": [],
-      "positive_direction_mass": 21.8,
+      "positive_direction_mass": 21.6,
       "negative_direction_mass": 0.0,
       "conflict_score": 0.0
     }
   },
   "ranking": [
+    "161226",
+    "518880",
     "001309",
     "603986",
     "300308",
     "002384",
     "600667",
     "000636",
-    "517380",
-    "161226",
-    "518880"
+    "517380"
   ],
-  "state_changes": [],
+  "state_changes": [
+    {
+      "code": "161226",
+      "name": "国投白银LOF",
+      "field": "thesis_state",
+      "from": "no_directional_thesis",
+      "to": "under_test"
+    },
+    {
+      "code": "518880",
+      "name": "黄金ETF华安",
+      "field": "thesis_state",
+      "from": "no_directional_thesis",
+      "to": "under_test"
+    }
+  ],
   "methodology": {
     "weights": {
       "event": 25,
