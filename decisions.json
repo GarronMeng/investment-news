@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T11:19:02+08:00",
+  "generated_at": "2026-12-25T14:37:53+08:00",
   "source": {
-    "data_generated_at": "2026-12-25 11:18",
+    "data_generated_at": "2026-12-25 14:16",
     "ai_generated_at": "2026-08-26 13:33",
     "ai_source_generated_at": "2026-08-26 12:26",
-    "features_generated_at": "2026-12-25T11:19:02+08:00",
+    "features_generated_at": "2026-12-25T14:37:52+08:00",
     "fresh_ai": false
   },
   "decisions": [
@@ -22,7 +22,7 @@
       "evidence_mode": "market_only",
       "event_count": 0,
       "trend_state": "bearish",
-      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.077161",
+      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.089814",
       "confirmation": [
         "股价相对半导体指数转强",
         "成交量放大且收盘站稳"
@@ -46,7 +46,7 @@
       "evidence_mode": "market_only",
       "event_count": 0,
       "trend_state": "bearish",
-      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.168823",
+      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.18243",
       "confirmation": [
         "相对存储板块止跌转强",
         "放量突破短期压力位"
@@ -70,7 +70,7 @@
       "evidence_mode": "market_only",
       "event_count": 0,
       "trend_state": "bearish",
-      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.294115",
+      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.305314",
       "confirmation": [
         "海外AI硬件与A股CPO同步走强",
         "高位放量后能维持强势"
@@ -94,7 +94,7 @@
       "evidence_mode": "market_only",
       "event_count": 0,
       "trend_state": "bearish",
-      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.196402",
+      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.207058",
       "confirmation": [
         "PCB板块扩散上涨",
         "订单利好得到成交量确认"
@@ -118,7 +118,7 @@
       "evidence_mode": "market_only",
       "event_count": 0,
       "trend_state": "bearish",
-      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.142198",
+      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.1564",
       "confirmation": [
         "半导体工程板块同步走强",
         "事件后股价摆脱弱势结构"
@@ -142,7 +142,7 @@
       "evidence_mode": "market_only",
       "event_count": 0,
       "trend_state": "bearish",
-      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.124486",
+      "why_now": "no fresh mapped event; market trend=bearish; 20d relative strength=-0.142748",
       "confirmation": [
         "被动元件板块形成联动",
         "涨价新闻后价格走势能够确认"

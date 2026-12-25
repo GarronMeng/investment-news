@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T11:19:02+08:00",
-  "score": 45.4,
+  "generated_at": "2026-12-25T14:37:53+08:00",
+  "score": 44.2,
   "label": "balanced",
   "coverage": 100.0,
   "available_weight": 100,
@@ -25,16 +25,16 @@
       "evidence": "MA60 below/falling；MACD bearish；RSI weak"
     },
     "leverage": {
-      "score": 57.9,
+      "score": 53.4,
       "weight": 15,
       "available": true,
-      "evidence": "两融20日Z 0.44"
+      "evidence": "两融20日Z 0.19"
     },
     "overseas": {
-      "score": 12.9,
+      "score": 7.4,
       "weight": 10,
       "available": true,
-      "evidence": "VIX 17.35；20日分位 10.0%"
+      "evidence": "VIX 15.68；20日分位 5.0%"
     },
     "concentration": {
       "score": 30.0,
@@ -51,8 +51,8 @@
     },
     {
       "component": "leverage",
-      "score": 57.9,
-      "evidence": "两融20日Z 0.44"
+      "score": 53.4,
+      "evidence": "两融20日Z 0.19"
     },
     {
       "component": "valuation",
