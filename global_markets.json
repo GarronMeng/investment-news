@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T14:38:46+08:00",
+  "generated_at": "2026-12-25T15:02:41+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 14,
@@ -71,10 +71,10 @@
       "symbol": "^N225",
       "group": "亚洲",
       "unit": "index",
-      "value": 60267.1094,
-      "raw_value": 60267.1094,
+      "value": 60245.0391,
+      "raw_value": 60245.0391,
       "previous_close": 60615.3906,
-      "change_pct": -0.57,
+      "change_pct": -0.61,
       "as_of": "2026-12-25T08:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -141,11 +141,11 @@
       "symbol": "CNH=X",
       "group": "汇率",
       "unit": "fx",
-      "value": 6.6876,
-      "raw_value": 6.6876,
+      "value": 6.6859,
+      "raw_value": 6.6859,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-12-25T14:38:36+08:00",
+      "as_of": "2026-12-25T15:02:39+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
