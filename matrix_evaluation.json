@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T23:01:38+08:00",
-  "history_generated_at": "2026-12-24T23:01:37+08:00",
+  "generated_at": "2026-12-25T11:19:03+08:00",
+  "history_generated_at": "2026-12-25T11:19:02+08:00",
   "records": 740,
   "raw_ledger_records": 768,
   "superseded_records": 28,
@@ -34023,7 +34023,14 @@
           "correct": null
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.112614,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": null,
+          "correct": null
         }
       }
     },
@@ -34063,7 +34070,14 @@
           "correct": false
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.112614,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": 0.112614,
+          "correct": true
         }
       }
     },
@@ -34103,7 +34117,14 @@
           "correct": false
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.156951,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": 0.156951,
+          "correct": true
         }
       }
     },
@@ -34143,7 +34164,14 @@
           "correct": null
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.18453,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": null,
+          "correct": null
         }
       }
     },
@@ -34183,7 +34211,14 @@
           "correct": false
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.18453,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": 0.18453,
+          "correct": true
         }
       }
     },
@@ -34223,7 +34258,14 @@
           "correct": null
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.282244,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": null,
+          "correct": null
         }
       }
     },
@@ -34263,7 +34305,14 @@
           "correct": null
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.282244,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": null,
+          "correct": null
         }
       }
     },
@@ -34343,7 +34392,14 @@
           "correct": null
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.130326,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": null,
+          "correct": null
         }
       }
     },
@@ -34383,7 +34439,14 @@
           "correct": false
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.130326,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": 0.130326,
+          "correct": true
         }
       }
     },
@@ -34423,7 +34486,14 @@
           "correct": false
         },
         "t20": {
-          "status": "pending"
+          "status": "settled",
+          "date": "2026-12-25",
+          "asset_return": -0.065289,
+          "benchmark_return": null,
+          "excess_return": null,
+          "absolute_excess": null,
+          "directional_excess": 0.065289,
+          "correct": true
         }
       }
     },
@@ -34723,7 +34793,7 @@
           "readout": "usable"
         },
         "t20": {
-          "settled": 241,
+          "settled": 244,
           "directional_settled": 90,
           "win_rate": 0.6,
           "mean_directional_excess": 0.077178,
@@ -34819,7 +34889,7 @@
           "readout": "insufficient_sample"
         },
         "t20": {
-          "settled": 37,
+          "settled": 38,
           "directional_settled": 2,
           "win_rate": 0.5,
           "mean_directional_excess": -0.040016,
@@ -34851,10 +34921,10 @@
           "readout": "usable"
         },
         "t20": {
-          "settled": 115,
-          "directional_settled": 115,
-          "win_rate": 0.6696,
-          "mean_directional_excess": 0.055199,
+          "settled": 120,
+          "directional_settled": 120,
+          "win_rate": 0.6833,
+          "mean_directional_excess": 0.058314,
           "mean_excess_return": -0.075582,
           "mean_absolute_excess": 0.097073,
           "readout": "usable"
@@ -34883,7 +34953,7 @@
           "readout": "insufficient_sample"
         },
         "t20": {
-          "settled": 37,
+          "settled": 38,
           "directional_settled": 0,
           "win_rate": null,
           "mean_directional_excess": null,
@@ -34917,7 +34987,7 @@
           "readout": "usable"
         },
         "t20": {
-          "settled": 241,
+          "settled": 244,
           "directional_settled": 90,
           "win_rate": 0.6,
           "mean_directional_excess": 0.077178,
@@ -34981,7 +35051,7 @@
           "readout": "insufficient_sample"
         },
         "t20": {
-          "settled": 72,
+          "settled": 74,
           "directional_settled": 0,
           "win_rate": null,
           "mean_directional_excess": null,
@@ -35013,10 +35083,10 @@
           "readout": "usable"
         },
         "t20": {
-          "settled": 159,
-          "directional_settled": 159,
-          "win_rate": 0.6604,
-          "mean_directional_excess": 0.047692,
+          "settled": 164,
+          "directional_settled": 164,
+          "win_rate": 0.6707,
+          "mean_directional_excess": 0.050199,
           "mean_excess_return": -0.065782,
           "mean_absolute_excess": 0.096709,
           "readout": "usable"
