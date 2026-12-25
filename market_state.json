@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T22:49:12+08:00",
+  "generated_at": "2026-12-25T16:06:05+08:00",
   "timezone": "Asia/Shanghai",
   "breadth": {
     "total": 5578,
@@ -20,43 +20,43 @@
     {
       "symbol": "sh000001",
       "name": "上证指数",
-      "price": 3583.72,
-      "change_pct": 0.14,
+      "price": 3557.74,
+      "change_pct": -0.72,
       "source": "腾讯行情"
     },
     {
       "symbol": "sz399001",
       "name": "深证成指",
-      "price": 10478.06,
-      "change_pct": 0.39,
+      "price": 10310.05,
+      "change_pct": -1.6,
       "source": "腾讯行情"
     },
     {
       "symbol": "sz399006",
       "name": "创业板指",
-      "price": 2238.04,
-      "change_pct": 0.48,
+      "price": 2189.33,
+      "change_pct": -2.18,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000688",
       "name": "科创50",
-      "price": 1263.06,
-      "change_pct": 1.35,
+      "price": 1234.62,
+      "change_pct": -2.25,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000300",
       "name": "沪深300",
-      "price": 3929.5,
-      "change_pct": 0.0,
+      "price": 3902.84,
+      "change_pct": -0.68,
       "source": "腾讯行情"
     },
     {
       "symbol": "sh000905",
       "name": "中证500",
-      "price": 6411.65,
-      "change_pct": 0.55,
+      "price": 6317.77,
+      "change_pct": -1.46,
       "source": "腾讯行情"
     },
     {
@@ -393,10 +393,10 @@
   "regime": {
     "label": "Risk-on",
     "code": "risk_on",
-    "score": 80.2,
+    "score": 50.7,
     "components": {
       "breadth": 100.0,
-      "indices": 34.8,
+      "indices": -63.5,
       "limit_structure": 98.2
     },
     "methodology": "市场广度55% + 核心指数30% + 涨跌停结构15%；仅用于状态分类，不是收益概率。"
