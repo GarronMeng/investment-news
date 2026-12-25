@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T22:46:05+08:00",
+  "generated_at": "2026-12-25T22:51:28+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -807,22 +807,7 @@
     "000636",
     "517380"
   ],
-  "state_changes": [
-    {
-      "code": "161226",
-      "name": "国投白银LOF",
-      "field": "thesis_state",
-      "from": "no_directional_thesis",
-      "to": "under_test"
-    },
-    {
-      "code": "518880",
-      "name": "黄金ETF华安",
-      "field": "thesis_state",
-      "from": "no_directional_thesis",
-      "to": "under_test"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
