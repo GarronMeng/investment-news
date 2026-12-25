@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T14:37:54+08:00",
-  "history_generated_at": "2026-12-25T14:37:52+08:00",
+  "generated_at": "2026-12-25T16:07:04+08:00",
+  "history_generated_at": "2026-12-25T16:07:03+08:00",
   "records": 740,
   "raw_ledger_records": 768,
   "superseded_records": 28,
@@ -34025,7 +34025,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34072,11 +34072,11 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
-          "directional_excess": 0.130876,
+          "directional_excess": 0.133243,
           "correct": true
         }
       }
@@ -34119,11 +34119,11 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
-          "directional_excess": 0.170559,
+          "directional_excess": 0.173903,
           "correct": true
         }
       }
@@ -34166,7 +34166,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34213,11 +34213,11 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
-          "directional_excess": 0.195186,
+          "directional_excess": 0.197568,
           "correct": true
         }
       }
@@ -34260,7 +34260,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.293442,
+          "asset_return": -0.299157,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34307,7 +34307,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.293442,
+          "asset_return": -0.299157,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34394,7 +34394,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34441,11 +34441,11 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
-          "directional_excess": 0.144528,
+          "directional_excess": 0.14787,
           "correct": true
         }
       }
@@ -34488,11 +34488,11 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
-          "directional_excess": 0.077942,
+          "directional_excess": 0.080105,
           "correct": true
         }
       }
@@ -34924,7 +34924,7 @@
           "settled": 120,
           "directional_settled": 120,
           "win_rate": 0.6833,
-          "mean_directional_excess": 0.058892,
+          "mean_directional_excess": 0.059005,
           "mean_excess_return": -0.075582,
           "mean_absolute_excess": 0.097073,
           "readout": "usable"
@@ -35086,7 +35086,7 @@
           "settled": 164,
           "directional_settled": 164,
           "win_rate": 0.6707,
-          "mean_directional_excess": 0.050623,
+          "mean_directional_excess": 0.050705,
           "mean_excess_return": -0.065782,
           "mean_absolute_excess": 0.096709,
           "readout": "usable"

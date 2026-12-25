@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T14:37:54+08:00",
-  "history_generated_at": "2026-12-25T14:37:52+08:00",
+  "generated_at": "2026-12-25T16:07:04+08:00",
+  "history_generated_at": "2026-12-25T16:07:03+08:00",
   "summary": {
     "t1": {
       "settled": 4053,
@@ -129181,7 +129181,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129198,7 +129198,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -129220,7 +129220,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129259,7 +129259,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129276,7 +129276,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -129298,7 +129298,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129337,7 +129337,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129493,7 +129493,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129510,7 +129510,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -129532,7 +129532,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129571,7 +129571,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129588,7 +129588,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -129610,7 +129610,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129649,7 +129649,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129868,7 +129868,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129885,7 +129885,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -129907,7 +129907,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129946,7 +129946,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -129963,7 +129963,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -129985,7 +129985,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130024,7 +130024,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130165,7 +130165,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130182,7 +130182,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -130204,7 +130204,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130243,7 +130243,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130260,7 +130260,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -130282,7 +130282,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130321,7 +130321,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130462,7 +130462,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130479,7 +130479,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -130501,7 +130501,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130540,7 +130540,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130557,7 +130557,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -130579,7 +130579,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130618,7 +130618,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130759,7 +130759,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130776,7 +130776,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -130798,7 +130798,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130837,7 +130837,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130854,7 +130854,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -130876,7 +130876,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -130915,7 +130915,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131056,7 +131056,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131073,7 +131073,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -131095,7 +131095,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131134,7 +131134,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131151,7 +131151,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -131173,7 +131173,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131212,7 +131212,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131353,7 +131353,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131370,7 +131370,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -131392,7 +131392,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131431,7 +131431,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131448,7 +131448,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -131470,7 +131470,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131509,7 +131509,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131650,7 +131650,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131667,7 +131667,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -131689,7 +131689,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131728,7 +131728,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131745,7 +131745,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -131767,7 +131767,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131806,7 +131806,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131947,7 +131947,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -131964,7 +131964,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -131986,7 +131986,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132025,7 +132025,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132042,7 +132042,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -132064,7 +132064,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132103,7 +132103,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132244,7 +132244,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.077942,
+          "asset_return": -0.080105,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132261,7 +132261,7 @@
       "conviction": 40.0,
       "entry_date": "2026-11-27",
       "entry_close": 173.42999267578125,
-      "mfe_20d": 0.173557,
+      "mfe_20d": 0.173961,
       "mae_20d": -0.163409,
       "horizons": {
         "t1": {
@@ -132283,7 +132283,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.170559,
+          "asset_return": -0.173903,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132322,7 +132322,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.195186,
+          "asset_return": -0.197568,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132339,7 +132339,7 @@
       "conviction": 50.0,
       "entry_date": "2026-11-27",
       "entry_close": 11.970000267028809,
-      "mfe_20d": 0.147034,
+      "mfe_20d": 0.14787,
       "mae_20d": -0.177945,
       "horizons": {
         "t1": {
@@ -132361,7 +132361,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.144528,
+          "asset_return": -0.14787,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132400,7 +132400,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.130876,
+          "asset_return": -0.133243,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -132520,7 +132520,7 @@
       "entry_date": "2026-11-30",
       "entry_close": 13.039999961853027,
       "mfe_20d": 0.081288,
-      "mae_20d": -0.217025,
+      "mae_20d": -0.217791,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -132656,7 +132656,7 @@
       "entry_date": "2026-11-30",
       "entry_close": 13.039999961853027,
       "mfe_20d": 0.081288,
-      "mae_20d": -0.217025,
+      "mae_20d": -0.217791,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -132894,7 +132894,7 @@
       "entry_date": "2026-11-30",
       "entry_close": 13.039999961853027,
       "mfe_20d": 0.081288,
-      "mae_20d": -0.217025,
+      "mae_20d": -0.217791,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -133030,7 +133030,7 @@
       "entry_date": "2026-12-01",
       "entry_close": 192.1199951171875,
       "mfe_20d": 0.050229,
-      "mae_20d": -0.253956,
+      "mae_20d": -0.25432,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -133064,7 +133064,7 @@
       "entry_date": "2026-12-01",
       "entry_close": 494.80999755859375,
       "mfe_20d": 0.054041,
-      "mae_20d": -0.266385,
+      "mae_20d": -0.268932,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -133132,7 +133132,7 @@
       "entry_date": "2026-12-01",
       "entry_close": 12.789999961853027,
       "mfe_20d": 0.102424,
-      "mae_20d": -0.20172,
+      "mae_20d": -0.202502,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -133302,7 +133302,7 @@
       "entry_date": "2026-12-01",
       "entry_close": 192.1199951171875,
       "mfe_20d": 0.050229,
-      "mae_20d": -0.253956,
+      "mae_20d": -0.25432,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -133336,7 +133336,7 @@
       "entry_date": "2026-12-01",
       "entry_close": 494.80999755859375,
       "mfe_20d": 0.054041,
-      "mae_20d": -0.266385,
+      "mae_20d": -0.268932,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -133404,7 +133404,7 @@
       "entry_date": "2026-12-01",
       "entry_close": 12.789999961853027,
       "mfe_20d": 0.102424,
-      "mae_20d": -0.20172,
+      "mae_20d": -0.202502,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -133778,7 +133778,7 @@
       "entry_date": "2026-12-02",
       "entry_close": 13.100000381469727,
       "mfe_20d": 0.076336,
-      "mae_20d": -0.220611,
+      "mae_20d": -0.221374,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -133982,7 +133982,7 @@
       "entry_date": "2026-12-03",
       "entry_close": 13.010000228881836,
       "mfe_20d": 0.083782,
-      "mae_20d": -0.215219,
+      "mae_20d": -0.215988,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -134662,7 +134662,7 @@
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
       "mfe_20d": 0.108809,
-      "mae_20d": -0.212343,
+      "mae_20d": -0.212727,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -134696,7 +134696,7 @@
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
       "mfe_20d": 0.139909,
-      "mae_20d": -0.175,
+      "mae_20d": -0.177864,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -134764,7 +134764,7 @@
       "entry_date": "2026-12-04",
       "entry_close": 12.350000381469727,
       "mfe_20d": 0.1417,
-      "mae_20d": -0.173279,
+      "mae_20d": -0.174089,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -134866,7 +134866,7 @@
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
       "mfe_20d": 0.108809,
-      "mae_20d": -0.212343,
+      "mae_20d": -0.212727,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -134900,7 +134900,7 @@
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
       "mfe_20d": 0.139909,
-      "mae_20d": -0.175,
+      "mae_20d": -0.177864,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -134968,7 +134968,7 @@
       "entry_date": "2026-12-04",
       "entry_close": 12.350000381469727,
       "mfe_20d": 0.1417,
-      "mae_20d": -0.173279,
+      "mae_20d": -0.174089,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -135104,7 +135104,7 @@
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
       "mfe_20d": 0.108809,
-      "mae_20d": -0.212343,
+      "mae_20d": -0.212727,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -135137,7 +135137,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -135171,7 +135171,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -135443,7 +135443,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -135477,7 +135477,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -135681,7 +135681,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -135715,7 +135715,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -135919,7 +135919,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -135953,7 +135953,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -136157,7 +136157,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -136191,7 +136191,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -136395,7 +136395,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -136429,7 +136429,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -136633,7 +136633,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -136667,7 +136667,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -136871,7 +136871,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -136905,7 +136905,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -137109,7 +137109,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 181.97000122070312,
-      "mfe_20d": 0.212343,
+      "mfe_20d": 0.212727,
       "mae_20d": -0.108809,
       "horizons": {
         "t1": {
@@ -137143,7 +137143,7 @@
       "conviction": 55,
       "entry_date": "2026-12-04",
       "entry_close": 440.0,
-      "mfe_20d": 0.175,
+      "mfe_20d": 0.177864,
       "mae_20d": -0.139909,
       "horizons": {
         "t1": {
@@ -137381,7 +137381,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 174.0800018310547,
-      "mfe_20d": 0.176643,
+      "mfe_20d": 0.177045,
       "mae_20d": -0.089729,
       "horizons": {
         "t1": {
@@ -137415,7 +137415,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 409.6000061035156,
-      "mfe_20d": 0.11377,
+      "mfe_20d": 0.116846,
       "mae_20d": -0.149902,
       "horizons": {
         "t1": {
@@ -137483,7 +137483,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 11.859999656677246,
-      "mfe_20d": 0.139123,
+      "mfe_20d": 0.139966,
       "mae_20d": -0.075042,
       "horizons": {
         "t1": {
@@ -137687,7 +137687,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 174.0800018310547,
-      "mfe_20d": 0.176643,
+      "mfe_20d": 0.177045,
       "mae_20d": -0.089729,
       "horizons": {
         "t1": {
@@ -137721,7 +137721,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 409.6000061035156,
-      "mfe_20d": 0.11377,
+      "mfe_20d": 0.116846,
       "mae_20d": -0.149902,
       "horizons": {
         "t1": {
@@ -137789,7 +137789,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 11.859999656677246,
-      "mfe_20d": 0.139123,
+      "mfe_20d": 0.139966,
       "mae_20d": -0.075042,
       "horizons": {
         "t1": {
@@ -138027,7 +138027,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 174.0800018310547,
-      "mfe_20d": 0.176643,
+      "mfe_20d": 0.177045,
       "mae_20d": -0.089729,
       "horizons": {
         "t1": {
@@ -138061,7 +138061,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 409.6000061035156,
-      "mfe_20d": 0.11377,
+      "mfe_20d": 0.116846,
       "mae_20d": -0.149902,
       "horizons": {
         "t1": {
@@ -138129,7 +138129,7 @@
       "conviction": 55,
       "entry_date": "2026-12-07",
       "entry_close": 11.859999656677246,
-      "mfe_20d": 0.139123,
+      "mfe_20d": 0.139966,
       "mae_20d": -0.075042,
       "horizons": {
         "t1": {
@@ -138265,7 +138265,7 @@
       "conviction": 55,
       "entry_date": "2026-12-08",
       "entry_close": 179.27999877929688,
-      "mfe_20d": 0.200524,
+      "mfe_20d": 0.200915,
       "mae_20d": -0.058121,
       "horizons": {
         "t1": {
@@ -138299,7 +138299,7 @@
       "conviction": 55,
       "entry_date": "2026-12-08",
       "entry_close": 417.0,
-      "mfe_20d": 0.129496,
+      "mfe_20d": 0.132518,
       "mae_20d": -0.129496,
       "horizons": {
         "t1": {
@@ -138367,7 +138367,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-08",
       "entry_close": 12.300000190734863,
-      "mfe_20d": 0.169919,
+      "mfe_20d": 0.170732,
       "mae_20d": -0.036585,
       "horizons": {
         "t1": {
@@ -138503,7 +138503,7 @@
       "conviction": 55,
       "entry_date": "2026-12-08",
       "entry_close": 179.27999877929688,
-      "mfe_20d": 0.200524,
+      "mfe_20d": 0.200915,
       "mae_20d": -0.058121,
       "horizons": {
         "t1": {
@@ -138537,7 +138537,7 @@
       "conviction": 55,
       "entry_date": "2026-12-08",
       "entry_close": 417.0,
-      "mfe_20d": 0.129496,
+      "mfe_20d": 0.132518,
       "mae_20d": -0.129496,
       "horizons": {
         "t1": {
@@ -138605,7 +138605,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-08",
       "entry_close": 12.300000190734863,
-      "mfe_20d": 0.169919,
+      "mfe_20d": 0.170732,
       "mae_20d": -0.036585,
       "horizons": {
         "t1": {
@@ -138775,7 +138775,7 @@
       "conviction": 55,
       "entry_date": "2026-12-08",
       "entry_close": 179.27999877929688,
-      "mfe_20d": 0.200524,
+      "mfe_20d": 0.200915,
       "mae_20d": -0.058121,
       "horizons": {
         "t1": {
@@ -138809,7 +138809,7 @@
       "conviction": 55,
       "entry_date": "2026-12-08",
       "entry_close": 417.0,
-      "mfe_20d": 0.129496,
+      "mfe_20d": 0.132518,
       "mae_20d": -0.129496,
       "horizons": {
         "t1": {
@@ -138877,7 +138877,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-08",
       "entry_close": 12.300000190734863,
-      "mfe_20d": 0.169919,
+      "mfe_20d": 0.170732,
       "mae_20d": -0.036585,
       "horizons": {
         "t1": {
@@ -139013,7 +139013,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 178.38999938964844,
-      "mfe_20d": 0.196536,
+      "mfe_20d": 0.196928,
       "mae_20d": -0.0634,
       "horizons": {
         "t1": {
@@ -139047,7 +139047,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 404.5199890136719,
-      "mfe_20d": 0.10264,
+      "mfe_20d": 0.105755,
       "mae_20d": -0.164343,
       "horizons": {
         "t1": {
@@ -139115,7 +139115,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 12.0,
-      "mfe_20d": 0.149167,
+      "mfe_20d": 0.15,
       "mae_20d": -0.0625,
       "horizons": {
         "t1": {
@@ -139285,7 +139285,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 178.38999938964844,
-      "mfe_20d": 0.196536,
+      "mfe_20d": 0.196928,
       "mae_20d": -0.0634,
       "horizons": {
         "t1": {
@@ -139319,7 +139319,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 404.5199890136719,
-      "mfe_20d": 0.10264,
+      "mfe_20d": 0.105755,
       "mae_20d": -0.164343,
       "horizons": {
         "t1": {
@@ -139387,7 +139387,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 12.0,
-      "mfe_20d": 0.149167,
+      "mfe_20d": 0.15,
       "mae_20d": -0.0625,
       "horizons": {
         "t1": {
@@ -139523,7 +139523,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 178.38999938964844,
-      "mfe_20d": 0.196536,
+      "mfe_20d": 0.196928,
       "mae_20d": -0.0634,
       "horizons": {
         "t1": {
@@ -139557,7 +139557,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 404.5199890136719,
-      "mfe_20d": 0.10264,
+      "mfe_20d": 0.105755,
       "mae_20d": -0.164343,
       "horizons": {
         "t1": {
@@ -139625,7 +139625,7 @@
       "conviction": 55,
       "entry_date": "2026-12-09",
       "entry_close": 12.0,
-      "mfe_20d": 0.149167,
+      "mfe_20d": 0.15,
       "mae_20d": -0.0625,
       "horizons": {
         "t1": {
@@ -139761,7 +139761,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-10",
       "entry_close": 184.5399932861328,
-      "mfe_20d": 0.223312,
+      "mfe_20d": 0.223691,
       "mae_20d": -0.027961,
       "horizons": {
         "t1": {
@@ -139795,7 +139795,7 @@
       "conviction": 55,
       "entry_date": "2026-12-10",
       "entry_close": 413.54998779296875,
-      "mfe_20d": 0.122234,
+      "mfe_20d": 0.125281,
       "mae_20d": -0.138919,
       "horizons": {
         "t1": {
@@ -139863,7 +139863,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-10",
       "entry_close": 12.229999542236328,
-      "mfe_20d": 0.165168,
+      "mfe_20d": 0.165985,
       "mae_20d": -0.042518,
       "horizons": {
         "t1": {
@@ -140033,7 +140033,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-10",
       "entry_close": 184.5399932861328,
-      "mfe_20d": 0.223312,
+      "mfe_20d": 0.223691,
       "mae_20d": -0.027961,
       "horizons": {
         "t1": {
@@ -140067,7 +140067,7 @@
       "conviction": 55,
       "entry_date": "2026-12-10",
       "entry_close": 413.54998779296875,
-      "mfe_20d": 0.122234,
+      "mfe_20d": 0.125281,
       "mae_20d": -0.138919,
       "horizons": {
         "t1": {
@@ -140135,7 +140135,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-10",
       "entry_close": 12.229999542236328,
-      "mfe_20d": 0.165168,
+      "mfe_20d": 0.165985,
       "mae_20d": -0.042518,
       "horizons": {
         "t1": {
@@ -140305,7 +140305,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-10",
       "entry_close": 184.5399932861328,
-      "mfe_20d": 0.223312,
+      "mfe_20d": 0.223691,
       "mae_20d": -0.027961,
       "horizons": {
         "t1": {
@@ -140339,7 +140339,7 @@
       "conviction": 55,
       "entry_date": "2026-12-10",
       "entry_close": 413.54998779296875,
-      "mfe_20d": 0.122234,
+      "mfe_20d": 0.125281,
       "mae_20d": -0.138919,
       "horizons": {
         "t1": {
@@ -140407,7 +140407,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-10",
       "entry_close": 12.229999542236328,
-      "mfe_20d": 0.165168,
+      "mfe_20d": 0.165985,
       "mae_20d": -0.042518,
       "horizons": {
         "t1": {
@@ -140577,7 +140577,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-10",
       "entry_close": 184.5399932861328,
-      "mfe_20d": 0.223312,
+      "mfe_20d": 0.223691,
       "mae_20d": -0.027961,
       "horizons": {
         "t1": {
@@ -140611,7 +140611,7 @@
       "conviction": 55,
       "entry_date": "2026-12-10",
       "entry_close": 413.54998779296875,
-      "mfe_20d": 0.122234,
+      "mfe_20d": 0.125281,
       "mae_20d": -0.138919,
       "horizons": {
         "t1": {
@@ -140679,7 +140679,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-10",
       "entry_close": 12.229999542236328,
-      "mfe_20d": 0.165168,
+      "mfe_20d": 0.165985,
       "mae_20d": -0.042518,
       "horizons": {
         "t1": {
@@ -140849,7 +140849,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -140883,7 +140883,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -140951,7 +140951,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -141223,7 +141223,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -141257,7 +141257,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -141325,7 +141325,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -141529,7 +141529,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -141563,7 +141563,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -141631,7 +141631,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -141835,7 +141835,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -141869,7 +141869,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -141937,7 +141937,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -142141,7 +142141,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -142175,7 +142175,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -142243,7 +142243,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -142447,7 +142447,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -142481,7 +142481,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -142549,7 +142549,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -142753,7 +142753,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -142787,7 +142787,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -142855,7 +142855,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -143059,7 +143059,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -143093,7 +143093,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -143161,7 +143161,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -143365,7 +143365,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -143399,7 +143399,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -143467,7 +143467,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -143671,7 +143671,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -143705,7 +143705,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -143773,7 +143773,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -143977,7 +143977,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -144011,7 +144011,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -144079,7 +144079,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -144283,7 +144283,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 176.5,
-      "mfe_20d": 0.187932,
+      "mfe_20d": 0.188329,
       "mae_20d": -0.01813,
       "horizons": {
         "t1": {
@@ -144317,7 +144317,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 416.75,
-      "mfe_20d": 0.128974,
+      "mfe_20d": 0.131998,
       "mae_20d": -0.130174,
       "horizons": {
         "t1": {
@@ -144385,7 +144385,7 @@
       "conviction": 55,
       "entry_date": "2026-12-11",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -144589,7 +144589,7 @@
       "conviction": 50.0,
       "entry_date": "2026-12-14",
       "entry_close": 174.7100067138672,
-      "mfe_20d": 0.179612,
+      "mfe_20d": 0.180013,
       "mae_20d": -0.026959,
       "horizons": {
         "t1": {
@@ -144624,7 +144624,7 @@
       "entry_date": "2026-12-14",
       "entry_close": 418.6300048828125,
       "mfe_20d": 0.125099,
-      "mae_20d": -0.132886,
+      "mae_20d": -0.135896,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -144861,7 +144861,7 @@
       "conviction": 50.0,
       "entry_date": "2026-12-14",
       "entry_close": 174.7100067138672,
-      "mfe_20d": 0.179612,
+      "mfe_20d": 0.180013,
       "mae_20d": -0.026959,
       "horizons": {
         "t1": {
@@ -144896,7 +144896,7 @@
       "entry_date": "2026-12-14",
       "entry_close": 418.6300048828125,
       "mfe_20d": 0.125099,
-      "mae_20d": -0.132886,
+      "mae_20d": -0.135896,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -145133,7 +145133,7 @@
       "conviction": 50.0,
       "entry_date": "2026-12-14",
       "entry_close": 174.7100067138672,
-      "mfe_20d": 0.179612,
+      "mfe_20d": 0.180013,
       "mae_20d": -0.026959,
       "horizons": {
         "t1": {
@@ -145168,7 +145168,7 @@
       "entry_date": "2026-12-14",
       "entry_close": 418.6300048828125,
       "mfe_20d": 0.125099,
-      "mae_20d": -0.132886,
+      "mae_20d": -0.135896,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -145371,7 +145371,7 @@
       "conviction": 55,
       "entry_date": "2026-12-15",
       "entry_close": 174.25,
-      "mfe_20d": 0.177446,
+      "mfe_20d": 0.177848,
       "mae_20d": -0.02726,
       "horizons": {
         "t1": {
@@ -145405,7 +145405,7 @@
       "conviction": 55,
       "entry_date": "2026-12-15",
       "entry_close": 12.039999961853027,
-      "mfe_20d": 0.151993,
+      "mfe_20d": 0.152824,
       "mae_20d": -0.024917,
       "horizons": {
         "t1": {
@@ -145541,7 +145541,7 @@
       "conviction": 55,
       "entry_date": "2026-12-15",
       "entry_close": 174.25,
-      "mfe_20d": 0.177446,
+      "mfe_20d": 0.177848,
       "mae_20d": -0.02726,
       "horizons": {
         "t1": {
@@ -145576,7 +145576,7 @@
       "entry_date": "2026-12-15",
       "entry_close": 418.17999267578125,
       "mfe_20d": 0.126309,
-      "mae_20d": -0.131953,
+      "mae_20d": -0.134966,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -145609,7 +145609,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-15",
       "entry_close": 12.039999961853027,
-      "mfe_20d": 0.151993,
+      "mfe_20d": 0.152824,
       "mae_20d": -0.024917,
       "horizons": {
         "t1": {
@@ -145745,7 +145745,7 @@
       "conviction": 55,
       "entry_date": "2026-12-15",
       "entry_close": 174.25,
-      "mfe_20d": 0.177446,
+      "mfe_20d": 0.177848,
       "mae_20d": -0.02726,
       "horizons": {
         "t1": {
@@ -145780,7 +145780,7 @@
       "entry_date": "2026-12-15",
       "entry_close": 418.17999267578125,
       "mfe_20d": 0.126309,
-      "mae_20d": -0.131953,
+      "mae_20d": -0.134966,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -145813,7 +145813,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-15",
       "entry_close": 12.039999961853027,
-      "mfe_20d": 0.151993,
+      "mfe_20d": 0.152824,
       "mae_20d": -0.024917,
       "horizons": {
         "t1": {
@@ -145983,7 +145983,7 @@
       "conviction": 55,
       "entry_date": "2026-12-16",
       "entry_close": 174.6999969482422,
-      "mfe_20d": 0.179565,
+      "mfe_20d": 0.179966,
       "mae_20d": -0.024614,
       "horizons": {
         "t1": {
@@ -146018,7 +146018,7 @@
       "entry_date": "2026-12-16",
       "entry_close": 445.0,
       "mfe_20d": 0.058427,
-      "mae_20d": -0.18427,
+      "mae_20d": -0.187101,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -146085,7 +146085,7 @@
       "conviction": 55,
       "entry_date": "2026-12-16",
       "entry_close": 12.039999961853027,
-      "mfe_20d": 0.151993,
+      "mfe_20d": 0.152824,
       "mae_20d": -0.024917,
       "horizons": {
         "t1": {
@@ -146153,7 +146153,7 @@
       "conviction": 55,
       "entry_date": "2026-12-16",
       "entry_close": 174.6999969482422,
-      "mfe_20d": 0.179565,
+      "mfe_20d": 0.179966,
       "mae_20d": -0.024614,
       "horizons": {
         "t1": {
@@ -146188,7 +146188,7 @@
       "entry_date": "2026-12-16",
       "entry_close": 445.0,
       "mfe_20d": 0.058427,
-      "mae_20d": -0.18427,
+      "mae_20d": -0.187101,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -146255,7 +146255,7 @@
       "conviction": 55,
       "entry_date": "2026-12-16",
       "entry_close": 12.039999961853027,
-      "mfe_20d": 0.151993,
+      "mfe_20d": 0.152824,
       "mae_20d": -0.024917,
       "horizons": {
         "t1": {
@@ -146459,7 +146459,7 @@
       "conviction": 55,
       "entry_date": "2026-12-16",
       "entry_close": 174.6999969482422,
-      "mfe_20d": 0.179565,
+      "mfe_20d": 0.179966,
       "mae_20d": -0.024614,
       "horizons": {
         "t1": {
@@ -146494,7 +146494,7 @@
       "entry_date": "2026-12-16",
       "entry_close": 445.0,
       "mfe_20d": 0.058427,
-      "mae_20d": -0.18427,
+      "mae_20d": -0.187101,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -146697,7 +146697,7 @@
       "conviction": 55,
       "entry_date": "2026-12-16",
       "entry_close": 174.6999969482422,
-      "mfe_20d": 0.179565,
+      "mfe_20d": 0.179966,
       "mae_20d": -0.024614,
       "horizons": {
         "t1": {
@@ -146732,7 +146732,7 @@
       "entry_date": "2026-12-16",
       "entry_close": 445.0,
       "mfe_20d": 0.058427,
-      "mae_20d": -0.18427,
+      "mae_20d": -0.187101,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -147037,7 +147037,7 @@
       "conviction": 55,
       "entry_date": "2026-12-16",
       "entry_close": 174.6999969482422,
-      "mfe_20d": 0.179565,
+      "mfe_20d": 0.179966,
       "mae_20d": -0.024614,
       "horizons": {
         "t1": {
@@ -147072,7 +147072,7 @@
       "entry_date": "2026-12-16",
       "entry_close": 445.0,
       "mfe_20d": 0.058427,
-      "mae_20d": -0.18427,
+      "mae_20d": -0.187101,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -147275,7 +147275,7 @@
       "conviction": 55,
       "entry_date": "2026-12-17",
       "entry_close": 174.7100067138672,
-      "mfe_20d": 0.179612,
+      "mfe_20d": 0.180013,
       "mae_20d": -0.024555,
       "horizons": {
         "t1": {
@@ -147310,7 +147310,7 @@
       "entry_date": "2026-12-17",
       "entry_close": 457.989990234375,
       "mfe_20d": 0.028407,
-      "mae_20d": -0.207406,
+      "mae_20d": -0.210157,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -147377,7 +147377,7 @@
       "conviction": 55,
       "entry_date": "2026-12-17",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -147581,7 +147581,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-17",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -147649,7 +147649,7 @@
       "conviction": 55,
       "entry_date": "2026-12-17",
       "entry_close": 174.7100067138672,
-      "mfe_20d": 0.179612,
+      "mfe_20d": 0.180013,
       "mae_20d": -0.024555,
       "horizons": {
         "t1": {
@@ -147684,7 +147684,7 @@
       "entry_date": "2026-12-17",
       "entry_close": 457.989990234375,
       "mfe_20d": 0.028407,
-      "mae_20d": -0.207406,
+      "mae_20d": -0.210157,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -147751,7 +147751,7 @@
       "conviction": 55,
       "entry_date": "2026-12-17",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -148023,7 +148023,7 @@
       "conviction": 55,
       "entry_date": "2026-12-17",
       "entry_close": 174.7100067138672,
-      "mfe_20d": 0.179612,
+      "mfe_20d": 0.180013,
       "mae_20d": -0.024555,
       "horizons": {
         "t1": {
@@ -148058,7 +148058,7 @@
       "entry_date": "2026-12-17",
       "entry_close": 457.989990234375,
       "mfe_20d": 0.028407,
-      "mae_20d": -0.207406,
+      "mae_20d": -0.210157,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -148125,7 +148125,7 @@
       "conviction": 55,
       "entry_date": "2026-12-17",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -148431,7 +148431,7 @@
       "conviction": 55,
       "entry_date": "2026-12-17",
       "entry_close": 174.7100067138672,
-      "mfe_20d": 0.179612,
+      "mfe_20d": 0.180013,
       "mae_20d": -0.024555,
       "horizons": {
         "t1": {
@@ -148466,7 +148466,7 @@
       "entry_date": "2026-12-17",
       "entry_close": 457.989990234375,
       "mfe_20d": 0.028407,
-      "mae_20d": -0.207406,
+      "mae_20d": -0.210157,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -148533,7 +148533,7 @@
       "conviction": 55,
       "entry_date": "2026-12-17",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.033501,
       "horizons": {
         "t1": {
@@ -148717,7 +148717,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -148738,7 +148738,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -148751,7 +148751,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -148785,7 +148785,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -148819,7 +148819,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.137294,
+          "asset_return": -0.139644,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -148955,7 +148955,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -148975,7 +148975,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -148989,7 +148989,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -149010,7 +149010,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -149023,7 +149023,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149057,7 +149057,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149091,7 +149091,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.137294,
+          "asset_return": -0.139644,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149213,7 +149213,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -149227,7 +149227,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -149261,7 +149261,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149281,7 +149281,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -149295,7 +149295,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -149316,7 +149316,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -149329,7 +149329,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149363,7 +149363,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149557,7 +149557,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149577,7 +149577,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -149591,7 +149591,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -149612,7 +149612,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -149625,7 +149625,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149659,7 +149659,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149751,7 +149751,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149771,7 +149771,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -149785,7 +149785,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -149806,7 +149806,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -149819,7 +149819,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149853,7 +149853,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149945,7 +149945,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -149965,7 +149965,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -149979,7 +149979,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -150000,7 +150000,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -150013,7 +150013,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150047,7 +150047,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150139,7 +150139,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150159,7 +150159,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -150173,7 +150173,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -150194,7 +150194,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -150207,7 +150207,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150241,7 +150241,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150333,7 +150333,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150353,7 +150353,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -150367,7 +150367,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -150388,7 +150388,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -150401,7 +150401,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150435,7 +150435,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150527,7 +150527,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150547,7 +150547,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -150561,7 +150561,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -150582,7 +150582,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -150595,7 +150595,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150629,7 +150629,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150721,7 +150721,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150741,7 +150741,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -150755,7 +150755,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -150776,7 +150776,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -150789,7 +150789,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150823,7 +150823,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150915,7 +150915,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -150935,7 +150935,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -150949,7 +150949,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -150970,7 +150970,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -150983,7 +150983,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151017,7 +151017,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151109,7 +151109,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.109808,
+          "asset_return": -0.111896,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151129,7 +151129,7 @@
       "conviction": 55,
       "entry_date": "2026-12-18",
       "entry_close": 168.3699951171875,
-      "mfe_20d": 0.14872,
+      "mfe_20d": 0.149136,
       "mae_20d": -0.062897,
       "horizons": {
         "t1": {
@@ -151143,7 +151143,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.145632,
+          "asset_return": -0.149076,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -151164,7 +151164,7 @@
       "entry_date": "2026-12-18",
       "entry_close": 452.0,
       "mfe_20d": 0.042035,
-      "mae_20d": -0.196903,
+      "mae_20d": -0.19969,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -151177,7 +151177,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.193164,
+          "asset_return": -0.19969,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151211,7 +151211,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.181331,
+          "asset_return": -0.183754,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151318,7 +151318,7 @@
       "conviction": 55,
       "entry_date": "2026-12-21",
       "entry_close": 168.91000366210938,
-      "mfe_20d": 0.151442,
+      "mfe_20d": 0.151856,
       "mae_20d": -0.011781,
       "horizons": {
         "t1": {
@@ -151348,7 +151348,7 @@
       "entry_date": "2026-12-21",
       "entry_close": 445.5799865722656,
       "mfe_20d": 0.027313,
-      "mae_20d": -0.185331,
+      "mae_20d": -0.188159,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -151405,7 +151405,7 @@
       "conviction": 30.0,
       "entry_date": "2026-12-21",
       "entry_close": 11.9399995803833,
-      "mfe_20d": 0.144891,
+      "mfe_20d": 0.145729,
       "mae_20d": -0.0134,
       "horizons": {
         "t1": {
@@ -151522,7 +151522,7 @@
       "entry_date": "2026-12-21",
       "entry_close": 11.9399995803833,
       "mfe_20d": 0.0134,
-      "mae_20d": -0.144891,
+      "mae_20d": -0.145729,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -151579,7 +151579,7 @@
       "conviction": 55,
       "entry_date": "2026-12-21",
       "entry_close": 168.91000366210938,
-      "mfe_20d": 0.151442,
+      "mfe_20d": 0.151856,
       "mae_20d": -0.011781,
       "horizons": {
         "t1": {
@@ -151609,7 +151609,7 @@
       "entry_date": "2026-12-21",
       "entry_close": 445.5799865722656,
       "mfe_20d": 0.027313,
-      "mae_20d": -0.185331,
+      "mae_20d": -0.188159,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -151667,7 +151667,7 @@
       "entry_date": "2026-12-21",
       "entry_close": 11.9399995803833,
       "mfe_20d": 0.0134,
-      "mae_20d": -0.144891,
+      "mae_20d": -0.145729,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -151840,7 +151840,7 @@
       "conviction": 55,
       "entry_date": "2026-12-21",
       "entry_close": 168.91000366210938,
-      "mfe_20d": 0.151442,
+      "mfe_20d": 0.151856,
       "mae_20d": -0.011781,
       "horizons": {
         "t1": {
@@ -151870,7 +151870,7 @@
       "entry_date": "2026-12-21",
       "entry_close": 445.5799865722656,
       "mfe_20d": 0.027313,
-      "mae_20d": -0.185331,
+      "mae_20d": -0.188159,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -151928,7 +151928,7 @@
       "entry_date": "2026-12-21",
       "entry_close": 11.9399995803833,
       "mfe_20d": 0.0134,
-      "mae_20d": -0.144891,
+      "mae_20d": -0.145729,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -152043,7 +152043,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 159.10000610351562,
-      "mfe_20d": 0.09912,
+      "mfe_20d": 0.09956,
       "mae_20d": -0.062099,
       "horizons": {
         "t1": {
@@ -152073,7 +152073,7 @@
       "entry_date": "2026-12-22",
       "entry_close": 401.42999267578125,
       "mfe_20d": 0.118501,
-      "mae_20d": -0.095733,
+      "mae_20d": -0.098872,
       "horizons": {
         "t1": {
           "status": "settled",
@@ -152130,7 +152130,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 11.369999885559082,
-      "mfe_20d": 0.102023,
+      "mfe_20d": 0.102902,
       "mae_20d": -0.051891,
       "horizons": {
         "t1": {
@@ -152188,7 +152188,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 401.42999267578125,
-      "mfe_20d": 0.095733,
+      "mfe_20d": 0.098872,
       "mae_20d": -0.118501,
       "horizons": {
         "t1": {
@@ -152333,7 +152333,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 159.10000610351562,
-      "mfe_20d": 0.09912,
+      "mfe_20d": 0.09956,
       "mae_20d": -0.062099,
       "horizons": {
         "t1": {
@@ -152362,7 +152362,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 401.42999267578125,
-      "mfe_20d": 0.095733,
+      "mfe_20d": 0.098872,
       "mae_20d": -0.118501,
       "horizons": {
         "t1": {
@@ -152420,7 +152420,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 11.369999885559082,
-      "mfe_20d": 0.102023,
+      "mfe_20d": 0.102902,
       "mae_20d": -0.051891,
       "horizons": {
         "t1": {
@@ -152507,7 +152507,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 159.10000610351562,
-      "mfe_20d": 0.09912,
+      "mfe_20d": 0.09956,
       "mae_20d": -0.062099,
       "horizons": {
         "t1": {
@@ -152536,7 +152536,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 401.42999267578125,
-      "mfe_20d": 0.095733,
+      "mfe_20d": 0.098872,
       "mae_20d": -0.118501,
       "horizons": {
         "t1": {
@@ -152594,7 +152594,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 11.369999885559082,
-      "mfe_20d": 0.102023,
+      "mfe_20d": 0.102902,
       "mae_20d": -0.051891,
       "horizons": {
         "t1": {
@@ -152681,7 +152681,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 159.10000610351562,
-      "mfe_20d": 0.09912,
+      "mfe_20d": 0.09956,
       "mae_20d": -0.062099,
       "horizons": {
         "t1": {
@@ -152710,7 +152710,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 401.42999267578125,
-      "mfe_20d": 0.095733,
+      "mfe_20d": 0.098872,
       "mae_20d": -0.118501,
       "horizons": {
         "t1": {
@@ -152768,7 +152768,7 @@
       "conviction": 55,
       "entry_date": "2026-12-22",
       "entry_close": 11.369999885559082,
-      "mfe_20d": 0.102023,
+      "mfe_20d": 0.102902,
       "mae_20d": -0.051891,
       "horizons": {
         "t1": {
@@ -152855,7 +152855,7 @@
       "conviction": 55,
       "entry_date": "2026-12-23",
       "entry_close": 151.35000610351562,
-      "mfe_20d": 0.05299,
+      "mfe_20d": 0.053452,
       "mae_20d": -0.056359,
       "horizons": {
         "t1": {
@@ -152884,7 +152884,7 @@
       "conviction": 55,
       "entry_date": "2026-12-23",
       "entry_close": 375.8299865722656,
-      "mfe_20d": 0.034138,
+      "mfe_20d": 0.03749,
       "mae_20d": -0.077588,
       "horizons": {
         "t1": {
@@ -153000,7 +153000,7 @@
       "conviction": 55,
       "entry_date": "2026-12-23",
       "entry_close": 151.35000610351562,
-      "mfe_20d": 0.05299,
+      "mfe_20d": 0.053452,
       "mae_20d": -0.056359,
       "horizons": {
         "t1": {
@@ -153029,7 +153029,7 @@
       "conviction": 55,
       "entry_date": "2026-12-23",
       "entry_close": 375.8299865722656,
-      "mfe_20d": 0.034138,
+      "mfe_20d": 0.03749,
       "mae_20d": -0.077588,
       "horizons": {
         "t1": {
@@ -153145,7 +153145,7 @@
       "conviction": 55,
       "entry_date": "2026-12-23",
       "entry_close": 151.35000610351562,
-      "mfe_20d": 0.05299,
+      "mfe_20d": 0.053452,
       "mae_20d": -0.056359,
       "horizons": {
         "t1": {
@@ -153174,7 +153174,7 @@
       "conviction": 55,
       "entry_date": "2026-12-23",
       "entry_close": 375.8299865722656,
-      "mfe_20d": 0.034138,
+      "mfe_20d": 0.03749,
       "mae_20d": -0.077588,
       "horizons": {
         "t1": {
@@ -153319,7 +153319,7 @@
       "conviction": 55,
       "entry_date": "2026-12-23",
       "entry_close": 151.35000610351562,
-      "mfe_20d": 0.05299,
+      "mfe_20d": 0.053452,
       "mae_20d": -0.056359,
       "horizons": {
         "t1": {
@@ -153348,7 +153348,7 @@
       "conviction": 55,
       "entry_date": "2026-12-23",
       "entry_close": 375.8299865722656,
-      "mfe_20d": 0.034138,
+      "mfe_20d": 0.03749,
       "mae_20d": -0.077588,
       "horizons": {
         "t1": {
@@ -153435,13 +153435,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 151.2899932861328,
-      "mfe_20d": 0.052614,
+      "mfe_20d": 0.053077,
       "mae_20d": -0.020094,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.049177,
+          "asset_return": -0.053011,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153464,13 +153464,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 377.6000061035156,
-      "mfe_20d": 0.038665,
+      "mfe_20d": 0.042002,
       "mae_20d": -0.019333,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.03419,
+          "asset_return": -0.042002,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153499,7 +153499,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.046204,
+          "asset_return": -0.049027,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153522,13 +153522,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 10.829999923706055,
-      "mfe_20d": 0.057248,
+      "mfe_20d": 0.058172,
       "mae_20d": -0.023084,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.054478,
+          "asset_return": -0.058172,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153557,7 +153557,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.054104,
+          "asset_return": -0.05668,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153609,13 +153609,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 151.2899932861328,
-      "mfe_20d": 0.052614,
+      "mfe_20d": 0.053077,
       "mae_20d": -0.020094,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.049177,
+          "asset_return": -0.053011,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153638,13 +153638,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 377.6000061035156,
-      "mfe_20d": 0.038665,
+      "mfe_20d": 0.042002,
       "mae_20d": -0.019333,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.03419,
+          "asset_return": -0.042002,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153673,7 +153673,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.046204,
+          "asset_return": -0.049027,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153696,13 +153696,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 10.829999923706055,
-      "mfe_20d": 0.057248,
+      "mfe_20d": 0.058172,
       "mae_20d": -0.023084,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.054478,
+          "asset_return": -0.058172,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153731,7 +153731,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.054104,
+          "asset_return": -0.05668,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153783,13 +153783,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 151.2899932861328,
-      "mfe_20d": 0.052614,
+      "mfe_20d": 0.053077,
       "mae_20d": -0.020094,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.049177,
+          "asset_return": -0.053011,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153812,13 +153812,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 377.6000061035156,
-      "mfe_20d": 0.038665,
+      "mfe_20d": 0.042002,
       "mae_20d": -0.019333,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.03419,
+          "asset_return": -0.042002,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153847,7 +153847,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.046204,
+          "asset_return": -0.049027,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153870,13 +153870,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 10.829999923706055,
-      "mfe_20d": 0.057248,
+      "mfe_20d": 0.058172,
       "mae_20d": -0.023084,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.054478,
+          "asset_return": -0.058172,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153934,7 +153934,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.054104,
+          "asset_return": -0.05668,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -153981,13 +153981,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 151.2899932861328,
-      "mfe_20d": 0.052614,
+      "mfe_20d": 0.053077,
       "mae_20d": -0.020094,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.049177,
+          "asset_return": -0.053011,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -154010,13 +154010,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 377.6000061035156,
-      "mfe_20d": 0.038665,
+      "mfe_20d": 0.042002,
       "mae_20d": -0.019333,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.03419,
+          "asset_return": -0.042002,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -154045,7 +154045,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.046204,
+          "asset_return": -0.049027,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -154068,13 +154068,13 @@
       "conviction": 55,
       "entry_date": "2026-12-24",
       "entry_close": 10.829999923706055,
-      "mfe_20d": 0.057248,
+      "mfe_20d": 0.058172,
       "mae_20d": -0.023084,
       "horizons": {
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.054478,
+          "asset_return": -0.058172,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -154103,7 +154103,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-25",
-          "asset_return": -0.054104,
+          "asset_return": -0.05668,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -154149,9 +154149,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 200.39999389648438,
-      "mfe_20d": 0.003493,
-      "mae_20d": -0.045359,
+      "entry_close": 199.92999267578125,
+      "mfe_20d": 0.00115,
+      "mae_20d": -0.047817,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154173,9 +154173,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 143.85000610351562,
-      "mfe_20d": 0.003615,
-      "mae_20d": -0.051095,
+      "entry_close": 143.27000427246094,
+      "mfe_20d": 7e-05,
+      "mae_20d": -0.05535,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154197,9 +154197,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 364.69000244140625,
-      "mfe_20d": 0.004634,
-      "mae_20d": -0.040802,
+      "entry_close": 361.739990234375,
+      "mfe_20d": -0.0,
+      "mae_20d": -0.04929,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154221,9 +154221,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 64.19999694824219,
-      "mfe_20d": 0.007321,
-      "mae_20d": -0.048442,
+      "entry_close": 64.01000213623047,
+      "mfe_20d": 0.004374,
+      "mae_20d": -0.051554,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154245,9 +154245,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 10.239999771118164,
-      "mfe_20d": 0.00293,
-      "mae_20d": -0.058594,
+      "entry_close": 10.199999809265137,
+      "mfe_20d": -0.0,
+      "mae_20d": -0.062745,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154269,9 +154269,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 25.700000762939453,
-      "mfe_20d": 0.003891,
-      "mae_20d": -0.0607,
+      "entry_close": 25.6299991607666,
+      "mfe_20d": 0.00117,
+      "mae_20d": -0.063597,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154317,9 +154317,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 200.39999389648438,
-      "mfe_20d": 0.003493,
-      "mae_20d": -0.045359,
+      "entry_close": 199.92999267578125,
+      "mfe_20d": 0.00115,
+      "mae_20d": -0.047817,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154341,9 +154341,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 143.85000610351562,
-      "mfe_20d": 0.003615,
-      "mae_20d": -0.051095,
+      "entry_close": 143.27000427246094,
+      "mfe_20d": 7e-05,
+      "mae_20d": -0.05535,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154365,9 +154365,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 364.69000244140625,
-      "mfe_20d": 0.004634,
-      "mae_20d": -0.040802,
+      "entry_close": 361.739990234375,
+      "mfe_20d": -0.0,
+      "mae_20d": -0.04929,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154389,9 +154389,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 64.19999694824219,
-      "mfe_20d": 0.007321,
-      "mae_20d": -0.048442,
+      "entry_close": 64.01000213623047,
+      "mfe_20d": 0.004374,
+      "mae_20d": -0.051554,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154413,9 +154413,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 10.239999771118164,
-      "mfe_20d": 0.00293,
-      "mae_20d": -0.058594,
+      "entry_close": 10.199999809265137,
+      "mfe_20d": -0.0,
+      "mae_20d": -0.062745,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -154437,9 +154437,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-25",
-      "entry_close": 25.700000762939453,
-      "mfe_20d": 0.003891,
-      "mae_20d": -0.0607,
+      "entry_close": 25.6299991607666,
+      "mfe_20d": 0.00117,
+      "mae_20d": -0.063597,
       "horizons": {
         "t1": {
           "status": "pending"
