@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T13:55:36+08:00",
+  "generated_at": "2026-12-27T18:46:48+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 14,
@@ -155,10 +155,10 @@
       "symbol": "GC=F",
       "group": "商品",
       "unit": "usd",
-      "value": 3646.7,
-      "raw_value": 3646.7,
+      "value": 3651.5,
+      "raw_value": 3651.5,
       "previous_close": 3618.6001,
-      "change_pct": 0.78,
+      "change_pct": 0.91,
       "as_of": "2026-12-24T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -169,10 +169,10 @@
       "symbol": "SI=F",
       "group": "商品",
       "unit": "usd",
-      "value": 42.753,
-      "raw_value": 42.753,
+      "value": 42.81,
+      "raw_value": 42.81,
       "previous_close": 41.461,
-      "change_pct": 3.12,
+      "change_pct": 3.25,
       "as_of": "2026-12-24T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
