@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T22:39:38+08:00",
+  "generated_at": "2026-12-28T11:08:13+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -13,8 +13,8 @@
     "top_attention": [
       "161226",
       "518880",
-      "001309",
       "603986",
+      "001309",
       "300308"
     ]
   },
@@ -25,17 +25,17 @@
       "group": "科技核心",
       "role": "存储核心观察",
       "priority": 5,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -69.3,
+      "composite_score": -90.0,
       "coverage": 50.0,
-      "confluence": 90.8,
+      "confluence": 97.0,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 67.1,
+      "attention_score": 67.5,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -46,15 +46,15 @@
         },
         "technical": {
           "available": true,
-          "score": -82.0,
+          "score": -94.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bearish；RSI 34.76 (weak)；量能 contraction；20日结构 inside_range。"
+          "evidence": "MA60 below/falling；MACD bearish；RSI 33.82 (weak)；量能 contraction；20日结构 new_low_20d。"
         },
         "relative_strength": {
           "available": true,
-          "score": -50.3,
+          "score": -84.1,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.087374；20日相对强弱 -0.035895。"
+          "evidence": "5日相对强弱 -0.100096；20日相对强弱 -0.129254。"
         },
         "industry": {
           "available": false,
@@ -79,13 +79,13 @@
         "negative": [
           {
             "layer": "technical",
-            "score": -82.0,
-            "evidence": "MA60 below/falling；MACD bearish；RSI 34.76 (weak)；量能 contraction；20日结构 inside_range。"
+            "score": -94.0,
+            "evidence": "MA60 below/falling；MACD bearish；RSI 33.82 (weak)；量能 contraction；20日结构 new_low_20d。"
           },
           {
             "layer": "relative_strength",
-            "score": -50.3,
-            "evidence": "5日相对强弱 -0.087374；20日相对强弱 -0.035895。"
+            "score": -84.1,
+            "evidence": "5日相对强弱 -0.100096；20日相对强弱 -0.129254。"
           }
         ]
       },
@@ -104,7 +104,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 34.7,
+      "negative_direction_mass": 45.0,
       "conflict_score": 0.0
     },
     "001309": {
@@ -113,12 +113,12 @@
       "group": "科技核心",
       "role": "存储弹性观察",
       "priority": 5,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -85.8,
+      "composite_score": -86.5,
       "coverage": 50.0,
-      "confluence": 95.7,
+      "confluence": 95.9,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -134,15 +134,15 @@
         },
         "technical": {
           "available": true,
-          "score": -86.0,
+          "score": -82.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bearish；RSI 27.9 (oversold)；量能 contraction；20日结构 new_low_20d。"
+          "evidence": "MA60 below/falling；MACD bearish；RSI 30.44 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": -85.5,
+          "score": -93.2,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.124555；20日相对强弱 -0.129693。"
+          "evidence": "5日相对强弱 -0.112001；20日相对强弱 -0.191257。"
         },
         "industry": {
           "available": false,
@@ -168,13 +168,13 @@
         "negative": [
           {
             "layer": "technical",
-            "score": -86.0,
-            "evidence": "MA60 below/falling；MACD bearish；RSI 27.9 (oversold)；量能 contraction；20日结构 new_low_20d。"
+            "score": -82.0,
+            "evidence": "MA60 below/falling；MACD bearish；RSI 30.44 (weak)；量能 contraction；20日结构 inside_range。"
           },
           {
             "layer": "relative_strength",
-            "score": -85.5,
-            "evidence": "5日相对强弱 -0.124555；20日相对强弱 -0.129693。"
+            "score": -93.2,
+            "evidence": "5日相对强弱 -0.112001；20日相对强弱 -0.191257。"
           }
         ]
       },
@@ -193,7 +193,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 42.9,
+      "negative_direction_mass": 43.2,
       "conflict_score": 0.0
     },
     "300308": {
@@ -202,17 +202,17 @@
       "group": "科技核心",
       "role": "AI硬件核心观察",
       "priority": 4,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -95.6,
+      "composite_score": -88.4,
       "coverage": 50.0,
-      "confluence": 98.7,
+      "confluence": 96.5,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 65.6,
+      "attention_score": 65.4,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -223,15 +223,15 @@
         },
         "technical": {
           "available": true,
-          "score": -94.0,
-          "confidence": "high",
-          "evidence": "MA60 below/falling；MACD bearish；RSI 33.76 (weak)；量能 normal；20日结构 new_low_20d。"
+          "score": -82.0,
+          "confidence": "medium",
+          "evidence": "MA60 below/falling；MACD bearish；RSI 35.27 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
           "score": -98.0,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.175168；20日相对强弱 -0.254948。"
+          "evidence": "5日相对强弱 -0.151025；20日相对强弱 -0.265511。"
         },
         "industry": {
           "available": false,
@@ -256,13 +256,13 @@
         "negative": [
           {
             "layer": "technical",
-            "score": -94.0,
-            "evidence": "MA60 below/falling；MACD bearish；RSI 33.76 (weak)；量能 normal；20日结构 new_low_20d。"
+            "score": -82.0,
+            "evidence": "MA60 below/falling；MACD bearish；RSI 35.27 (weak)；量能 contraction；20日结构 inside_range。"
           },
           {
             "layer": "relative_strength",
             "score": -98.0,
-            "evidence": "5日相对强弱 -0.175168；20日相对强弱 -0.254948。"
+            "evidence": "5日相对强弱 -0.151025；20日相对强弱 -0.265511。"
           }
         ]
       },
@@ -281,7 +281,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 47.8,
+      "negative_direction_mass": 44.2,
       "conflict_score": 0.0
     },
     "002384": {
@@ -290,17 +290,17 @@
       "group": "科技核心",
       "role": "PCB与终端映射",
       "priority": 3,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -92.5,
+      "composite_score": -87.8,
       "coverage": 50.0,
-      "confluence": 97.8,
+      "confluence": 96.3,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 63.5,
+      "attention_score": 63.4,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -311,15 +311,15 @@
         },
         "technical": {
           "available": true,
-          "score": -94.0,
+          "score": -82.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bearish；RSI 33.09 (weak)；量能 contraction；20日结构 new_low_20d。"
+          "evidence": "MA60 below/falling；MACD bearish；RSI 33.77 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": -90.3,
+          "score": -96.4,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.159232；20日相对强弱 -0.153358。"
+          "evidence": "5日相对强弱 -0.151543；20日相对强弱 -0.221431。"
         },
         "industry": {
           "available": false,
@@ -345,13 +345,13 @@
         "negative": [
           {
             "layer": "technical",
-            "score": -94.0,
-            "evidence": "MA60 below/falling；MACD bearish；RSI 33.09 (weak)；量能 contraction；20日结构 new_low_20d。"
+            "score": -82.0,
+            "evidence": "MA60 below/falling；MACD bearish；RSI 33.77 (weak)；量能 contraction；20日结构 inside_range。"
           },
           {
             "layer": "relative_strength",
-            "score": -90.3,
-            "evidence": "5日相对强弱 -0.159232；20日相对强弱 -0.153358。"
+            "score": -96.4,
+            "evidence": "5日相对强弱 -0.151543；20日相对强弱 -0.221431。"
           }
         ]
       },
@@ -370,7 +370,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 46.3,
+      "negative_direction_mass": 43.9,
       "conflict_score": 0.0
     },
     "600667": {
@@ -379,12 +379,12 @@
       "group": "科技核心",
       "role": "扩产与封测映射",
       "priority": 3,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -87.6,
+      "composite_score": -85.5,
       "coverage": 50.0,
-      "confluence": 96.3,
+      "confluence": 95.6,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
@@ -400,15 +400,15 @@
         },
         "technical": {
           "available": true,
-          "score": -94.0,
-          "confidence": "high",
-          "evidence": "MA60 below/falling；MACD bearish；RSI 31.44 (weak)；量能 normal；20日结构 new_low_20d。"
+          "score": -82.0,
+          "confidence": "medium",
+          "evidence": "MA60 below/falling；MACD bearish；RSI 32.86 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": -78.1,
+          "score": -90.7,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.102191；20日相对强弱 -0.10366。"
+          "evidence": "5日相对强弱 -0.112832；20日相对强弱 -0.165913。"
         },
         "industry": {
           "available": false,
@@ -433,13 +433,13 @@
         "negative": [
           {
             "layer": "technical",
-            "score": -94.0,
-            "evidence": "MA60 below/falling；MACD bearish；RSI 31.44 (weak)；量能 normal；20日结构 new_low_20d。"
+            "score": -82.0,
+            "evidence": "MA60 below/falling；MACD bearish；RSI 32.86 (weak)；量能 contraction；20日结构 inside_range。"
           },
           {
             "layer": "relative_strength",
-            "score": -78.1,
-            "evidence": "5日相对强弱 -0.102191；20日相对强弱 -0.10366。"
+            "score": -90.7,
+            "evidence": "5日相对强弱 -0.112832；20日相对强弱 -0.165913。"
           }
         ]
       },
@@ -458,7 +458,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 43.8,
+      "negative_direction_mass": 42.7,
       "conflict_score": 0.0
     },
     "000636": {
@@ -467,17 +467,17 @@
       "group": "科技核心",
       "role": "MLCC周期观察",
       "priority": 3,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "base_bias": "bearish",
       "matrix_direction": "bearish",
-      "composite_score": -86.2,
+      "composite_score": -84.0,
       "coverage": 50.0,
-      "confluence": 95.9,
+      "confluence": 95.2,
       "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
       "thesis_state": "supported",
-      "attention_score": 63.4,
+      "attention_score": 63.3,
       "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
@@ -488,15 +488,15 @@
         },
         "technical": {
           "available": true,
-          "score": -94.0,
+          "score": -82.0,
           "confidence": "medium",
-          "evidence": "MA60 below/falling；MACD bearish；RSI 32.97 (weak)；量能 contraction；20日结构 new_low_20d。"
+          "evidence": "MA60 below/falling；MACD bearish；RSI 36.12 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
           "available": true,
-          "score": -74.5,
+          "score": -86.9,
           "confidence": "high",
-          "evidence": "5日相对强弱 -0.115122；20日相对强弱 -0.089034。"
+          "evidence": "5日相对强弱 -0.107491；20日相对强弱 -0.141801。"
         },
         "industry": {
           "available": false,
@@ -521,13 +521,13 @@
         "negative": [
           {
             "layer": "technical",
-            "score": -94.0,
-            "evidence": "MA60 below/falling；MACD bearish；RSI 32.97 (weak)；量能 contraction；20日结构 new_low_20d。"
+            "score": -82.0,
+            "evidence": "MA60 below/falling；MACD bearish；RSI 36.12 (weak)；量能 contraction；20日结构 inside_range。"
           },
           {
             "layer": "relative_strength",
-            "score": -74.5,
-            "evidence": "5日相对强弱 -0.115122；20日相对强弱 -0.089034。"
+            "score": -86.9,
+            "evidence": "5日相对强弱 -0.107491；20日相对强弱 -0.141801。"
           }
         ]
       },
@@ -546,7 +546,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 43.1,
+      "negative_direction_mass": 42.0,
       "conflict_score": 0.0
     },
     "161226": {
@@ -799,8 +799,8 @@
   "ranking": [
     "161226",
     "518880",
-    "001309",
     "603986",
+    "001309",
     "300308",
     "002384",
     "600667",
