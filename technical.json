@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T11:08:12+08:00",
-  "source_generated_at": "2026-12-28T11:08:12+08:00",
+  "generated_at": "2026-12-28T15:07:00+08:00",
+  "source_generated_at": "2026-12-28T15:07:00+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -39,24 +39,24 @@
       "as_of": "2026-12-28",
       "source_status": "fresh",
       "observations": 140,
-      "close": 197.6,
+      "close": 196.15,
       "ma60": {
-        "value": 249.6353,
+        "value": 249.6112,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.010629
+        "slope_pct": -0.010725
       },
-      "rsi14": 33.82,
+      "rsi14": 33.26,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -9.90511,
-        "dea": -8.8615,
-        "hist": -2.08722,
+        "dif": -10.02078,
+        "dea": -8.88464,
+        "hist": -2.27229,
         "state": "bearish",
         "cross_age": 1
       },
       "volume": {
-        "ratio20": 0.353,
+        "ratio20": 0.605,
         "state": "contraction"
       },
       "breakout_20d": "new_low_20d",
@@ -69,25 +69,25 @@
       "as_of": "2026-12-28",
       "source_status": "fresh",
       "observations": 140,
-      "close": 145.85,
+      "close": 144.65,
       "ma60": {
-        "value": 195.3666,
+        "value": 195.3466,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.010079
+        "slope_pct": -0.01018
       },
-      "rsi14": 30.44,
-      "rsi_zone": "weak",
+      "rsi14": 29.28,
+      "rsi_zone": "oversold",
       "macd": {
-        "dif": -11.29517,
-        "dea": -9.12429,
-        "hist": -4.34176,
+        "dif": -11.3909,
+        "dea": -9.14344,
+        "hist": -4.49492,
         "state": "bearish",
         "cross_age": 4
       },
       "volume": {
-        "ratio20": 0.512,
-        "state": "contraction"
+        "ratio20": 0.783,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -99,25 +99,25 @@
       "as_of": "2026-12-28",
       "source_status": "fresh",
       "observations": 140,
-      "close": 367.36,
+      "close": 368.48,
       "ma60": {
-        "value": 515.3825,
+        "value": 515.4012,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.014269
+        "slope_pct": -0.014234
       },
-      "rsi14": 35.27,
+      "rsi14": 35.56,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -29.39785,
-        "dea": -26.57203,
-        "hist": -5.65166,
+        "dif": -29.30851,
+        "dea": -26.55416,
+        "hist": -5.5087,
         "state": "bearish",
         "cross_age": 2
       },
       "volume": {
-        "ratio20": 0.525,
-        "state": "contraction"
+        "ratio20": 0.801,
+        "state": "normal"
       },
       "breakout_20d": "inside_range",
       "data_quality": "usable",
@@ -129,24 +129,24 @@
       "as_of": "2026-12-28",
       "source_status": "fresh",
       "observations": 140,
-      "close": 64.44,
+      "close": 64.29,
       "ma60": {
-        "value": 93.0057,
+        "value": 93.0032,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.018268
+        "slope_pct": -0.018295
       },
-      "rsi14": 33.77,
+      "rsi14": 33.53,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -5.51737,
-        "dea": -5.20192,
-        "hist": -0.6309,
+        "dif": -5.52933,
+        "dea": -5.20431,
+        "hist": -0.65005,
         "state": "bearish",
         "cross_age": 1
       },
       "volume": {
-        "ratio20": 0.418,
+        "ratio20": 0.636,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -176,7 +176,7 @@
         "cross_age": 3
       },
       "volume": {
-        "ratio20": 0.347,
+        "ratio20": 0.595,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -189,24 +189,24 @@
       "as_of": "2026-12-28",
       "source_status": "fresh",
       "observations": 140,
-      "close": 26.3,
+      "close": 26.24,
       "ma60": {
-        "value": 33.7515,
+        "value": 33.7505,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.01177
+        "slope_pct": -0.0118
       },
-      "rsi14": 36.12,
+      "rsi14": 35.85,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -1.52246,
-        "dea": -1.23047,
-        "hist": -0.58399,
+        "dif": -1.52725,
+        "dea": -1.23143,
+        "hist": -0.59165,
         "state": "bearish",
         "cross_age": 3
       },
       "volume": {
-        "ratio20": 0.326,
+        "ratio20": 0.566,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -306,67 +306,25 @@
   },
   "state_changes": [
     {
-      "code": "603986",
-      "name": "兆易创新",
-      "field": "breakout_20d",
-      "from": "inside_range",
-      "to": "new_low_20d"
-    },
-    {
       "code": "001309",
       "name": "德明利",
       "field": "rsi_zone",
-      "from": "oversold",
-      "to": "weak"
+      "from": "weak",
+      "to": "oversold"
     },
     {
       "code": "001309",
       "name": "德明利",
-      "field": "breakout_20d",
-      "from": "new_low_20d",
-      "to": "inside_range"
+      "field": "volume",
+      "from": "contraction",
+      "to": "normal"
     },
     {
       "code": "300308",
       "name": "中际旭创",
       "field": "volume",
-      "from": "normal",
-      "to": "contraction"
-    },
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "field": "breakout_20d",
-      "from": "new_low_20d",
-      "to": "inside_range"
-    },
-    {
-      "code": "002384",
-      "name": "东山精密",
-      "field": "breakout_20d",
-      "from": "new_low_20d",
-      "to": "inside_range"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "volume",
-      "from": "normal",
-      "to": "contraction"
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "field": "breakout_20d",
-      "from": "new_low_20d",
-      "to": "inside_range"
-    },
-    {
-      "code": "000636",
-      "name": "风华高科",
-      "field": "breakout_20d",
-      "from": "new_low_20d",
-      "to": "inside_range"
+      "from": "contraction",
+      "to": "normal"
     }
   ],
   "methodology": {

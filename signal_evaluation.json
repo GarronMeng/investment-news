@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T11:08:13+08:00",
-  "history_generated_at": "2026-12-28T11:08:12+08:00",
+  "generated_at": "2026-12-28T15:07:01+08:00",
+  "history_generated_at": "2026-12-28T15:07:00+08:00",
   "summary": {
     "t1": {
       "settled": 4130,
@@ -151598,7 +151598,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.124618,
+          "asset_return": -0.131042,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151632,7 +151632,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.136522,
+          "asset_return": -0.143627,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -151666,7 +151666,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.175546,
+          "asset_return": -0.173033,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151700,7 +151700,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.176064,
+          "asset_return": -0.177982,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151768,7 +151768,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.132013,
+          "asset_return": -0.133993,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151904,7 +151904,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.124618,
+          "asset_return": -0.131042,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -151938,7 +151938,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.136522,
+          "asset_return": -0.143627,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -151972,7 +151972,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.175546,
+          "asset_return": -0.173033,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -152006,7 +152006,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.176064,
+          "asset_return": -0.177982,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -152074,7 +152074,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.132013,
+          "asset_return": -0.133993,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -152176,7 +152176,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.176064,
+          "asset_return": -0.177982,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -152210,7 +152210,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.124618,
+          "asset_return": -0.131042,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -152244,7 +152244,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.136522,
+          "asset_return": -0.143627,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -152278,7 +152278,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.175546,
+          "asset_return": -0.173033,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -152312,7 +152312,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.176064,
+          "asset_return": -0.177982,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -152380,7 +152380,7 @@
         "t5": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.132013,
+          "asset_return": -0.133993,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154591,7 +154591,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -154620,7 +154620,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154649,7 +154649,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154678,7 +154678,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154736,7 +154736,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154794,7 +154794,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -154823,7 +154823,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154852,7 +154852,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154881,7 +154881,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154939,7 +154939,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -154997,7 +154997,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -155026,7 +155026,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155055,7 +155055,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155084,7 +155084,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155142,7 +155142,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155272,7 +155272,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -155301,7 +155301,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155330,7 +155330,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155359,7 +155359,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155417,7 +155417,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155518,7 +155518,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -155547,7 +155547,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155576,7 +155576,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155605,7 +155605,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155663,7 +155663,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155764,7 +155764,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -155793,7 +155793,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155822,7 +155822,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155851,7 +155851,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -155909,7 +155909,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156010,7 +156010,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -156039,7 +156039,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156068,7 +156068,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156097,7 +156097,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156155,7 +156155,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156256,7 +156256,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -156285,7 +156285,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156314,7 +156314,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156343,7 +156343,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156401,7 +156401,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156502,7 +156502,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -156531,7 +156531,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156560,7 +156560,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156589,7 +156589,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156647,7 +156647,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156748,7 +156748,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -156777,7 +156777,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156806,7 +156806,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156835,7 +156835,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156893,7 +156893,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -156994,7 +156994,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -157023,7 +157023,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -157052,7 +157052,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -157081,7 +157081,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -157139,7 +157139,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -157240,7 +157240,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.011654,
+          "asset_return": -0.018907,
           "benchmark_return": null,
           "excess_return": null,
           "correct": true
@@ -157269,7 +157269,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.018008,
+          "asset_return": 0.009632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -157298,7 +157298,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.015536,
+          "asset_return": 0.018632,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -157327,7 +157327,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.006718,
+          "asset_return": 0.004374,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -157385,7 +157385,7 @@
         "t1": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": 0.026141,
+          "asset_return": 0.0238,
           "benchmark_return": null,
           "excess_return": null,
           "correct": false
@@ -157479,9 +157479,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-28",
-      "entry_close": 197.60000610351562,
-      "mfe_20d": 0.012146,
-      "mae_20d": -0.023178,
+      "entry_close": 196.14999389648438,
+      "mfe_20d": 0.004843,
+      "mae_20d": -0.030742,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -157503,9 +157503,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-28",
-      "entry_close": 145.85000610351562,
-      "mfe_20d": 0.022969,
-      "mae_20d": -0.014673,
+      "entry_close": 144.64999389648438,
+      "mfe_20d": 0.014863,
+      "mae_20d": -0.02309,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -157527,9 +157527,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-28",
-      "entry_close": 367.3599853515625,
-      "mfe_20d": 0.022757,
-      "mae_20d": -0.032148,
+      "entry_close": 368.4800109863281,
+      "mfe_20d": 0.025727,
+      "mae_20d": -0.029011,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -157551,9 +157551,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-28",
-      "entry_close": 64.44000244140625,
-      "mfe_20d": 0.023898,
-      "mae_20d": -0.022657,
+      "entry_close": 64.29000091552734,
+      "mfe_20d": 0.021621,
+      "mae_20d": -0.025043,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -157577,7 +157577,7 @@
       "entry_date": "2026-12-28",
       "entry_close": 10.300000190734863,
       "mfe_20d": 0.023301,
-      "mae_20d": -0.016505,
+      "mae_20d": -0.017476,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -157599,9 +157599,9 @@
       "research_status": "market_watch",
       "conviction": 55,
       "entry_date": "2026-12-28",
-      "entry_close": 26.299999237060547,
-      "mfe_20d": 0.031939,
-      "mae_20d": -0.019772,
+      "entry_close": 26.239999771118164,
+      "mfe_20d": 0.029726,
+      "mae_20d": -0.022104,
       "horizons": {
         "t1": {
           "status": "pending"
@@ -157664,6 +157664,222 @@
     },
     {
       "decision_id": "80c099e9c525bdff",
+      "asset": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "signal_date": "2026-12-25",
+      "bias": "bullish",
+      "research_status": "market_watch",
+      "conviction": 50.0,
+      "entry_date": "2026-12-25",
+      "entry_close": 0.846,
+      "mfe_20d": 0.015366,
+      "mae_20d": -0.002364,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "d789e7db206fcaa7",
+      "asset": "603986",
+      "name": "兆易创新",
+      "signal_date": "2026-12-28",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-28",
+      "entry_close": 196.14999389648438,
+      "mfe_20d": 0.004843,
+      "mae_20d": -0.030742,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "d778ae4b5b9f1ccd",
+      "asset": "001309",
+      "name": "德明利",
+      "signal_date": "2026-12-28",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-28",
+      "entry_close": 144.64999389648438,
+      "mfe_20d": 0.014863,
+      "mae_20d": -0.02309,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "a62576bba91d26ea",
+      "asset": "300308",
+      "name": "中际旭创",
+      "signal_date": "2026-12-28",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-28",
+      "entry_close": 368.4800109863281,
+      "mfe_20d": 0.025727,
+      "mae_20d": -0.029011,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "eb904067174dd111",
+      "asset": "002384",
+      "name": "东山精密",
+      "signal_date": "2026-12-28",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-28",
+      "entry_close": 64.29000091552734,
+      "mfe_20d": 0.021621,
+      "mae_20d": -0.025043,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "c84dface70e4d1bb",
+      "asset": "600667",
+      "name": "太极实业",
+      "signal_date": "2026-12-28",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-28",
+      "entry_close": 10.300000190734863,
+      "mfe_20d": 0.023301,
+      "mae_20d": -0.017476,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "4581985119202540",
+      "asset": "000636",
+      "name": "风华高科",
+      "signal_date": "2026-12-28",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-28",
+      "entry_close": 26.239999771118164,
+      "mfe_20d": 0.029726,
+      "mae_20d": -0.022104,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "cd9c1d4fc1130f25",
+      "asset": "161226",
+      "name": "国投白银LOF",
+      "signal_date": "2026-12-25",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 30.0,
+      "entry_date": "2026-12-25",
+      "entry_close": 1.266,
+      "mfe_20d": 0.00158,
+      "mae_20d": -0.007109,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "35f657704674e34c",
+      "asset": "518880",
+      "name": "黄金ETF华安",
+      "signal_date": "2026-12-25",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 30.0,
+      "entry_date": "2026-12-25",
+      "entry_close": 7.407,
+      "mfe_20d": 0.00216,
+      "mae_20d": -0.00459,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "1d0719cad06bec13",
       "asset": "517380",
       "name": "创新药沪港深ETF天弘",
       "signal_date": "2026-12-25",

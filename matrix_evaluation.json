@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T11:08:13+08:00",
-  "history_generated_at": "2026-12-28T11:08:12+08:00",
+  "generated_at": "2026-12-28T15:07:02+08:00",
+  "history_generated_at": "2026-12-28T15:07:00+08:00",
   "records": 740,
   "raw_ledger_records": 768,
   "superseded_records": 28,
@@ -34542,7 +34542,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.186011,
+          "asset_return": -0.187868,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34589,7 +34589,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.235467,
+          "asset_return": -0.241757,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34636,7 +34636,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.265641,
+          "asset_return": -0.26735,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34683,7 +34683,7 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.30972,
+          "asset_return": -0.307616,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
@@ -34777,11 +34777,11 @@
         "t20": {
           "status": "settled",
           "date": "2026-12-28",
-          "asset_return": -0.173464,
+          "asset_return": -0.179529,
           "benchmark_return": null,
           "excess_return": null,
           "absolute_excess": null,
-          "directional_excess": 0.173464,
+          "directional_excess": 0.179529,
           "correct": true
         }
       }
@@ -34909,7 +34909,7 @@
           "settled": 41,
           "directional_settled": 41,
           "win_rate": 0.7073,
-          "mean_directional_excess": 0.042299,
+          "mean_directional_excess": 0.042447,
           "mean_excess_return": -0.057922,
           "mean_absolute_excess": 0.104504,
           "readout": "usable"
@@ -35135,7 +35135,7 @@
           "settled": 165,
           "directional_settled": 165,
           "win_rate": 0.6727,
-          "mean_directional_excess": 0.05011,
+          "mean_directional_excess": 0.050146,
           "mean_excess_return": -0.066896,
           "mean_absolute_excess": 0.09688,
           "readout": "usable"
