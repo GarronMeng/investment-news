@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T14:13:02+08:00",
+  "generated_at": "2026-12-29T14:58:56+08:00",
   "timezone": "Asia/Shanghai",
   "states": {
     "overseas_risk": {
       "title": "海外风险",
-      "level": "calm",
-      "label": "低波动",
-      "tone": "positive",
-      "status": "stale",
+      "level": "normal",
+      "label": "正常",
+      "tone": "neutral",
+      "status": "fresh",
       "summary": "用于校准海外风险环境，不直接触发A股买卖。",
       "metric_id": "vix"
     },
     "leverage_sentiment": {
       "title": "杠杆情绪",
-      "level": "stable",
-      "label": "中性",
-      "tone": "neutral",
+      "level": "cooling",
+      "label": "杠杆降温",
+      "tone": "positive",
       "status": "fresh",
       "summary": "观察融资余额5日变化与20日位置，资金流不在本阶段计分。",
       "metric_id": "margin_balance"
@@ -26,51 +26,45 @@
     {
       "id": "vix",
       "label": "VIX海外风险",
-      "value": 14.82,
+      "value": 15.43,
       "unit": "点",
-      "as_of": "2026-12-24",
-      "lag_days": 4,
-      "status": "stale",
+      "as_of": "2026-12-28",
+      "lag_days": 1,
+      "status": "fresh",
       "confidence": "medium",
       "source": "OpenBB/YFinance",
       "source_url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-      "change_1d_pct": -5.48,
-      "percentile_20d": 5.0,
-      "level": "calm",
-      "state_label": "低波动",
-      "tone": "positive",
+      "change_1d_pct": 4.12,
+      "percentile_20d": 10.0,
+      "level": "normal",
+      "state_label": "正常",
+      "tone": "neutral",
       "sample_size": 20
     },
     {
       "id": "margin_balance",
       "label": "A股杠杆情绪",
-      "value": 21773.26,
-      "total_margin_balance": 22065.18,
-      "financing_buy_amount": 1149.55,
+      "value": 21573.65,
+      "total_margin_balance": 21866.86,
+      "financing_buy_amount": 1108.9,
       "unit": "亿元",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "lag_days": 4,
       "status": "fresh",
       "confidence": "high",
       "source": "SSE+SZSE via AKShare",
       "source_url": "https://www.sse.com.cn/market/othersdata/margin/sum/",
-      "change_1d_pct": -0.03,
-      "change_5d_pct": -0.72,
-      "zscore_20d": 0.18,
-      "level": "stable",
-      "state_label": "中性",
-      "tone": "neutral",
+      "change_1d_pct": -0.92,
+      "change_5d_pct": -1.49,
+      "zscore_20d": -0.53,
+      "level": "cooling",
+      "state_label": "杠杆降温",
+      "tone": "positive",
       "sample_size": 20
     }
   ],
   "history": {
     "margin_balance": [
-      {
-        "date": "2026-11-03",
-        "financing": 22630.258517280003,
-        "total": 22913.86001311,
-        "buy": 1217.28383144
-      },
       {
         "date": "2026-11-04",
         "financing": 22643.545819799998,
@@ -244,6 +238,12 @@
         "financing": 21773.26203595,
         "total": 22065.18064243,
         "buy": 1149.54730464
+      },
+      {
+        "date": "2026-12-25",
+        "financing": 21573.65210505,
+        "total": 21866.85580387,
+        "buy": 1108.90193429
       }
     ]
   },
