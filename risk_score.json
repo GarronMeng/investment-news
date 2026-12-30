@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T19:22:19+08:00",
+  "generated_at": "2026-12-30T23:04:52+08:00",
   "score": 42.4,
   "label": "balanced",
   "coverage": 100.0,
@@ -22,7 +22,7 @@
       "score": 89.0,
       "weight": 20,
       "available": true,
-      "evidence": "MA60 below/falling；MACD bearish；RSI weak"
+      "evidence": "MA60 below/falling；MACD bearish；RSI neutral"
     },
     "leverage": {
       "score": 36.5,
@@ -47,7 +47,7 @@
     {
       "component": "trend",
       "score": 89.0,
-      "evidence": "MA60 below/falling；MACD bearish；RSI weak"
+      "evidence": "MA60 below/falling；MACD bearish；RSI neutral"
     },
     {
       "component": "valuation",
