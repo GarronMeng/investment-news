@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T18:57:16+08:00",
-  "source_generated_at": "2026-12-30T18:57:15+08:00",
+  "generated_at": "2026-12-30T19:22:18+08:00",
+  "source_generated_at": "2026-12-30T19:22:18+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -304,22 +304,7 @@
       "condition_state": "conditions_not_met"
     }
   },
-  "state_changes": [
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "field": "volume",
-      "from": "contraction",
-      "to": "normal"
-    },
-    {
-      "code": "002384",
-      "name": "东山精密",
-      "field": "volume",
-      "from": "contraction",
-      "to": "normal"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "rsi14": "Wilder RSI(14)",
     "macd": "EMA12/EMA26 DIF, EMA9 signal, histogram=(DIF-DEA)*2",

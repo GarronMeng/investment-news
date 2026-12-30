@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T18:57:17+08:00",
-  "history_generated_at": "2026-12-30T18:57:15+08:00",
+  "generated_at": "2026-12-30T19:22:19+08:00",
+  "history_generated_at": "2026-12-30T19:22:18+08:00",
   "summary": {
     "t1": {
       "settled": 4220,
@@ -160097,6 +160097,174 @@
     },
     {
       "decision_id": "33541b2db82e90cb",
+      "asset": "161226",
+      "name": "国投白银LOF",
+      "signal_date": "2026-12-29",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 30.0,
+      "entry_date": "2026-12-29",
+      "entry_close": 1.262,
+      "mfe_20d": 0.006339,
+      "mae_20d": -0.002377,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "0bfc2c5014b9cc4d",
+      "asset": "603986",
+      "name": "兆易创新",
+      "signal_date": "2026-12-30",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-30",
+      "entry_close": 193.02000427246094,
+      "mfe_20d": 0.015491,
+      "mae_20d": -0.018858,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "a88189cb416421d6",
+      "asset": "001309",
+      "name": "德明利",
+      "signal_date": "2026-12-30",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-30",
+      "entry_close": 141.5500030517578,
+      "mfe_20d": 0.02296,
+      "mae_20d": -0.015684,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "f9bbed289788a35c",
+      "asset": "300308",
+      "name": "中际旭创",
+      "signal_date": "2026-12-30",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-30",
+      "entry_close": 368.25,
+      "mfe_20d": 0.011568,
+      "mae_20d": -0.028649,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "a406b87c7cb99f27",
+      "asset": "002384",
+      "name": "东山精密",
+      "signal_date": "2026-12-30",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-30",
+      "entry_close": 64.7699966430664,
+      "mfe_20d": 0.020225,
+      "mae_20d": -0.02918,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "d3301e219a78dd3f",
+      "asset": "600667",
+      "name": "太极实业",
+      "signal_date": "2026-12-30",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-30",
+      "entry_close": 10.15999984741211,
+      "mfe_20d": 0.024606,
+      "mae_20d": -0.022638,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "a1a1ccb45251713b",
+      "asset": "000636",
+      "name": "风华高科",
+      "signal_date": "2026-12-30",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 55,
+      "entry_date": "2026-12-30",
+      "entry_close": 26.09000015258789,
+      "mfe_20d": 0.022614,
+      "mae_20d": -0.030663,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "9c14d924e3ca1b2b",
       "asset": "161226",
       "name": "国投白银LOF",
       "signal_date": "2026-12-29",
