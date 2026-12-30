@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T19:23:31+08:00",
+  "generated_at": "2026-12-30T23:06:31+08:00",
   "timezone": "Asia/Shanghai",
   "title": "Daily Flash · 每日投资驾驶舱",
-  "core_conclusion": "A股状态为 Risk-on，上涨家数占比 96.5%，风险温度 42/100（balanced）。沪深300 PE-TTM 13.14；10年分位 49.1%；强势：半导体设备、半导体材料、集成电路制造；弱势：水产养殖、国有大型银行Ⅲ、电信运营商。研究复核优先关注 国投白银LOF、兆易创新、德明利；该排序代表证据变化与复核优先级，不代表交易优先级。资金/期指：融资余额21528亿元，5日-1.94%；南向成交净买额+18.3亿元。 主线财报已确认披露 0/21 个研究样本。",
+  "core_conclusion": "A股状态为 Risk-on，上涨家数占比 96.5%，风险温度 42/100（balanced）。沪深300 PE-TTM 13.14；10年分位 49.1%；强势：半导体设备、半导体材料、集成电路制造；弱势：水产养殖、国有大型银行Ⅲ、电信运营商。研究复核优先关注 创新药沪港深ETF天弘、兆易创新、德明利；该排序代表证据变化与复核优先级，不代表交易优先级。资金/期指：融资余额21528亿元，5日-1.94%；南向成交净买额+18.3亿元。 主线财报已确认披露 0/21 个研究样本。",
   "market": {
     "regime": {
       "label": "Risk-on",
@@ -365,11 +365,11 @@
       "symbol": "^GSPC",
       "group": "美股",
       "unit": "index",
-      "value": 7393.3999,
-      "raw_value": 7393.3999,
-      "previous_close": 7418.9702,
-      "change_pct": -0.34,
-      "as_of": "2026-12-29T22:30:00+08:00",
+      "value": 7388.3999,
+      "raw_value": 7388.3999,
+      "previous_close": 7393.3999,
+      "change_pct": -0.07,
+      "as_of": "2026-12-30T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -379,11 +379,11 @@
       "symbol": "^IXIC",
       "group": "美股",
       "unit": "index",
-      "value": 24936.3301,
-      "raw_value": 24936.3301,
-      "previous_close": 25090.6309,
-      "change_pct": -0.61,
-      "as_of": "2026-12-29T22:30:00+08:00",
+      "value": 24959.0293,
+      "raw_value": 24959.0293,
+      "previous_close": 24936.3301,
+      "change_pct": 0.09,
+      "as_of": "2026-12-30T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -393,11 +393,11 @@
       "symbol": "^SOX",
       "group": "美股",
       "unit": "index",
-      "value": 9634.7998,
-      "raw_value": 9634.7998,
-      "previous_close": 9825.0703,
-      "change_pct": -1.94,
-      "as_of": "2026-12-29T22:30:00+08:00",
+      "value": 9650.0342,
+      "raw_value": 9650.0342,
+      "previous_close": 9634.7998,
+      "change_pct": 0.16,
+      "as_of": "2026-12-30T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -421,11 +421,11 @@
       "symbol": "^N225",
       "group": "亚洲",
       "unit": "index",
-      "value": 61060.4609,
-      "raw_value": 61060.4609,
-      "previous_close": 60755.8086,
-      "change_pct": 0.5,
-      "as_of": "2026-12-30T08:00:00+08:00",
+      "value": 60755.8086,
+      "raw_value": 60755.8086,
+      "previous_close": 59947.2695,
+      "change_pct": 1.35,
+      "as_of": "2026-12-29T08:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -435,11 +435,11 @@
       "symbol": "^KS11",
       "group": "亚洲",
       "unit": "index",
-      "value": 5177.7998,
-      "raw_value": 5177.7998,
-      "previous_close": 5238.4399,
-      "change_pct": -1.16,
-      "as_of": "2026-12-30T08:00:00+08:00",
+      "value": 5238.4399,
+      "raw_value": 5238.4399,
+      "previous_close": 5139.0898,
+      "change_pct": 1.93,
+      "as_of": "2026-12-29T08:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -449,10 +449,10 @@
       "symbol": "^VIX",
       "group": "风险",
       "unit": "index",
-      "value": 15.71,
-      "raw_value": 15.71,
+      "value": 15.48,
+      "raw_value": 15.48,
       "previous_close": 15.55,
-      "change_pct": 1.03,
+      "change_pct": -0.45,
       "as_of": "2026-12-30T16:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -463,11 +463,11 @@
       "symbol": "^TNX",
       "group": "利率",
       "unit": "yield",
-      "value": 5.064,
-      "raw_value": 5.064,
-      "previous_close": 5.036,
-      "change_pct": 0.56,
-      "as_of": "2026-12-29T21:20:00+08:00",
+      "value": 5.066,
+      "raw_value": 5.066,
+      "previous_close": 5.064,
+      "change_pct": 0.04,
+      "as_of": "2026-12-30T21:20:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -477,10 +477,10 @@
       "symbol": "DX-Y.NYB",
       "group": "汇率",
       "unit": "index",
-      "value": 106.9,
-      "raw_value": 106.9,
+      "value": 106.847,
+      "raw_value": 106.847,
       "previous_close": 106.81,
-      "change_pct": 0.08,
+      "change_pct": 0.03,
       "as_of": "2026-12-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -491,11 +491,11 @@
       "symbol": "CNH=X",
       "group": "汇率",
       "unit": "fx",
-      "value": 6.6594,
-      "raw_value": 6.6594,
+      "value": 6.6613,
+      "raw_value": 6.6613,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-12-30T19:23:05+08:00",
+      "as_of": "2026-12-30T23:05:34+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -505,10 +505,10 @@
       "symbol": "GC=F",
       "group": "商品",
       "unit": "usd",
-      "value": 3554.7,
-      "raw_value": 3554.7,
+      "value": 3564.5,
+      "raw_value": 3564.5,
       "previous_close": 3564.2,
-      "change_pct": -0.27,
+      "change_pct": 0.01,
       "as_of": "2026-12-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -519,10 +519,10 @@
       "symbol": "SI=F",
       "group": "商品",
       "unit": "usd",
-      "value": 41.075,
-      "raw_value": 41.075,
+      "value": 41.49,
+      "raw_value": 41.49,
       "previous_close": 41.133,
-      "change_pct": -0.14,
+      "change_pct": 0.87,
       "as_of": "2026-12-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -538,8 +538,9 @@
       "previous_close": 78.93,
       "change_pct": -2.47,
       "as_of": "2026-12-30T13:00:00+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "Yahoo returned no close for CL=F"
     },
     {
       "key": "brent",
@@ -547,10 +548,10 @@
       "symbol": "BZ=F",
       "group": "商品",
       "unit": "usd",
-      "value": 85.24,
-      "raw_value": 85.24,
+      "value": 85.03,
+      "raw_value": 85.03,
       "previous_close": 89.37,
-      "change_pct": -4.62,
+      "change_pct": -4.86,
       "as_of": "2026-12-30T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -629,21 +630,21 @@
     },
     {
       "name": "美股隔夜",
-      "score": -19.3,
-      "label": "偏空",
+      "score": 1.2,
+      "label": "中性",
       "weight": 4,
       "evidence": "标普/纳指/费半平均涨跌"
     },
     {
       "name": "美债 / 美元",
-      "score": -5.0,
+      "score": -0.6,
       "label": "中性",
       "weight": 5,
       "evidence": "收益率与美元上行对长久期风险资产偏压制"
     },
     {
       "name": "商品避险",
-      "score": -28.1,
+      "score": -24.2,
       "label": "偏空",
       "weight": 3,
       "evidence": "黄金/白银/原油组合变化"
@@ -676,7 +677,7 @@
         "德明利"
       ],
       "direction": "bearish",
-      "score": -88.3,
+      "score": -90.2,
       "event_score": null,
       "technical_score": -90.0,
       "industry_score": null
@@ -691,7 +692,7 @@
         "中际旭创"
       ],
       "direction": "bearish",
-      "score": -75.9,
+      "score": -80.0,
       "event_score": null,
       "technical_score": -82.0,
       "industry_score": null
@@ -706,7 +707,7 @@
         "东山精密"
       ],
       "direction": "bearish",
-      "score": -80.1,
+      "score": -83.3,
       "event_score": null,
       "technical_score": -82.0,
       "industry_score": null
@@ -721,7 +722,7 @@
         "太极实业"
       ],
       "direction": "bearish",
-      "score": -83.4,
+      "score": -85.3,
       "event_score": null,
       "technical_score": -82.0,
       "industry_score": null
@@ -736,14 +737,14 @@
         "风华高科"
       ],
       "direction": "bearish",
-      "score": -78.7,
+      "score": -82.2,
       "event_score": null,
       "technical_score": -82.0,
       "industry_score": null
     },
     {
       "theme": "创新药",
-      "status": "等待确认",
+      "status": "证据冲突",
       "assets": [
         "517380"
       ],
@@ -751,57 +752,57 @@
         "创新药沪港深ETF天弘"
       ],
       "direction": "neutral",
-      "score": -8.2,
+      "score": -10.1,
       "event_score": null,
       "technical_score": -24.0,
       "industry_score": null
     },
     {
       "theme": "黄金",
-      "status": "等待确认",
+      "status": "方向获支持",
       "assets": [
         "518880"
       ],
       "names": [
         "黄金ETF华安"
       ],
-      "direction": "neutral",
-      "score": -9.8,
+      "direction": "bearish",
+      "score": -56.9,
       "event_score": null,
-      "technical_score": -34.0,
+      "technical_score": -94.0,
       "industry_score": null
     },
     {
       "theme": "白银",
-      "status": "证据冲突",
+      "status": "方向获支持",
       "assets": [
         "161226"
       ],
       "names": [
         "国投白银LOF"
       ],
-      "direction": "neutral",
-      "score": -13.6,
+      "direction": "bearish",
+      "score": -30.3,
       "event_score": null,
-      "technical_score": -34.0,
+      "technical_score": -46.0,
       "industry_score": null
     }
   ],
   "outlook": {
-    "base": "当前基准情景：regime=risk_on，风险温度=42.4；Matrix中 confirmed=0、supported=6。",
+    "base": "当前基准情景：regime=risk_on，风险温度=42.4；Matrix中 confirmed=0、supported=8。",
     "bullish": "若上涨占比重新站上50%、Market Regime转向risk_on/narrow_risk_on，且强势主题的行业与技术层同步扩散，则风险偏好修复更可信。",
     "bearish": "若市场广度继续恶化、风险温度抬升，同时当前获支持主题转为conflict/contradicted，则应把环境定义为进一步收缩而非普通波动。"
   },
   "matrix_focus": [
     {
-      "code": "161226",
-      "name": "国投白银LOF",
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
       "thesis_state": "under_test",
       "direction": "neutral",
-      "attention_score": 75.4,
-      "composite_score": -13.6,
-      "confluence": 20.5,
-      "conflict_score": 49.8,
+      "attention_score": 71.0,
+      "composite_score": -10.1,
+      "confluence": 15.2,
+      "conflict_score": 0.0,
       "focus": "原方向尚未被市场充分确认，继续观察验证/失效条件。"
     },
     {
@@ -810,8 +811,8 @@
       "thesis_state": "supported",
       "direction": "bearish",
       "attention_score": 67.5,
-      "composite_score": -90.0,
-      "confluence": 97.0,
+      "composite_score": -92.0,
+      "confluence": 97.6,
       "conflict_score": 0.0,
       "focus": "维持观察，等待更多层形成共振。"
     },
@@ -821,8 +822,19 @@
       "thesis_state": "supported",
       "direction": "bearish",
       "attention_score": 67.4,
-      "composite_score": -86.6,
-      "confluence": 96.0,
+      "composite_score": -88.4,
+      "confluence": 96.5,
+      "conflict_score": 0.0,
+      "focus": "维持观察，等待更多层形成共振。"
+    },
+    {
+      "code": "161226",
+      "name": "国投白银LOF",
+      "thesis_state": "supported",
+      "direction": "bearish",
+      "attention_score": 66.3,
+      "composite_score": -30.3,
+      "confluence": 79.1,
       "conflict_score": 0.0,
       "focus": "维持观察，等待更多层形成共振。"
     },
@@ -831,19 +843,8 @@
       "name": "中际旭创",
       "thesis_state": "supported",
       "direction": "bearish",
-      "attention_score": 65.2,
-      "composite_score": -75.9,
-      "confluence": 92.8,
-      "conflict_score": 0.0,
-      "focus": "维持观察，等待更多层形成共振。"
-    },
-    {
-      "code": "002384",
-      "name": "东山精密",
-      "thesis_state": "supported",
-      "direction": "bearish",
-      "attention_score": 63.3,
-      "composite_score": -80.1,
+      "attention_score": 65.3,
+      "composite_score": -80.0,
       "confluence": 94.0,
       "conflict_score": 0.0,
       "focus": "维持观察，等待更多层形成共振。"
@@ -853,25 +854,25 @@
       "name": "太极实业",
       "thesis_state": "supported",
       "direction": "bearish",
-      "attention_score": 63.3,
-      "composite_score": -83.4,
-      "confluence": 95.0,
+      "attention_score": 63.4,
+      "composite_score": -85.3,
+      "confluence": 95.6,
       "conflict_score": 0.0,
       "focus": "维持观察，等待更多层形成共振。"
     }
   ],
   "sources": {
-    "market_state": "2026-12-30T18:56:24+08:00",
-    "risk": "2026-12-30T19:22:19+08:00",
-    "valuation": "2026-12-30T19:22:18+08:00",
-    "decision_matrix": "2026-12-30T19:22:19+08:00",
-    "global_markets": "2026-12-30T19:23:08+08:00",
-    "catalysts": "2026-12-30T19:23:20+08:00",
+    "market_state": "2026-12-30T23:03:58+08:00",
+    "risk": "2026-12-30T23:04:52+08:00",
+    "valuation": "2026-12-30T23:04:52+08:00",
+    "decision_matrix": "2026-12-30T23:04:52+08:00",
+    "global_markets": "2026-12-30T23:05:34+08:00",
+    "catalysts": "2026-12-30T23:06:01+08:00",
     "ai_signals": "2026-08-26 13:33",
     "sentiment": "2026-12-30T14:09:42+08:00",
-    "market_extras": "2026-12-30T19:23:09+08:00",
-    "macro_calendar": "2026-12-30T19:23:21+08:00",
-    "theme_earnings": "2026-12-30T19:23:31+08:00"
+    "market_extras": "2026-12-30T23:05:37+08:00",
+    "macro_calendar": "2026-12-30T23:06:02+08:00",
+    "theme_earnings": "2026-12-30T23:06:31+08:00"
   },
   "boundary": "Daily Flash用于信息压缩、研究排序与条件验证；缺失数据保持缺失，不生成无条件买卖、仓位或止损指令。",
   "integrity": {
