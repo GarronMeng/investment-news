@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T21:10:01+08:00",
+  "generated_at": "2026-12-31T23:16:41+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -805,22 +805,7 @@
     "518880",
     "517380"
   ],
-  "state_changes": [
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "matrix_direction",
-      "from": "neutral",
-      "to": "bullish"
-    },
-    {
-      "code": "517380",
-      "name": "创新药沪港深ETF天弘",
-      "field": "thesis_state",
-      "from": "under_test",
-      "to": "supported"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
