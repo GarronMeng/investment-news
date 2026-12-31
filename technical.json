@@ -1,36 +1,36 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T19:41:21+08:00",
-  "source_generated_at": "2026-12-31T19:41:20+08:00",
+  "generated_at": "2026-12-31T21:10:00+08:00",
+  "source_generated_at": "2026-12-31T21:10:00+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "source_status": "fresh",
     "observations": 140,
-    "close": 4.032,
+    "close": 4.067,
     "ma60": {
-      "value": 4.1164,
+      "value": 4.111,
       "position": "below",
       "direction": "falling",
-      "slope_pct": -0.001617
+      "slope_pct": -0.001304
     },
-    "rsi14": 45.73,
+    "rsi14": 51.47,
     "rsi_zone": "neutral",
     "macd": {
-      "dif": -0.03074,
-      "dea": -0.02806,
-      "hist": -0.00536,
-      "state": "bearish",
-      "cross_age": 5
+      "dif": -0.02504,
+      "dea": -0.02745,
+      "hist": 0.00482,
+      "state": "bullish",
+      "cross_age": 0
     },
     "volume": {
-      "ratio20": 0.753,
-      "state": "normal"
+      "ratio20": 2.822,
+      "state": "expansion"
     },
     "breakout_20d": "inside_range",
     "data_quality": "usable",
-    "condition_state": "conditions_not_met"
+    "condition_state": "partial_conditions"
   },
   "assets": {
     "603986": {
@@ -216,95 +216,159 @@
     "161226": {
       "code": "161226",
       "name": "国投白银LOF",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 1.248,
+      "close": 1.267,
       "ma60": {
-        "value": 1.4376,
+        "value": 1.4288,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.006725
+        "slope_pct": -0.006121
       },
-      "rsi14": 36.8,
+      "rsi14": 41.55,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -0.03436,
-        "dea": -0.03936,
-        "hist": 0.01,
+        "dif": -0.03222,
+        "dea": -0.03793,
+        "hist": 0.01143,
         "state": "bullish",
-        "cross_age": 22
+        "cross_age": 23
       },
       "volume": {
-        "ratio20": 0.671,
-        "state": "contraction"
+        "ratio20": 1.162,
+        "state": "normal"
       },
-      "breakout_20d": "new_low_20d",
+      "breakout_20d": "inside_range",
       "data_quality": "usable",
       "condition_state": "conditions_not_met"
     },
     "518880": {
       "code": "518880",
       "name": "黄金ETF华安",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 7.277,
+      "close": 7.297,
       "ma60": {
-        "value": 7.8654,
+        "value": 7.8457,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.002865
+        "slope_pct": -0.002494
       },
-      "rsi14": 36.68,
+      "rsi14": 37.95,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -0.1037,
-        "dea": -0.10346,
-        "hist": -0.00048,
+        "dif": -0.10627,
+        "dea": -0.10402,
+        "hist": -0.0045,
         "state": "bearish",
-        "cross_age": 0
+        "cross_age": 1
       },
       "volume": {
-        "ratio20": 0.863,
+        "ratio20": 1.225,
         "state": "normal"
       },
-      "breakout_20d": "new_low_20d",
+      "breakout_20d": "inside_range",
       "data_quality": "usable",
       "condition_state": "conditions_not_met"
     },
     "517380": {
       "code": "517380",
       "name": "创新药沪港深ETF天弘",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 0.843,
+      "close": 0.865,
       "ma60": {
-        "value": 0.829,
+        "value": 0.8289,
         "position": "above",
-        "direction": "falling",
-        "slope_pct": -0.001325
+        "direction": "flat",
+        "slope_pct": -0.000141
       },
-      "rsi14": 52.04,
-      "rsi_zone": "neutral",
+      "rsi14": 59.23,
+      "rsi_zone": "strong",
       "macd": {
-        "dif": 0.00374,
-        "dea": 0.00484,
-        "hist": -0.00221,
-        "state": "bearish",
-        "cross_age": 2
+        "dif": 0.00531,
+        "dea": 0.00494,
+        "hist": 0.00074,
+        "state": "bullish",
+        "cross_age": 0
       },
       "volume": {
-        "ratio20": 0.702,
-        "state": "contraction"
+        "ratio20": 0.987,
+        "state": "normal"
       },
-      "breakout_20d": "inside_range",
+      "breakout_20d": "new_high_20d",
       "data_quality": "usable",
-      "condition_state": "conditions_not_met"
+      "condition_state": "partial_conditions"
     }
   },
-  "state_changes": [],
+  "state_changes": [
+    {
+      "code": "161226",
+      "name": "国投白银LOF",
+      "field": "volume",
+      "from": "contraction",
+      "to": "normal"
+    },
+    {
+      "code": "161226",
+      "name": "国投白银LOF",
+      "field": "breakout_20d",
+      "from": "new_low_20d",
+      "to": "inside_range"
+    },
+    {
+      "code": "518880",
+      "name": "黄金ETF华安",
+      "field": "breakout_20d",
+      "from": "new_low_20d",
+      "to": "inside_range"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "ma60_direction",
+      "from": "falling",
+      "to": "flat"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "rsi_zone",
+      "from": "neutral",
+      "to": "strong"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "macd",
+      "from": "bearish",
+      "to": "bullish"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "volume",
+      "from": "contraction",
+      "to": "normal"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "breakout_20d",
+      "from": "inside_range",
+      "to": "new_high_20d"
+    },
+    {
+      "code": "517380",
+      "name": "创新药沪港深ETF天弘",
+      "field": "condition_state",
+      "from": "conditions_not_met",
+      "to": "partial_conditions"
+    }
+  ],
   "methodology": {
     "rsi14": "Wilder RSI(14)",
     "macd": "EMA12/EMA26 DIF, EMA9 signal, histogram=(DIF-DEA)*2",
