@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-31T14:09:28+08:00",
+  "generated_at": "2026-12-31T14:39:05+08:00",
   "timezone": "Asia/Shanghai",
   "benchmark": {
     "code": "510300",
@@ -1273,7 +1273,7 @@
         "amount": 4767889949.0
       }
     ],
-    "fallback_reason": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+    "fallback_reason": "东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
   },
   "summary": {
     "total": 9,
@@ -2548,8 +2548,8 @@
           "open": 194.1199951171875,
           "high": 195.66000366210938,
           "low": 192.3000030517578,
-          "close": 194.0,
-          "volume": 11589807.0,
+          "close": 195.05999755859375,
+          "volume": 13484453.0,
           "amount": null
         }
       ],
@@ -3821,8 +3821,8 @@
           "open": 150.19000244140625,
           "high": 142.83999633789062,
           "low": 140.3300018310547,
-          "close": 141.2899932861328,
-          "volume": 5908131.0,
+          "close": 142.3000030517578,
+          "volume": 7024502.0,
           "amount": null
         }
       ],
@@ -5094,8 +5094,8 @@
           "open": 370.5,
           "high": 369.989990234375,
           "low": 359.1300048828125,
-          "close": 362.3599853515625,
-          "volume": 18715591.0,
+          "close": 365.9599914550781,
+          "volume": 21628614.0,
           "amount": null
         }
       ],
@@ -6365,10 +6365,10 @@
         {
           "date": "2026-12-31",
           "open": 66.5,
-          "high": 64.7699966430664,
+          "high": 65.16000366210938,
           "low": 63.470001220703125,
-          "close": 64.27999877929688,
-          "volume": 50913559.0,
+          "close": 65.0,
+          "volume": 61522992.0,
           "amount": null
         }
       ],
@@ -7638,10 +7638,10 @@
         {
           "date": "2026-12-31",
           "open": 10.15999984741211,
-          "high": 10.319999694824219,
+          "high": 10.350000381469727,
           "low": 10.100000381469727,
-          "close": 10.260000228881836,
-          "volume": 29917434.0,
+          "close": 10.34000015258789,
+          "volume": 36629534.0,
           "amount": null
         }
       ],
@@ -8911,10 +8911,10 @@
         {
           "date": "2026-12-31",
           "open": 26.950000762939453,
-          "high": 26.690000534057617,
+          "high": 26.729999542236328,
           "low": 26.0,
-          "close": 26.489999771118164,
-          "volume": 23644175.0,
+          "close": 26.65999984741211,
+          "volume": 28801975.0,
           "amount": null
         }
       ],
@@ -12741,7 +12741,7 @@
     }
   },
   "warnings": [
-    "510300 AKShare: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=10)",
+    "510300 AKShare: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。",
     "603986 AKShare: stock_zh_a_hist 已在 1.20.46 更名为 stock_zh_a_hist_em，请改用 ak.stock_zh_a_hist_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_zh_a_hist_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "603986 Sina stock: stock_zh_a_daily 已在 1.20.46 更名为 stock_zh_a_hist_sina，请改用 ak.stock_zh_a_hist_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_zh_a_hist_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "001309 AKShare: stock_zh_a_hist 已在 1.20.46 更名为 stock_zh_a_hist_em，请改用 ak.stock_zh_a_hist_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_zh_a_hist_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
