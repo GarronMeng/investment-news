@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T23:24:01+08:00",
-  "source_generated_at": "2026-12-31T23:24:01+08:00",
+  "generated_at": "2026-12-31T23:38:39+08:00",
+  "source_generated_at": "2026-12-31T23:38:38+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -37,7 +37,7 @@
       "code": "603986",
       "name": "兆易创新",
       "as_of": "2026-12-31",
-      "source_status": "fresh",
+      "source_status": "stale",
       "observations": 140,
       "close": 194.82,
       "ma60": {
@@ -60,7 +60,7 @@
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
-      "data_quality": "usable",
+      "data_quality": "limited",
       "condition_state": "conditions_not_met"
     },
     "001309": {

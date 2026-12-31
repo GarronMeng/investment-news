@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T23:24:01+08:00",
+  "generated_at": "2026-12-31T23:38:39+08:00",
   "source": {
     "data_generated_at": "2026-12-31 23:23",
     "ai_generated_at": "2026-08-26 13:33",
     "ai_source_generated_at": "2026-08-26 12:26",
-    "features_generated_at": "2026-12-31T23:24:01+08:00",
+    "features_generated_at": "2026-12-31T23:38:38+08:00",
     "fresh_ai": false
   },
   "decisions": [
@@ -16,9 +16,9 @@
       "bias": "bearish",
       "status": "market_watch",
       "event_score": 50.0,
-      "market_score": 15.0,
-      "freshness_score": 70,
-      "conviction": 55,
+      "market_score": 32.5,
+      "freshness_score": 30,
+      "conviction": 35.0,
       "evidence_mode": "market_only",
       "event_count": 0,
       "trend_state": "bearish",

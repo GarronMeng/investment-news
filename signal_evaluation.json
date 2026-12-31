@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T23:24:02+08:00",
-  "history_generated_at": "2026-12-31T23:24:01+08:00",
+  "generated_at": "2026-12-31T23:38:39+08:00",
+  "history_generated_at": "2026-12-31T23:38:38+08:00",
   "summary": {
     "t1": {
       "settled": 4264,
@@ -162009,6 +162009,30 @@
       "entry_close": 0.865,
       "mfe_20d": 0.0,
       "mae_20d": -0.030058,
+      "horizons": {
+        "t1": {
+          "status": "pending"
+        },
+        "t5": {
+          "status": "pending"
+        },
+        "t20": {
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "decision_id": "61621645f042c046",
+      "asset": "603986",
+      "name": "兆易创新",
+      "signal_date": "2026-12-31",
+      "bias": "bearish",
+      "research_status": "market_watch",
+      "conviction": 35.0,
+      "entry_date": "2026-12-31",
+      "entry_close": 194.82000732421875,
+      "mfe_20d": 0.012935,
+      "mae_20d": -0.004312,
       "horizons": {
         "t1": {
           "status": "pending"
