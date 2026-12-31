@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T15:27:11+08:00",
+  "generated_at": "2026-12-31T19:18:10+08:00",
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "report_period_code": "20261231",
@@ -11,8 +11,8 @@
       "summary": {
         "total": 5,
         "reported": 0,
-        "scheduled": 3,
-        "pending": 2,
+        "scheduled": 5,
+        "pending": 0,
         "positive_reports": 0,
         "weak_reports": 0,
         "median_revenue_yoy_pct": null,
@@ -39,9 +39,9 @@
         {
           "code": "001309",
           "name": "德明利",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-04-29",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -49,15 +49,15 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
           "code": "301308",
           "name": "江波龙",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-04-27",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -65,7 +65,7 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
@@ -107,8 +107,8 @@
       "summary": {
         "total": 3,
         "reported": 0,
-        "scheduled": 0,
-        "pending": 3,
+        "scheduled": 3,
+        "pending": 0,
         "positive_reports": 0,
         "weak_reports": 0,
         "median_revenue_yoy_pct": null,
@@ -119,9 +119,9 @@
         {
           "code": "300308",
           "name": "中际旭创",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-03-31",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -129,15 +129,15 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
           "code": "300502",
           "name": "新易盛",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-03-30",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -145,15 +145,15 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
           "code": "300394",
           "name": "天孚通信",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-03-31",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -161,7 +161,7 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         }
       ]
@@ -171,8 +171,8 @@
       "summary": {
         "total": 4,
         "reported": 0,
-        "scheduled": 1,
-        "pending": 3,
+        "scheduled": 4,
+        "pending": 0,
         "positive_reports": 0,
         "weak_reports": 0,
         "median_revenue_yoy_pct": null,
@@ -183,9 +183,9 @@
         {
           "code": "002384",
           "name": "东山精密",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-03-31",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -193,15 +193,15 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
           "code": "002463",
           "name": "沪电股份",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-03-17",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -209,15 +209,15 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
           "code": "002916",
           "name": "深南电路",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-03-17",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -225,7 +225,7 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
@@ -251,8 +251,8 @@
       "summary": {
         "total": 3,
         "reported": 0,
-        "scheduled": 2,
-        "pending": 1,
+        "scheduled": 3,
+        "pending": 0,
         "positive_reports": 0,
         "weak_reports": 0,
         "median_revenue_yoy_pct": null,
@@ -295,9 +295,9 @@
         {
           "code": "002156",
           "name": "通富微电",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-04-17",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -305,7 +305,7 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         }
       ]
@@ -315,8 +315,8 @@
       "summary": {
         "total": 3,
         "reported": 0,
-        "scheduled": 0,
-        "pending": 3,
+        "scheduled": 3,
+        "pending": 0,
         "positive_reports": 0,
         "weak_reports": 0,
         "median_revenue_yoy_pct": null,
@@ -327,9 +327,9 @@
         {
           "code": "000636",
           "name": "风华高科",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-03-31",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -337,15 +337,15 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
           "code": "300408",
           "name": "三环集团",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-03-31",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -353,15 +353,15 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         },
         {
           "code": "002138",
           "name": "顺络电子",
-          "status": "pending",
+          "status": "scheduled",
           "announcement_date": null,
-          "scheduled_date": null,
+          "scheduled_date": "2027-02-27",
           "revenue": null,
           "revenue_yoy_pct": null,
           "net_profit": null,
@@ -369,7 +369,7 @@
           "gross_margin_pct": null,
           "earnings_signal": "not_reported",
           "industry": null,
-          "source": "awaiting public report",
+          "source": "东方财富 via AKShare",
           "reason": null
         }
       ]
@@ -443,7 +443,7 @@
     "themes": 6,
     "companies": 21,
     "reported": 0,
-    "scheduled": 9
+    "scheduled": 21
   },
   "warnings": [],
   "methodology": {
