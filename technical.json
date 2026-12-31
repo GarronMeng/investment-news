@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T14:39:05+08:00",
-  "source_generated_at": "2026-12-31T14:39:05+08:00",
+  "generated_at": "2026-12-31T19:16:46+08:00",
+  "source_generated_at": "2026-12-31T19:16:45+08:00",
   "benchmark": {
     "code": "510300",
     "name": "沪深300ETF华泰柏瑞",
@@ -39,24 +39,24 @@
       "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 195.06,
+      "close": 194.82,
       "ma60": {
-        "value": 241.7905,
+        "value": 241.7865,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.009513
+        "slope_pct": -0.00953
       },
-      "rsi14": 34.54,
+      "rsi14": 34.34,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -11.19551,
-        "dea": -9.8782,
-        "hist": -2.63461,
+        "dif": -11.21465,
+        "dea": -9.88203,
+        "hist": -2.66524,
         "state": "bearish",
         "cross_age": 4
       },
       "volume": {
-        "ratio20": 0.544,
+        "ratio20": 0.638,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -69,24 +69,24 @@
       "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 142.3,
+      "close": 141.85,
       "ma60": {
-        "value": 189.7217,
+        "value": 189.7142,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.008848
+        "slope_pct": -0.008887
       },
-      "rsi14": 28.84,
+      "rsi14": 28.31,
       "rsi_zone": "oversold",
       "macd": {
-        "dif": -12.36065,
-        "dea": -10.62064,
-        "hist": -3.48002,
+        "dif": -12.39654,
+        "dea": -10.62782,
+        "hist": -3.53746,
         "state": "bearish",
         "cross_age": 7
       },
       "volume": {
-        "ratio20": 0.594,
+        "ratio20": 0.712,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -99,24 +99,24 @@
       "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 365.96,
+      "close": 364.79,
       "ma60": {
-        "value": 493.9448,
+        "value": 493.9253,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.013876
+        "slope_pct": -0.013915
       },
-      "rsi14": 36.55,
+      "rsi14": 36.36,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -29.32349,
-        "dea": -27.80233,
-        "hist": -3.04231,
+        "dif": -29.41682,
+        "dea": -27.821,
+        "hist": -3.19164,
         "state": "bearish",
         "cross_age": 5
       },
       "volume": {
-        "ratio20": 0.601,
+        "ratio20": 0.716,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -129,24 +129,24 @@
       "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 65.0,
+      "close": 64.88,
       "ma60": {
-        "value": 88.131,
+        "value": 88.129,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.015941
+        "slope_pct": -0.015963
       },
-      "rsi14": 36.2,
+      "rsi14": 36.0,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -5.47087,
-        "dea": -5.33538,
-        "hist": -0.27097,
+        "dif": -5.48044,
+        "dea": -5.3373,
+        "hist": -0.28628,
         "state": "bearish",
         "cross_age": 4
       },
       "volume": {
-        "ratio20": 0.594,
+        "ratio20": 0.695,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -159,24 +159,24 @@
       "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 10.34,
+      "close": 10.3,
       "ma60": {
-        "value": 12.6563,
+        "value": 12.6557,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.008111
+        "slope_pct": -0.008164
       },
-      "rsi14": 35.56,
+      "rsi14": 34.98,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -0.62444,
-        "dea": -0.52534,
-        "hist": -0.1982,
+        "dif": -0.62763,
+        "dea": -0.52598,
+        "hist": -0.20331,
         "state": "bearish",
         "cross_age": 6
       },
       "volume": {
-        "ratio20": 0.499,
+        "ratio20": 0.597,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
@@ -189,24 +189,24 @@
       "as_of": "2026-12-31",
       "source_status": "fresh",
       "observations": 140,
-      "close": 26.66,
+      "close": 26.6,
       "ma60": {
-        "value": 32.5557,
+        "value": 32.5547,
         "position": "below",
         "direction": "falling",
-        "slope_pct": -0.012008
+        "slope_pct": -0.012038
       },
-      "rsi14": 39.15,
+      "rsi14": 38.87,
       "rsi_zone": "weak",
       "macd": {
-        "dif": -1.55631,
-        "dea": -1.39192,
-        "hist": -0.32877,
+        "dif": -1.56109,
+        "dea": -1.39288,
+        "hist": -0.33642,
         "state": "bearish",
         "cross_age": 6
       },
       "volume": {
-        "ratio20": 0.546,
+        "ratio20": 0.622,
         "state": "contraction"
       },
       "breakout_20d": "inside_range",
