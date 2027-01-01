@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T23:49:34+08:00",
+  "generated_at": "2027-01-01T11:59:09+08:00",
   "timezone": "Asia/Shanghai",
   "title": "Daily Flash · 每日投资驾驶舱",
   "core_conclusion": "A股状态为 Risk-on，上涨家数占比 96.5%，风险温度 40/100（balanced）。沪深300 PE-TTM 13.14；10年分位 49.1%；强势：半导体设备、半导体材料、集成电路制造；弱势：水产养殖、国有大型银行Ⅲ、电信运营商。研究复核优先关注 兆易创新、德明利、国投白银LOF；该排序代表证据变化与复核优先级，不代表交易优先级。资金/期指：融资余额21520亿元，5日-1.60%；南向成交净买额+117.9亿元。 主线财报已确认披露 0/21 个研究样本。",
@@ -121,10 +121,10 @@
       },
       "southbound": {
         "status": "fresh",
-        "as_of": "2026-12-31",
+        "as_of": "2027-01-01",
         "net_buy_cny_100m": 117.94,
         "net_inflow_cny_100m": 840.0,
-        "closed": false,
+        "closed": true,
         "legs": [
           {
             "name": "港股通(沪)",
@@ -365,10 +365,10 @@
       "symbol": "^GSPC",
       "group": "美股",
       "unit": "index",
-      "value": 7262.0098,
-      "raw_value": 7262.0098,
+      "value": 7265.6099,
+      "raw_value": 7265.6099,
       "previous_close": 7331.4399,
-      "change_pct": -0.95,
+      "change_pct": -0.9,
       "as_of": "2026-12-31T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -379,10 +379,10 @@
       "symbol": "^IXIC",
       "group": "美股",
       "unit": "index",
-      "value": 24448.5586,
-      "raw_value": 24448.5586,
+      "value": 24493.168,
+      "raw_value": 24493.168,
       "previous_close": 24729.8203,
-      "change_pct": -1.14,
+      "change_pct": -0.96,
       "as_of": "2026-12-31T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -393,10 +393,10 @@
       "symbol": "^SOX",
       "group": "美股",
       "unit": "index",
-      "value": 9371.8857,
-      "raw_value": 9371.8857,
+      "value": 9339.9209,
+      "raw_value": 9339.9209,
       "previous_close": 9491.3496,
-      "change_pct": -1.26,
+      "change_pct": -1.6,
       "as_of": "2026-12-31T22:30:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -449,10 +449,10 @@
       "symbol": "^VIX",
       "group": "风险",
       "unit": "index",
-      "value": 18.22,
-      "raw_value": 18.22,
+      "value": 17.69,
+      "raw_value": 17.69,
       "previous_close": 16.82,
-      "change_pct": 8.32,
+      "change_pct": 5.17,
       "as_of": "2026-12-31T16:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -463,10 +463,10 @@
       "symbol": "^TNX",
       "group": "利率",
       "unit": "yield",
-      "value": 5.177,
-      "raw_value": 5.177,
+      "value": 5.2,
+      "raw_value": 5.2,
       "previous_close": 5.056,
-      "change_pct": 2.39,
+      "change_pct": 2.85,
       "as_of": "2026-12-31T21:20:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -477,10 +477,10 @@
       "symbol": "DX-Y.NYB",
       "group": "汇率",
       "unit": "index",
-      "value": 107.196,
-      "raw_value": 107.196,
+      "value": 107.447,
+      "raw_value": 107.447,
       "previous_close": 107.0,
-      "change_pct": 0.18,
+      "change_pct": 0.42,
       "as_of": "2026-12-31T13:00:00+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
@@ -491,11 +491,11 @@
       "symbol": "CNH=X",
       "group": "汇率",
       "unit": "fx",
-      "value": 6.666,
-      "raw_value": 6.666,
+      "value": 6.667,
+      "raw_value": 6.667,
       "previous_close": null,
       "change_pct": null,
-      "as_of": "2026-12-31T23:48:28+08:00",
+      "as_of": "2027-01-01T11:45:23+08:00",
       "status": "fresh",
       "source": "Yahoo Finance"
     },
@@ -633,14 +633,14 @@
     },
     {
       "name": "美股隔夜",
-      "score": -22.3,
+      "score": -23.1,
       "label": "偏空",
       "weight": 4,
       "evidence": "标普/纳指/费半平均涨跌"
     },
     {
       "name": "美债 / 美元",
-      "score": -19.7,
+      "score": -25.6,
       "label": "偏空",
       "weight": 5,
       "evidence": "收益率与美元上行对长久期风险资产偏压制"
@@ -670,7 +670,7 @@
   "themes": [
     {
       "theme": "存储",
-      "status": "证据冲突",
+      "status": "方向获支持",
       "assets": [
         "603986",
         "001309"
@@ -679,10 +679,10 @@
         "兆易创新",
         "德明利"
       ],
-      "direction": "mixed",
-      "score": -81.6,
+      "direction": "bearish",
+      "score": -82.9,
       "event_score": null,
-      "technical_score": -74.0,
+      "technical_score": -78.0,
       "industry_score": null
     },
     {
@@ -792,7 +792,7 @@
     }
   ],
   "outlook": {
-    "base": "当前基准情景：regime=risk_on，风险温度=39.9；Matrix中 confirmed=0、supported=8。",
+    "base": "当前基准情景：regime=risk_on，风险温度=39.9；Matrix中 confirmed=0、supported=9。",
     "bullish": "若上涨占比重新站上50%、Market Regime转向risk_on/narrow_risk_on，且强势主题的行业与技术层同步扩散，则风险偏好修复更可信。",
     "bearish": "若市场广度继续恶化、风险温度抬升，同时当前获支持主题转为conflict/contradicted，则应把环境定义为进一步收缩而非普通波动。"
   },
@@ -800,13 +800,13 @@
     {
       "code": "603986",
       "name": "兆易创新",
-      "thesis_state": "conflicted",
-      "direction": "insufficient",
-      "attention_score": 88.0,
-      "composite_score": null,
-      "confluence": 0.0,
+      "thesis_state": "supported",
+      "direction": "bearish",
+      "attention_score": 67.4,
+      "composite_score": -84.2,
+      "confluence": 95.3,
       "conflict_score": 0.0,
-      "focus": "正负证据正在相互抵消，优先识别哪一层先失效或被确认。"
+      "focus": "维持观察，等待更多层形成共振。"
     },
     {
       "code": "001309",
@@ -866,16 +866,16 @@
   ],
   "sources": {
     "market_state": "2026-12-31T23:15:25+08:00",
-    "risk": "2026-12-31T23:38:39+08:00",
-    "valuation": "2026-12-31T23:38:39+08:00",
-    "decision_matrix": "2026-12-31T23:38:39+08:00",
-    "global_markets": "2026-12-31T23:48:29+08:00",
-    "catalysts": "2026-12-31T23:48:56+08:00",
+    "risk": "2027-01-01T11:57:17+08:00",
+    "valuation": "2027-01-01T11:57:17+08:00",
+    "decision_matrix": "2027-01-01T11:57:17+08:00",
+    "global_markets": "2027-01-01T11:57:57+08:00",
+    "catalysts": "2027-01-01T11:58:48+08:00",
     "ai_signals": "2026-08-26 13:33",
     "sentiment": "2026-12-31T14:08:22+08:00",
-    "market_extras": "2026-12-31T23:48:30+08:00",
-    "macro_calendar": "2026-12-31T23:48:56+08:00",
-    "theme_earnings": "2026-12-31T23:49:34+08:00"
+    "market_extras": "2027-01-01T11:57:58+08:00",
+    "macro_calendar": "2027-01-01T11:58:48+08:00",
+    "theme_earnings": "2027-01-01T11:59:09+08:00"
   },
   "boundary": "Daily Flash用于信息压缩、研究排序与条件验证；缺失数据保持缺失，不生成无条件买卖、仓位或止损指令。",
   "integrity": {
