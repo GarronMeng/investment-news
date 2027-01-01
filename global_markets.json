@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T15:07:06+08:00",
+  "generated_at": "2027-01-01T15:23:30+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 14,
-    "fresh": 10,
-    "stale": 4,
+    "fresh": 2,
+    "stale": 12,
     "unavailable": 0
   },
   "assets": [
@@ -20,8 +20,9 @@
       "previous_close": 7331.4399,
       "change_pct": -0.9,
       "as_of": "2026-12-31T22:30:00+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "nasdaq",
@@ -34,8 +35,9 @@
       "previous_close": 24729.8203,
       "change_pct": -0.96,
       "as_of": "2026-12-31T22:30:00+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "sox",
@@ -48,8 +50,9 @@
       "previous_close": 9491.3496,
       "change_pct": -1.6,
       "as_of": "2026-12-31T22:30:00+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "hsi",
@@ -90,8 +93,9 @@
       "previous_close": 5238.4399,
       "change_pct": -1.16,
       "as_of": "2026-12-30T08:00:00+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "vix",
@@ -104,8 +108,9 @@
       "previous_close": 16.82,
       "change_pct": 5.17,
       "as_of": "2026-12-31T16:00:00+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "us10y",
@@ -118,8 +123,9 @@
       "previous_close": 5.056,
       "change_pct": 2.85,
       "as_of": "2026-12-31T21:20:00+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "dxy",
@@ -132,8 +138,9 @@
       "previous_close": 107.0,
       "change_pct": 0.41,
       "as_of": "2026-12-31T13:00:00+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "usdcnh",
@@ -146,8 +153,9 @@
       "previous_close": null,
       "change_pct": null,
       "as_of": "2027-01-01T11:45:23+08:00",
-      "status": "fresh",
-      "source": "Yahoo Finance"
+      "status": "stale",
+      "source": "Yahoo Finance",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "gold",
@@ -162,7 +170,7 @@
       "as_of": "2026-12-30T13:00:00+08:00",
       "status": "stale",
       "source": "Yahoo Finance",
-      "error": "Yahoo returned no close for GC=F"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "silver",
@@ -177,7 +185,7 @@
       "as_of": "2026-12-30T13:00:00+08:00",
       "status": "stale",
       "source": "Yahoo Finance",
-      "error": "Yahoo returned no close for SI=F"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "wti",
@@ -192,7 +200,7 @@
       "as_of": "2026-12-30T13:00:00+08:00",
       "status": "stale",
       "source": "Yahoo Finance",
-      "error": "Yahoo returned no close for CL=F"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "key": "brent",
@@ -207,14 +215,22 @@
       "as_of": "2026-12-30T13:00:00+08:00",
       "status": "stale",
       "source": "Yahoo Finance",
-      "error": "Yahoo returned no close for BZ=F"
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "warnings": [
-    "gold: Yahoo returned no close for GC=F",
-    "silver: Yahoo returned no close for SI=F",
-    "wti: Yahoo returned no close for CL=F",
-    "brent: Yahoo returned no close for BZ=F"
+    "sp500: HTTP Error 429: Too Many Requests",
+    "nasdaq: HTTP Error 429: Too Many Requests",
+    "sox: HTTP Error 429: Too Many Requests",
+    "kospi: HTTP Error 429: Too Many Requests",
+    "vix: HTTP Error 429: Too Many Requests",
+    "us10y: HTTP Error 429: Too Many Requests",
+    "dxy: HTTP Error 429: Too Many Requests",
+    "usdcnh: HTTP Error 429: Too Many Requests",
+    "gold: HTTP Error 429: Too Many Requests",
+    "silver: HTTP Error 429: Too Many Requests",
+    "wti: HTTP Error 429: Too Many Requests",
+    "brent: HTTP Error 429: Too Many Requests"
   ],
   "methodology": "Yahoo Finance日线跨资产快照；失败保留最近成功值并显式标记stale/unavailable。美债10Y的^TNX展示值按Yahoo指数惯例换算为收益率百分比。"
 }
