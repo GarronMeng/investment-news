@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T11:57:17+08:00",
+  "generated_at": "2027-01-01T14:44:09+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
@@ -805,22 +805,7 @@
     "518880",
     "517380"
   ],
-  "state_changes": [
-    {
-      "code": "603986",
-      "name": "兆易创新",
-      "field": "matrix_direction",
-      "from": "insufficient",
-      "to": "bearish"
-    },
-    {
-      "code": "603986",
-      "name": "兆易创新",
-      "field": "thesis_state",
-      "from": "conflicted",
-      "to": "supported"
-    }
-  ],
+  "state_changes": [],
   "methodology": {
     "weights": {
       "event": 25,
