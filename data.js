@@ -1,6 +1,6 @@
 // 自动生成，请勿手工编辑。
 window.DATA = {
- "generated_at": "2027-01-01 11:56",
+ "generated_at": "2027-01-01 15:05",
  "recent_days": 7,
  "industries": [
   {
@@ -48,9 +48,10 @@ window.DATA = {
       "label": "surge",
       "points": [
        75,
+       25,
        1
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -62,7 +63,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -100,23 +101,24 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "surge",
       "points": [
+       29,
        2
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
       "confirmed": false,
-      "source_count": 1,
+      "source_count": 2,
       "languages": [
        "en"
       ],
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -156,11 +158,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       3,
        3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -172,7 +175,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -210,11 +213,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       4,
        4
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -226,7 +230,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -264,12 +268,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
+       5,
        5
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -281,7 +286,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -320,13 +325,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        2,
+       6,
        6
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -338,7 +344,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -376,13 +382,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
        3,
+       7,
        7
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -394,7 +401,61 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
+     }
+    },
+    {
+     "title": "这年头具身大模型的就业面，属实有点广了啊…",
+     "url": "https://www.qbitai.com/2026/12/520408.html",
+     "time": "12-31 16:16",
+     "ts": 1798704963,
+     "summary": "模型能力用于新的行业作业任务",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "7c94d209b3b2",
+     "keywords_zh": [
+      "AI / 大模型"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7c94d209b3b2",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "这年头具身大模型的就业面，属实有点广了啊…",
+       "url": "https://www.qbitai.com/2026/12/520408.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
      }
     },
     {
@@ -432,13 +493,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
        4,
-       8
+       8,
+       9
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -450,7 +512,61 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
+     }
+    },
+    {
+     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+     "url": "https://www.qbitai.com/2026/12/520409.html",
+     "time": "12-31 16:08",
+     "ts": 1798704497,
+     "summary": "「我们真是一群弱智。」",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "d756833f58e9",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d756833f58e9",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+       "url": "https://www.qbitai.com/2026/12/520409.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
      }
     },
     {
@@ -492,13 +608,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        5,
-       9
+       9,
+       11
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -510,83 +627,26 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
-     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-     "url": "https://www.qbitai.com/2026/12/520277.html",
-     "time": "12-31 11:41",
-     "ts": 1798688483,
-     "summary": "",
+     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+     "url": "https://www.qbitai.com/2026/12/520392.html",
+     "time": "12-31 15:51",
+     "ts": 1798703479,
+     "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
      "source": "量子位",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "4f45ea6f7dda",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4f45ea6f7dda",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-       "url": "https://www.qbitai.com/2026/12/520277.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       1,
-       5,
-       6,
-       10
-      ],
-      "observations": 4,
-      "first_seen": 1798699097
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-     "url": "https://www.qbitai.com/2026/12/520260.html",
-     "time": "12-31 11:16",
-     "ts": 1798687013,
-     "summary": "让前沿模型真正服务于生产",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "b5738a09fab2",
+     "id": "3b6bde13d589",
      "keywords_zh": [
       "人工智能"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:b5738a09fab2",
+     "topic_id": "story:3b6bde13d589",
      "cluster_size": 1,
      "sources": [
       "量子位"
@@ -600,20 +660,17 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "量子位",
-       "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-       "url": "https://www.qbitai.com/2026/12/520260.html"
+       "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+       "url": "https://www.qbitai.com/2026/12/520392.html"
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "new",
       "points": [
-       2,
-       6,
-       7,
-       11
+       12
       ],
-      "observations": 4,
-      "first_seen": 1798699097
+      "observations": 1,
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
@@ -624,7 +681,169 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "清华三兄弟：Skydive还需要更本质的创新",
+     "url": "https://www.qbitai.com/2026/12/520348.html",
+     "time": "12-31 15:40",
+     "ts": 1798702832,
+     "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "6f1764c676a2",
+     "keywords_zh": [
+      "AI / 大模型"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6f1764c676a2",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "清华三兄弟：Skydive还需要更本质的创新",
+       "url": "https://www.qbitai.com/2026/12/520348.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+     "url": "https://www.qbitai.com/2026/12/520322.html",
+     "time": "12-31 14:30",
+     "ts": 1798698602,
+     "summary": "连10后都进命题组了",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "9c5bdb844641",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:9c5bdb844641",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+       "url": "https://www.qbitai.com/2026/12/520322.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       14
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+     "url": "https://www.qbitai.com/2026/12/520317.html",
+     "time": "12-31 13:28",
+     "ts": 1798694919,
+     "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+     "source": "量子位",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "2d1e466f81de",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2d1e466f81de",
+     "cluster_size": 1,
+     "sources": [
+      "量子位"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "量子位",
+       "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+       "url": "https://www.qbitai.com/2026/12/520317.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       15
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
      }
     },
     {
@@ -668,9 +887,10 @@ window.DATA = {
        3,
        7,
        8,
-       12
+       12,
+       16
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -682,7 +902,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -727,9 +947,10 @@ window.DATA = {
        4,
        8,
        9,
-       13
+       13,
+       17
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -741,7 +962,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -780,15 +1001,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        53,
        53,
        62,
        64,
-       14
+       14,
+       18
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -800,7 +1022,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -845,9 +1067,10 @@ window.DATA = {
        7,
        11,
        11,
-       15
+       15,
+       19
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -859,7 +1082,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -898,16 +1121,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        10,
        55,
        55,
        64,
        66,
-       16
+       16,
+       20
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -919,66 +1143,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
-     }
-    },
-    {
-     "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-     "url": "https://www.qbitai.com/2026/12/520243.html",
-     "time": "12-30 21:32",
-     "ts": 1798637526,
-     "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "d9e37404f669",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:d9e37404f669",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-       "url": "https://www.qbitai.com/2026/12/520243.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       3,
-       8,
-       10,
-       13,
-       13,
-       17
-      ],
-      "observations": 6,
-      "first_seen": 1798643783
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -1023,9 +1188,10 @@ window.DATA = {
        11,
        14,
        14,
-       18
+       18,
+       21
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -1037,66 +1203,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
-     }
-    },
-    {
-     "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-     "url": "https://www.qbitai.com/2026/12/520127.html",
-     "time": "12-30 19:51",
-     "ts": 1798631516,
-     "summary": "10余款新品齐发，开发者突破100万",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "2ff01edb8eba",
-     "keywords_zh": [
-      "AI / 大模型"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2ff01edb8eba",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-       "url": "https://www.qbitai.com/2026/12/520127.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       5,
-       10,
-       12,
-       15,
-       15,
-       19
-      ],
-      "observations": 6,
-      "first_seen": 1798643783
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -1135,7 +1242,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
        36,
@@ -1143,9 +1250,10 @@ window.DATA = {
        59,
        66,
        16,
-       20
+       20,
+       22
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -1157,7 +1265,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -1195,16 +1303,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        12,
        14,
        17,
        17,
-       21
+       21,
+       23
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -1216,7 +1325,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -1254,7 +1363,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
        8,
@@ -1262,9 +1371,10 @@ window.DATA = {
        15,
        18,
        18,
-       22
+       22,
+       24
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -1276,7 +1386,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -1314,7 +1424,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        10,
@@ -1322,9 +1432,10 @@ window.DATA = {
        17,
        20,
        20,
-       23
+       23,
+       25
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -1336,67 +1447,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
-     }
-    },
-    {
-     "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-     "url": "https://www.qbitai.com/2026/12/520116.html",
-     "time": "12-30 18:13",
-     "ts": 1798625608,
-     "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "80b13ea6c5fd",
-     "keywords_zh": [
-      "机器人"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:80b13ea6c5fd",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-       "url": "https://www.qbitai.com/2026/12/520116.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       5,
-       11,
-       16,
-       18,
-       21,
-       21,
-       24
-      ],
-      "observations": 7,
-      "first_seen": 1798629694
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -1434,7 +1485,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
        12,
@@ -1442,9 +1493,10 @@ window.DATA = {
        19,
        22,
        22,
-       25
+       25,
+       26
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -1456,7 +1508,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -1494,7 +1546,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        13,
@@ -1502,69 +1554,10 @@ window.DATA = {
        20,
        23,
        23,
-       26
-      ],
-      "observations": 7,
-      "first_seen": 1798629694
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 6
-     }
-    },
-    {
-     "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-     "url": "https://www.qbitai.com/2026/12/520106.html",
-     "time": "12-30 16:09",
-     "ts": 1798618157,
-     "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-     "source": "量子位",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "95d8619a3473",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:95d8619a3473",
-     "cluster_size": 1,
-     "sources": [
-      "量子位"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "量子位",
-       "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-       "url": "https://www.qbitai.com/2026/12/520106.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       8,
-       14,
-       19,
-       21,
-       24,
-       24,
+       26,
        27
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -1576,7 +1569,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -1614,18 +1607,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       1,
        10,
        16,
        21,
        22,
        25,
        25,
+       28,
        28
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1798612910
      },
      "resonance": {
@@ -1637,7 +1630,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -1675,18 +1668,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
-       38,
        45,
        58,
        69,
        69,
        70,
        71,
+       29,
        29
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -1698,7 +1691,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -1736,11 +1729,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       30,
        30
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -1752,7 +1746,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -1792,16 +1786,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       43,
        48,
        62,
        19,
        19,
        19,
        19,
+       19,
        31
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -1813,7 +1807,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -1851,18 +1845,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       44,
        49,
        21,
        25,
        25,
        28,
        28,
+       32,
        32
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -1874,7 +1868,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -1912,18 +1906,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       51,
        54,
        64,
        27,
        27,
        29,
        29,
+       33,
        33
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -1935,7 +1929,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -1975,16 +1969,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       60,
        22,
        26,
        30,
        30,
        32,
        32,
+       34,
        34
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1798559424
      },
      "resonance": {
@@ -1996,7 +1990,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 8
+      "time_windows": 9
      }
     },
     {
@@ -2036,16 +2030,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       11,
        23,
        27,
        31,
        31,
        33,
        33,
+       35,
        35
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1798559424
      },
      "resonance": {
@@ -2057,7 +2051,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 8
+      "time_windows": 9
      }
     },
     {
@@ -2103,9 +2097,10 @@ window.DATA = {
        74,
        75,
        34,
+       36,
        36
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -2117,7 +2112,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -2157,16 +2152,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       25,
        30,
        33,
        35,
        35,
        35,
        36,
+       37,
        37
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -2178,7 +2173,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -2218,16 +2213,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       33,
        32,
        35,
        36,
        37,
        36,
        38,
+       38,
        38
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1798294533
      },
      "resonance": {
@@ -2239,7 +2234,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 17
+      "time_windows": 18
      }
     }
    ]
@@ -2250,6 +2245,61 @@ window.DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Opto shortages driving 1.6T transceiver prices higher",
+     "url": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01",
+     "time": "01-01 14:05",
+     "ts": 1798783557,
+     "summary": "Shortages of indium phosphide (InP) substrates and lasers, DSP chips, and mSAP PCBs for high-speed optical transceivers are driving up the cost of 1.6T optical transceivers used in AI optical [&#8230;] The post Opto shortages driving 1.6T t",
+     "source": "Electronics Weekly",
+     "agenda_layer": "industry",
+     "language": "en",
+     "id": "3a0ca94909eb",
+     "keywords_zh": [
+      "人工智能",
+      "光模块"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3a0ca94909eb",
+     "cluster_size": 1,
+     "sources": [
+      "Electronics Weekly"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "industry"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Electronics Weekly",
+       "title": "Opto shortages driving 1.6T transceiver prices higher",
+       "url": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "industry"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
      "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions",
@@ -2285,11 +2335,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       1
+       1,
+       2
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -2301,7 +2352,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -2339,11 +2390,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       2
+       2,
+       3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -2355,7 +2407,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -2396,11 +2448,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       3
+       3,
+       4
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -2412,7 +2465,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -2450,11 +2503,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       4
+       4,
+       5
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -2466,7 +2520,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -2506,11 +2560,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       5
+       5,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -2522,7 +2577,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -2562,14 +2617,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "steady",
       "points": [
        4,
        9,
        11,
-       6
+       6,
+       7
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1798427242
      },
      "resonance": {
@@ -2581,7 +2637,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -2619,11 +2675,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       7
+       7,
+       8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -2635,7 +2692,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -2674,11 +2731,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       8
+       8,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -2690,7 +2748,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -2728,12 +2786,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
-       9
+       9,
+       10
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -2745,7 +2804,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -2783,12 +2842,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
-       10
+       10,
+       11
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -2800,7 +2860,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -2838,13 +2898,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        3,
-       11
+       11,
+       12
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -2856,7 +2917,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -2895,13 +2956,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
        4,
-       12
+       12,
+       13
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -2913,7 +2975,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -2954,13 +3016,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
        8,
-       13
+       13,
+       14
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -2972,7 +3035,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -3010,13 +3073,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        9,
-       14
+       14,
+       15
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -3028,7 +3092,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -3066,12 +3130,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        12,
-       15
+       15,
+       16
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -3083,7 +3148,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -3121,12 +3186,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        13,
-       16
+       16,
+       17
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -3138,7 +3204,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -3176,12 +3242,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        14,
-       17
+       17,
+       18
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -3193,7 +3260,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -3232,67 +3299,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        15,
-       18
-      ],
-      "observations": 2,
-      "first_seen": 1798730603
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "industry"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Diamond interposers route heat away from processor  hot spots",
-     "url": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12",
-     "time": "12-31 14:06",
-     "ts": 1798697171,
-     "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can [&#8230;] The post Diamond interposers",
-     "source": "Electronics Weekly",
-     "agenda_layer": "industry",
-     "language": "en",
-     "id": "c5a1d3bb4511",
-     "keywords_zh": [
-      "半导体 / 芯片"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c5a1d3bb4511",
-     "cluster_size": 1,
-     "sources": [
-      "Electronics Weekly"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "industry"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Electronics Weekly",
-       "title": "Diamond interposers route heat away from processor  hot spots",
-       "url": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       16,
+       18,
        19
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -3304,7 +3317,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -3342,15 +3355,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        8,
        8,
        10,
        17,
+       20,
        20
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -3362,7 +3376,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -3400,15 +3414,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        9,
        9,
        11,
        18,
+       21,
        21
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -3420,7 +3435,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -3458,15 +3473,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        10,
        10,
        12,
        19,
+       22,
        22
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -3478,7 +3494,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -3518,15 +3534,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        11,
        11,
        13,
        20,
+       23,
        23
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -3538,7 +3555,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -3576,16 +3593,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        12,
        12,
        14,
        21,
+       24,
        24
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -3597,7 +3615,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -3635,16 +3653,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        14,
        14,
        15,
        22,
+       25,
        25
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -3656,7 +3675,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -3694,7 +3713,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        5,
@@ -3702,9 +3721,10 @@ window.DATA = {
        15,
        16,
        23,
+       26,
        26
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -3716,7 +3736,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -3756,7 +3776,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        11,
@@ -3764,9 +3784,10 @@ window.DATA = {
        16,
        17,
        24,
+       27,
        27
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -3778,7 +3799,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -3816,7 +3837,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        8,
        12,
@@ -3824,9 +3845,10 @@ window.DATA = {
        17,
        18,
        25,
+       28,
        28
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -3838,7 +3860,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -3876,18 +3898,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       8,
        16,
        18,
        22,
        22,
        19,
        26,
+       29,
        29
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -3899,7 +3921,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -3937,18 +3959,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
-       9,
        17,
        19,
        23,
        23,
        20,
        27,
+       30,
        30
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -3960,7 +3982,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -4003,16 +4025,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       17,
        24,
        26,
        29,
        29,
        25,
        31,
+       31,
        31
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1798544703
      },
      "resonance": {
@@ -4024,7 +4046,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 9
+      "time_windows": 10
      }
     },
     {
@@ -4064,16 +4086,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       18,
        25,
        27,
        30,
        30,
        26,
        32,
+       32,
        32
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1798544703
      },
      "resonance": {
@@ -4085,7 +4107,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 9
+      "time_windows": 10
      }
     },
     {
@@ -4125,16 +4147,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       23,
        26,
        28,
        31,
        31,
        27,
        33,
+       33,
        33
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1798519728
      },
      "resonance": {
@@ -4146,7 +4168,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 10
+      "time_windows": 11
      }
     },
     {
@@ -4186,16 +4208,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       24,
        27,
        29,
        32,
        32,
        28,
        34,
+       34,
        34
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1798519728
      },
      "resonance": {
@@ -4207,7 +4229,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 10
+      "time_windows": 11
      }
     },
     {
@@ -4247,16 +4269,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       25,
        28,
        30,
        33,
        33,
        29,
        35,
+       35,
        35
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1798519728
      },
      "resonance": {
@@ -4268,7 +4290,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 10
+      "time_windows": 11
      }
     },
     {
@@ -4308,16 +4330,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       28,
        30,
        32,
        35,
        35,
        30,
        36,
+       36,
        36
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1798519728
      },
      "resonance": {
@@ -4329,7 +4351,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 10
+      "time_windows": 11
      }
     },
     {
@@ -4371,16 +4393,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       29,
        31,
        33,
        36,
        36,
        31,
        37,
+       37,
        37
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -4392,7 +4414,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -4432,16 +4454,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       30,
        32,
        34,
        37,
        37,
        32,
        38,
+       38,
        38
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -4453,7 +4475,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -4495,16 +4517,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       33,
        35,
        36,
        38,
        38,
        33,
        39,
+       39,
        39
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -4516,7 +4538,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -4556,16 +4578,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       34,
        36,
        37,
        39,
        39,
        34,
        40,
+       40,
        40
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -4577,7 +4599,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -4617,16 +4639,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       35,
        37,
        38,
        40,
        40,
        35,
        41,
+       41,
        41
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1798461222
      },
      "resonance": {
@@ -4638,7 +4660,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -4680,16 +4702,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       37,
        38,
        39,
        41,
        41,
        36,
        42,
+       42,
        42
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1798461222
      },
      "resonance": {
@@ -4701,7 +4723,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -4741,16 +4763,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       38,
        39,
        40,
        42,
        42,
        37,
        43,
+       43,
        43
       ],
-      "observations": 19,
+      "observations": 20,
       "first_seen": 1798368305
      },
      "resonance": {
@@ -4762,7 +4784,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 15
+      "time_windows": 16
      }
     },
     {
@@ -4803,16 +4825,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       39,
        40,
        41,
        43,
        43,
        38,
        44,
+       44,
        44
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1798339467
      },
      "resonance": {
@@ -4824,7 +4846,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 16
+      "time_windows": 17
      }
     }
    ]
@@ -4871,15 +4893,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "steady",
       "points": [
-       3,
        5,
        2,
        4,
        4,
        4,
        4,
+       1,
        1
       ],
       "observations": 24,
@@ -4894,7 +4916,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 19
+      "time_windows": 20
      }
     },
     {
@@ -4932,11 +4954,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       2,
        2
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -4948,7 +4971,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -4993,9 +5016,10 @@ window.DATA = {
        1,
        1,
        1,
+       3,
        3
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -5007,7 +5031,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -5051,9 +5075,10 @@ window.DATA = {
        2,
        2,
        2,
+       4,
        4
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -5065,7 +5090,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -5109,9 +5134,10 @@ window.DATA = {
        3,
        3,
        3,
+       5,
        5
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -5123,7 +5149,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -5168,9 +5194,10 @@ window.DATA = {
        4,
        4,
        4,
+       6,
        6
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -5182,7 +5209,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -5227,9 +5254,10 @@ window.DATA = {
        5,
        5,
        5,
+       7,
        7
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -5241,7 +5269,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -5286,9 +5314,10 @@ window.DATA = {
        6,
        6,
        6,
+       8,
        8
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -5300,7 +5329,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -5345,9 +5374,10 @@ window.DATA = {
        7,
        7,
        7,
+       9,
        9
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -5359,7 +5389,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -5400,15 +5430,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        3,
-       3,
        7,
        9,
        9,
        9,
        9,
+       10,
        10
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -5420,7 +5450,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -5462,14 +5492,14 @@ window.DATA = {
       "points": [
        8,
        8,
-       8,
        10,
        10,
        10,
        10,
+       11,
        11
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1798519728
      },
      "resonance": {
@@ -5481,7 +5511,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 10
+      "time_windows": 11
      }
     },
     {
@@ -5523,14 +5553,14 @@ window.DATA = {
       "points": [
        9,
        9,
-       9,
        11,
        11,
        11,
        11,
+       12,
        12
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -5542,7 +5572,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -5584,14 +5614,14 @@ window.DATA = {
       "points": [
        10,
        10,
-       10,
        12,
        12,
        12,
        12,
+       13,
        13
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1798461222
      },
      "resonance": {
@@ -5603,7 +5633,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -5645,11 +5675,11 @@ window.DATA = {
       "points": [
        11,
        11,
-       11,
        13,
        13,
        13,
        13,
+       14,
        14
       ],
       "observations": 24,
@@ -5664,7 +5694,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 18
+      "time_windows": 19
      }
     }
    ]
@@ -5675,6 +5705,168 @@ window.DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "Zeekr delivers 28,161 vehicles in December, down 7% while full-year volume jumps over 70%",
+     "url": "https://cnevpost.com/2027/01/01/zeekr-deliveries-dec-2026",
+     "time": "01-01 14:29",
+     "ts": 1798784942,
+     "summary": "Zeekr's December delivery performance ended a 13-month streak of year-on-year growth. Read the full article on CnEVPost.",
+     "source": "CnEVPost",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "900eb0726440",
+     "keywords_zh": [
+      "汽车 / 新能源车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:900eb0726440",
+     "cluster_size": 1,
+     "sources": [
+      "CnEVPost"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CnEVPost",
+       "title": "Zeekr delivers 28,161 vehicles in December, down 7% while full-year volume jumps over 70%",
+       "url": "https://cnevpost.com/2027/01/01/zeekr-deliveries-dec-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Huawei-led HIMA delivers 38,930 cars in December, down over 56% year-on-year",
+     "url": "https://cnevpost.com/2027/01/01/huawei-hima-deliveries-dec-2026",
+     "time": "01-01 14:11",
+     "ts": 1798783911,
+     "summary": "This marks HIMA's seventh consecutive month of year-on-year delivery declines, with the drop widening from November. Read the full article on CnEVPost.",
+     "source": "CnEVPost",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "461d49570653",
+     "keywords_zh": [
+      "汽车 / 新能源车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:461d49570653",
+     "cluster_size": 1,
+     "sources": [
+      "CnEVPost"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CnEVPost",
+       "title": "Huawei-led HIMA delivers 38,930 cars in December, down over 56% year-on-year",
+       "url": "https://cnevpost.com/2027/01/01/huawei-hima-deliveries-dec-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end",
+     "url": "https://cnevpost.com/2027/01/01/nio-deliveries-dec-2026",
+     "time": "01-01 12:48",
+     "ts": 1798778930,
+     "summary": "Nio Inc delivered 104,150 vehicles in the fourth quarter, exceeding the upper end of its previous guidance range of 101,000 to 104,000 units. Read the full article on CnEVPost.",
+     "source": "CnEVPost",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "5fb8c457d076",
+     "keywords_zh": [
+      "汽车 / 新能源车"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:5fb8c457d076",
+     "cluster_size": 1,
+     "sources": [
+      "CnEVPost"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "CnEVPost",
+       "title": "Nio delivers 35,581 cars in December, beating Q4 guidance upper end",
+       "url": "https://cnevpost.com/2027/01/01/nio-deliveries-dec-2026"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Li Auto December deliveries fall 6% to 41,553, Q4 beats upper end of guidance",
      "url": "https://cnevpost.com/2027/01/01/li-auto-deliveries-dec-2026",
@@ -5710,11 +5902,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       4
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -5726,7 +5919,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -5764,11 +5957,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       2
+       2,
+       5
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -5780,7 +5974,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -5818,173 +6012,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       3
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
-     "url": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026",
-     "time": "01-01 09:35",
-     "ts": 1798767331,
-     "summary": "Based on the lower limit of 430,000 vehicles, Xiaomi Auto achieved about 78% of its 2026 annual delivery target of 550,000 vehicles. Read the full article on CnEVPost.",
-     "source": "CnEVPost",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "6b3076feb4fc",
-     "keywords_zh": [
-      "汽车 / 新能源车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:6b3076feb4fc",
-     "cluster_size": 1,
-     "sources": [
-      "CnEVPost"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CnEVPost",
-       "title": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
-       "url": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       4
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
-     "url": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody",
-     "time": "01-01 09:02",
-     "ts": 1798765374,
-     "summary": "BYD Electronic said the matter is unrelated to the group's operations or finances, and is not expected to have a material adverse impact. Read the full article on CnEVPost.",
-     "source": "CnEVPost",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "3a8dd8904a44",
-     "keywords_zh": [
-      "汽车 / 新能源车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:3a8dd8904a44",
-     "cluster_size": 1,
-     "sources": [
-      "CnEVPost"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CnEVPost",
-       "title": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
-       "url": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       5
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
-     "url": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard",
-     "time": "01-01 08:18",
-     "ts": 1798762725,
-     "summary": "Onvo L60 dropped the 60-kWh battery option, raising its starting price for whole-vehicle purchase by 15.04% to 221,800 yuan ($33,110). Read the full article on CnEVPost.",
-     "source": "CnEVPost",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "ab49a19600e4",
-     "keywords_zh": [
-      "汽车 / 新能源车"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ab49a19600e4",
-     "cluster_size": 1,
-     "sources": [
-      "CnEVPost"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "CnEVPost",
-       "title": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
-       "url": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
+       3,
        6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -5996,7 +6029,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -6034,11 +6067,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       7,
        7
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -6050,7 +6084,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -6088,11 +6122,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       8,
        8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -6104,7 +6139,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -6142,11 +6177,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       9,
        9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -6158,7 +6194,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -6196,11 +6232,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       10,
        10
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -6212,7 +6249,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -6250,11 +6287,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       11,
        11
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -6266,7 +6304,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -6304,12 +6342,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
+       12,
        12
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -6321,7 +6360,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -6359,12 +6398,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
+       13,
        13
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -6376,7 +6416,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -6414,12 +6454,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
+       14,
        14
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -6431,7 +6472,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -6469,13 +6510,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
        6,
+       15,
        15
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -6487,7 +6529,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -6525,13 +6567,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
        9,
+       16,
        16
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -6543,7 +6586,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -6581,15 +6624,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        5,
        5,
        9,
        12,
+       17,
        17
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -6601,7 +6645,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -6639,15 +6683,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
        6,
        10,
        13,
+       18,
        18
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -6659,7 +6704,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -6699,16 +6744,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       43,
        48,
        62,
        19,
        19,
        19,
        19,
+       19,
        19
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -6720,7 +6765,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -6761,9 +6806,10 @@ window.DATA = {
       "label": "surge",
       "points": [
        73,
+       63,
        20
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -6775,7 +6821,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -6820,11 +6866,11 @@ window.DATA = {
        20,
        20,
        20,
-       20,
+       21,
        21,
        21
       ],
-      "observations": 22,
+      "observations": 23,
       "first_seen": 1798294533
      },
      "resonance": {
@@ -6836,7 +6882,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 17
+      "time_windows": 18
      }
     }
    ]
@@ -6882,11 +6928,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       1,
        1
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -6898,7 +6945,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -6936,11 +6983,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       2,
        2
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -6952,7 +7000,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -6990,11 +7038,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       3,
        3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -7006,7 +7055,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -7044,11 +7093,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       4,
        4
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -7060,7 +7110,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -7098,11 +7148,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       5,
        5
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -7114,7 +7165,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -7152,11 +7203,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       6,
        6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -7168,7 +7220,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -7206,11 +7258,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       7,
        7
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -7222,7 +7275,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -7260,11 +7313,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       8,
        8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -7276,7 +7330,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -7314,11 +7368,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       9,
        9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -7330,7 +7385,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -7368,12 +7423,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
+       10,
        10
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -7385,7 +7441,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -7423,12 +7479,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
+       11,
        11
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -7440,7 +7497,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -7478,12 +7535,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
+       12,
        12
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -7495,7 +7553,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -7533,12 +7591,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        5,
+       13,
        13
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -7550,7 +7609,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -7588,13 +7647,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        6,
+       14,
        14
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -7606,7 +7666,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -7644,13 +7704,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
        7,
+       15,
        15
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -7662,7 +7723,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -7700,13 +7761,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
        8,
+       16,
        16
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -7718,7 +7780,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -7756,13 +7818,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        9,
+       17,
        17
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -7774,7 +7837,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -7812,13 +7875,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        5,
        10,
+       18,
        18
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -7830,7 +7894,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -7868,13 +7932,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
        11,
+       19,
        19
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -7886,7 +7951,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -7924,13 +7989,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        8,
        12,
+       20,
        20
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -7942,7 +8008,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -7980,13 +8046,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        11,
        14,
+       21,
        21
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -7998,7 +8065,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -8036,13 +8103,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        12,
        15,
+       22,
        22
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -8054,7 +8122,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -8099,9 +8167,10 @@ window.DATA = {
        14,
        22,
        23,
+       23,
        23
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -8113,7 +8182,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -8158,9 +8227,10 @@ window.DATA = {
        16,
        23,
        24,
+       24,
        24
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -8172,7 +8242,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -8218,9 +8288,10 @@ window.DATA = {
        21,
        24,
        25,
+       25,
        25
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -8232,7 +8303,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -8278,9 +8349,10 @@ window.DATA = {
        22,
        25,
        26,
+       26,
        26
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -8292,7 +8364,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -8332,16 +8404,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       17,
        21,
        23,
        23,
        23,
        26,
        27,
+       27,
        27
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1798559424
      },
      "resonance": {
@@ -8353,7 +8425,7 @@ window.DATA = {
       "agenda_layers": [
        "industry"
       ],
-      "time_windows": 8
+      "time_windows": 9
      }
     },
     {
@@ -8393,16 +8465,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       21,
        23,
        25,
        25,
        25,
        28,
        28,
+       28,
        28
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1798544703
      },
      "resonance": {
@@ -8414,7 +8486,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 9
+      "time_windows": 10
      }
     },
     {
@@ -8454,16 +8526,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       22,
        24,
        26,
        26,
        26,
        29,
        29,
+       29,
        29
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1798544703
      },
      "resonance": {
@@ -8475,7 +8547,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 9
+      "time_windows": 10
      }
     },
     {
@@ -8516,16 +8588,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       23,
        25,
        27,
        27,
        27,
        30,
        30,
+       30,
        30
       ],
-      "observations": 15,
+      "observations": 16,
       "first_seen": 1798461222
      },
      "resonance": {
@@ -8537,7 +8609,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     }
    ]
@@ -8585,11 +8657,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       1,
        1
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -8601,7 +8674,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -8642,9 +8715,10 @@ window.DATA = {
       "label": "steady",
       "points": [
        1,
+       2,
        2
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -8656,7 +8730,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -8698,9 +8772,10 @@ window.DATA = {
       "points": [
        1,
        2,
+       3,
        3
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -8712,7 +8787,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -8754,9 +8829,10 @@ window.DATA = {
       "points": [
        2,
        3,
+       4,
        4
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -8768,7 +8844,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -8810,9 +8886,10 @@ window.DATA = {
       "points": [
        3,
        4,
+       5,
        5
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -8824,7 +8901,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -8866,9 +8943,10 @@ window.DATA = {
       "points": [
        4,
        5,
+       6,
        6
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -8880,7 +8958,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -8924,9 +9002,10 @@ window.DATA = {
        1,
        5,
        6,
+       7,
        7
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -8938,7 +9017,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -8986,9 +9065,10 @@ window.DATA = {
        2,
        6,
        7,
+       8,
        8
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -9000,7 +9080,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -9046,9 +9126,10 @@ window.DATA = {
        3,
        7,
        8,
+       9,
        9
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -9060,7 +9141,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -9100,16 +9181,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       1,
        5,
        5,
        6,
        6,
        8,
        9,
+       10,
        10
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -9121,7 +9202,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -9161,16 +9242,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       6,
        8,
        8,
        9,
        9,
        9,
        10,
+       11,
        11
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1798519728
      },
      "resonance": {
@@ -9182,7 +9263,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 10
+      "time_windows": 11
      }
     }
    ]
@@ -9193,6 +9274,114 @@ window.DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+     "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+     "time": "01-01 13:05",
+     "ts": 1798779900,
+     "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
+     "source": "NASA",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "2d0c6fe5ba23",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2d0c6fe5ba23",
+     "cluster_size": 1,
+     "sources": [
+      "NASA"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "primary"
+     ],
+     "cluster_urls": [
+      {
+       "source": "NASA",
+       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+       "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "2027 and Still Counting",
+     "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+     "time": "01-01 13:00",
+     "ts": 1798779600,
+     "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+     "source": "NASA",
+     "agenda_layer": "primary",
+     "language": "en",
+     "id": "6949f1c7b1e2",
+     "keywords_zh": [
+      "航天 / 太空"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6949f1c7b1e2",
+     "cluster_size": 1,
+     "sources": [
+      "NASA"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "primary"
+     ],
+     "cluster_urls": [
+      {
+       "source": "NASA",
+       "title": "2027 and Still Counting",
+       "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       2
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "primary"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
      "url": "https://www.nasa.gov/news-release/nasa",
@@ -9228,11 +9417,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       1
+       1,
+       3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -9244,7 +9434,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -9282,11 +9472,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       2
+       2,
+       4
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -9298,7 +9489,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -9336,11 +9527,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       3
+       3,
+       5
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -9352,7 +9544,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -9390,11 +9582,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       4
+       4,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -9406,7 +9599,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -9444,11 +9637,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       5
+       5,
+       7
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -9460,7 +9654,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -9498,11 +9692,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       6
+       6,
+       8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -9514,7 +9709,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -9552,12 +9747,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
-       7
+       7,
+       9
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -9569,7 +9765,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -9607,12 +9803,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
-       8
+       8,
+       10
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -9624,7 +9821,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -9662,12 +9859,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
-       9
+       9,
+       11
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -9679,7 +9877,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -9717,13 +9915,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        4,
-       10
+       10,
+       12
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -9735,7 +9934,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -9773,130 +9972,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        2,
        5,
-       11
-      ],
-      "observations": 4,
-      "first_seen": 1798699097
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "primary"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Counting Down to 2027: One",
-     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
-     "time": "12-31 13:00",
-     "ts": 1798693200,
-     "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
-     "source": "NASA",
-     "agenda_layer": "primary",
-     "language": "en",
-     "id": "4d0320b15ab4",
-     "keywords_zh": [
-      "航天 / 太空"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4d0320b15ab4",
-     "cluster_size": 1,
-     "sources": [
-      "NASA"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "primary"
-     ],
-     "cluster_urls": [
-      {
-       "source": "NASA",
-       "title": "Counting Down to 2027: One",
-       "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       2,
-       3,
-       6,
-       12
-      ],
-      "observations": 4,
-      "first_seen": 1798699097
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "primary"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "2026 NASA Engineering & Safety Center Honor Awards",
-     "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
-     "time": "12-31 04:20",
-     "ts": 1798662027,
-     "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of",
-     "source": "NASA",
-     "agenda_layer": "primary",
-     "language": "en",
-     "id": "ce39c5712b65",
-     "keywords_zh": [
-      "航天 / 太空"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ce39c5712b65",
-     "cluster_size": 1,
-     "sources": [
-      "NASA"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "primary"
-     ],
-     "cluster_urls": [
-      {
-       "source": "NASA",
-       "title": "2026 NASA Engineering & Safety Center Honor Awards",
-       "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       1,
-       3,
-       4,
-       7,
+       11,
        13
       ],
       "observations": 5,
-      "first_seen": 1798688910
+      "first_seen": 1798699097
      },
      "resonance": {
       "confirmed": false,
@@ -9945,15 +10030,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        6,
        7,
        10,
+       14,
        14
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -9965,7 +10051,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -10010,9 +10096,10 @@ window.DATA = {
        11,
        12,
        14,
+       15,
        15
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -10024,7 +10111,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -10064,16 +10151,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       1,
        4,
        5,
        14,
        14,
        14,
        15,
+       16,
        16
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -10085,7 +10172,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -10125,16 +10212,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       3,
        5,
        6,
        15,
        15,
        15,
        16,
+       17,
        17
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -10146,7 +10233,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -10186,16 +10273,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       4,
        6,
        7,
        16,
        16,
        16,
        17,
+       18,
        18
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -10207,7 +10294,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -10247,16 +10334,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       7,
        9,
        9,
        17,
        17,
        17,
        18,
+       19,
        19
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -10268,7 +10355,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -10308,16 +10395,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       7,
        10,
        10,
        18,
        18,
        18,
        19,
+       20,
        20
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -10329,7 +10416,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -10369,16 +10456,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       11,
        14,
        13,
        19,
        19,
        19,
        20,
+       21,
        21
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1798559424
      },
      "resonance": {
@@ -10390,7 +10477,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 8
+      "time_windows": 9
      }
     },
     {
@@ -10431,15 +10518,15 @@ window.DATA = {
       "label": "steady",
       "points": [
        18,
-       18,
        14,
        20,
        20,
        20,
        21,
+       22,
        22
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -10451,7 +10538,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -10491,16 +10578,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       16,
        19,
        15,
        21,
        21,
        21,
        22,
+       23,
        23
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -10512,7 +10599,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     },
     {
@@ -10552,16 +10639,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       21,
        20,
        16,
        22,
        22,
        22,
        23,
+       24,
        24
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798440603
      },
      "resonance": {
@@ -10573,7 +10660,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 12
+      "time_windows": 13
      }
     },
     {
@@ -10613,16 +10700,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       17,
        21,
        17,
        23,
        23,
        23,
        24,
+       25,
        25
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1798427242
      },
      "resonance": {
@@ -10634,7 +10721,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 13
+      "time_windows": 14
      }
     },
     {
@@ -10674,16 +10761,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       18,
        22,
        18,
        24,
        24,
        24,
        25,
+       26,
        26
       ],
-      "observations": 17,
+      "observations": 18,
       "first_seen": 1798427242
      },
      "resonance": {
@@ -10695,7 +10782,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 13
+      "time_windows": 14
      }
     },
     {
@@ -10735,16 +10822,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       19,
        23,
        19,
        25,
        25,
        25,
        26,
+       27,
        27
       ],
-      "observations": 21,
+      "observations": 22,
       "first_seen": 1798339467
      },
      "resonance": {
@@ -10756,7 +10843,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 16
+      "time_windows": 17
      }
     },
     {
@@ -10796,13 +10883,13 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       20,
        24,
        20,
        26,
        26,
        26,
        27,
+       28,
        28
       ],
       "observations": 24,
@@ -10817,7 +10904,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 18
+      "time_windows": 19
      }
     }
    ]
@@ -10828,6 +10915,60 @@ window.DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+     "time": "01-01 13:47",
+     "ts": 1798782433,
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: ",
+     "source": "The Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "b4c934853fb0",
+     "keywords_zh": [
+      "网络安全"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:b4c934853fb0",
+     "cluster_size": 1,
+     "sources": [
+      "The Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "The Hacker News",
+       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+       "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
@@ -10863,11 +11004,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       1
+       1,
+       2
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -10879,7 +11021,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -10917,11 +11059,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       2
+       2,
+       3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -10933,7 +11076,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -10972,11 +11115,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       3
+       3,
+       4
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -10988,7 +11132,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -11026,11 +11170,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       4
+       4,
+       5
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -11042,7 +11187,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -11080,11 +11225,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       5
+       5,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -11096,7 +11242,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -11134,12 +11280,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
-       6
+       6,
+       7
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -11151,7 +11298,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -11189,12 +11336,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
-       7
+       7,
+       8
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -11206,7 +11354,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -11245,12 +11393,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
-       8
+       8,
+       9
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -11262,7 +11411,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -11300,12 +11449,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
-       9
+       9,
+       10
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -11317,7 +11467,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -11356,13 +11506,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        5,
-       10
+       10,
+       11
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -11374,7 +11525,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -11412,13 +11563,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
        6,
-       11
+       11,
+       12
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -11430,7 +11582,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -11468,13 +11620,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
        7,
-       12
+       12,
+       13
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -11486,7 +11639,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -11525,13 +11678,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        8,
-       13
+       13,
+       14
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -11543,7 +11697,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -11581,69 +11735,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        5,
        9,
-       14
-      ],
-      "observations": 3,
-      "first_seen": 1798717223
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-     "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-     "time": "12-31 16:34",
-     "ts": 1798706059,
-     "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchan",
-     "source": "The Hacker News",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "adc475ca2ce5",
-     "keywords_zh": [
-      "谷歌"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:adc475ca2ce5",
-     "cluster_size": 1,
-     "sources": [
-      "The Hacker News"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "The Hacker News",
-       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-       "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       6,
-       10,
+       14,
        15
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -11655,7 +11754,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -11693,13 +11792,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        11,
+       16,
        16
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -11711,7 +11811,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -11749,15 +11849,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
        3,
        10,
        13,
+       17,
        17
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -11769,7 +11870,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -11807,15 +11908,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        4,
        11,
        14,
+       18,
        18
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -11827,7 +11929,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -11865,16 +11967,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        8,
        8,
        14,
        16,
+       19,
        19
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -11886,7 +11989,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -11932,9 +12035,10 @@ window.DATA = {
        13,
        18,
        19,
+       20,
        20
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -11946,7 +12050,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -11992,9 +12096,10 @@ window.DATA = {
        14,
        19,
        20,
+       21,
        21
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -12006,7 +12111,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -12046,16 +12151,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       3,
        9,
        14,
        19,
        19,
        20,
        21,
+       22,
        22
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -12067,7 +12172,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -12107,16 +12212,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       41,
        10,
        15,
        20,
        20,
        21,
        22,
+       23,
        23
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -12128,7 +12233,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -12168,16 +12273,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       13,
        19,
        21,
        22,
        22,
        22,
        23,
+       24,
        24
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1798559424
      },
      "resonance": {
@@ -12189,7 +12294,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 8
+      "time_windows": 9
      }
     },
     {
@@ -12229,16 +12334,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       14,
        20,
        22,
        23,
        23,
        23,
        24,
+       25,
        25
       ],
-      "observations": 10,
+      "observations": 11,
       "first_seen": 1798559424
      },
      "resonance": {
@@ -12250,7 +12355,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 8
+      "time_windows": 9
      }
     }
    ]
@@ -12261,6 +12366,1511 @@ window.DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "斋月投放节奏该怎么排，备货和退货又该怎么配？",
+     "url": "https://www.baijing.cn/question/639816",
+     "time": "01-01 15:00",
+     "ts": 1798786822,
+     "summary": "一款斋月礼盒类家居小件，在沙特和阿联酋站刚起量，团队8人，月投放预算约3万美元，主要用TikTok和Meta。去年斋月前两周加大投放，转化率从2.1%掉到0.9%，退货率升到11%，部分SKU断货7天；备货按平时节奏走，斋月后库存又积压。试过提前两周补货、把投放峰值后移，但不确定斋月前后的投放节奏和备货节点该怎么排，退货率该控制在什么区间，才能既不断货又不压货。",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "61b796afc2b9",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:61b796afc2b9",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "斋月投放节奏该怎么排，备货和退货又该怎么配？",
+       "url": "https://www.baijing.cn/question/639816"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "密码学教父施奈尔深度专访：微软单月修漏洞增至1500个，AI 如何重构软件与安全底层",
+     "url": "https://www.huxiu.com/article/4919076.html",
+     "time": "01-01 15:00",
+     "ts": 1798786800,
+     "summary": "本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《密码学教父施奈尔深度专访：微软单月修漏洞增至 1500 个，AI 如何重构软件与安全底层》2026年底，AI的能力边界已迅速外溢至软件工程、高等数学与网络安全的核心地带。就在2026年12月5日，Anthropic与OpenAI联合披露，双方研究人员在测试未发布模型时，分别发现了互联网部分加密算法的数学弱点；与此同时，微软每月的例行安全更新修复漏洞数，从一年前的50到100个骤增至约1500个。本期",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "cedcffc8e443",
+     "keywords_zh": [
+      "微软",
+      "人工智能",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:77d7873a0e0f",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "密码学教父施奈尔深度专访：微软单月修漏洞增至1500个，AI 如何重构软件与安全底层",
+       "url": "https://www.huxiu.com/article/4919076.html"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       4,
+       2
+      ],
+      "observations": 2,
+      "first_seen": 1798092979
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 2,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 2
+     }
+    },
+    {
+     "title": "2027消费前瞻：新的一年，“找回附近”",
+     "url": "https://www.huxiu.com/article/4919088.html",
+     "time": "01-01 14:58",
+     "ts": 1798786738,
+     "summary": "本文来自微信公众号： 惊蛰研究所 ，作者：惊蛰研究所消费组，原文标题：《2027消费前瞻：新的一年，「找回附近」》声明|题图来源于网络。惊蛰研究所原创文章，如需转载请留言申请开白。过去几年，中国消费者的消费半径似乎出现了一些有趣的变化。曾经，人们为了打卡一家网红餐厅，可以横穿半座城，还会在商场一楼新开的咖啡、奶茶、甜品店门口排上半小时的队，但如今，社区附近的公园和咖啡馆，成了本地人出没的休闲根据地。就连外地来的游客们，也不再只盯着课本上的那些名胜古迹，而是钻进只有本地人知道的",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "68082daed9d2",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:68082daed9d2",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "2027消费前瞻：新的一年，“找回附近”",
+       "url": "https://www.huxiu.com/article/4919088.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       3
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "回归 2007 年原点：丰田 GR 高性能品牌在华更名为 GAZOO Racing",
+     "url": "https://www.ithome.com/1/050/769.htm",
+     "time": "01-01 14:58",
+     "ts": 1798786700,
+     "summary": "IT之家 1 月 1 日消息，丰田中国今日宣布，2027 年起 GR 在华业务正式更名为 GAZOO Racing。品牌 LOGO 由“TOYOTA GAZOO Racing”改为“GAZOO Racing”，去除“TOYOTA”字样，GR 徽标保留。官方新闻稿以“回归初心，再起征程”为题，称此次更名是为了回归创立之初的理念，进一步强化“以汽车运动为起点，制造更好的汽车”以及人才培养事业。据官方公布信息，丰田汽车公司已于 2026 年初宣布，将旗下高性能车型品牌 TOYOTA",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "39ef7a924920",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:39ef7a924920",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "回归 2007 年原点：丰田 GR 高性能品牌在华更名为 GAZOO Racing",
+       "url": "https://www.ithome.com/1/050/769.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       4
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "OpenAI、Anthropic隐私暴雷，Tibo打脸",
+     "url": "https://www.huxiu.com/article/4919087.html",
+     "time": "01-01 14:57",
+     "ts": 1798786643,
+     "summary": "本文来自微信公众号： 机器之心 ，编辑：冷猫、杨文，作者：关注AI的，原文标题：《跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸》年末，两家AI巨头全栽在了隐私问题上。2026年12月31日中午，OpenAI的Codex负责人Tibo给用户写了封「道歉信」。这封信阴阳味十足。两天前，Anthropic工程师刚为Claude桌面版的隐藏追踪代码道歉，Tibo照着改了一版，拿来官宣新一轮额度重置。更搞笑的是，Tibo还在评论区和高仿号互动起来。好景不长。短短十几",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "c46679393252",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c46679393252",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "OpenAI、Anthropic隐私暴雷，Tibo打脸",
+       "url": "https://www.huxiu.com/article/4919087.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       5
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "鸿蒙智行：2026 年问界 M9 累计交付超 80000 台",
+     "url": "https://www.ithome.com/1/050/768.htm",
+     "time": "01-01 14:56",
+     "ts": 1798786585,
+     "summary": "IT之家 1 月 1 日消息，鸿蒙智行问界汽车今天（1 日）下午宣布，2026 年问界 M9 累计交付超 80000 台，全新一代 M9 系列成交均价超 60 万元，问界 M9 Ultimate 领世加长版成交均价超 70 万元。今天早些时候，鸿蒙智行公布了 2026 年 12 月的交付情况：当月 38,930 辆，全系成交均价近 42 万元，创年内新高；全年交付 47.6 万辆，累计交付达 167 万辆。2026 年 12 月，鸿蒙智行各品牌迎来交付新进展：问界新 M7 上",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "935c16baa136",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:935c16baa136",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "鸿蒙智行：2026 年问界 M9 累计交付超 80000 台",
+       "url": "https://www.ithome.com/1/050/768.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+     "url": "https://www.techmeme.com/270101/p3",
+     "time": "01-01 14:55",
+     "ts": 1798786504,
+     "summary": "Collin Binkley / Associated Press: Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years&nbsp; &mdash;&nbsp; President Donald Trump h",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "2d2be67ca921",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2d2be67ca921",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+       "url": "https://www.techmeme.com/270101/p3"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "2027 元旦当日票房突破 1 亿，《沙丘 3》《复联 5》电影领跑",
+     "url": "https://www.ithome.com/1/050/767.htm",
+     "time": "01-01 14:52",
+     "ts": 1798786379,
+     "summary": "IT之家 1 月 1 日消息，@灯塔专业版 今天发布微博，截至 1 月 1 日 13 时 46 分，2027 年元旦当日（1 月 1 日）票房破亿。《沙丘 3》《复仇者联盟 5》《无名之辈：意义非凡》分列元旦节票房榜前三位。@灯塔专业版 在后续微博中指出，2027 年元旦档新片总票房（含点映及预售）突破 3 亿，影片《无名之辈：意义非凡》领跑元旦档新片票房榜。IT之家附上相关截图如下：IT之家小伙伴记得用最会买购买电影票，享受折扣价的同时还可以获得返利，预计每张票可以节省 5",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "a7e2ac94d996",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:a7e2ac94d996",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "2027 元旦当日票房突破 1 亿，《沙丘 3》《复联 5》电影领跑",
+       "url": "https://www.ithome.com/1/050/767.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "中国国新、中国诚通四季度调研超百家上市公司，近八成聚焦科技，净利最高增33倍",
+     "url": "https://www.huxiu.com/article/4919084.html",
+     "time": "01-01 14:48",
+     "ts": 1798786099,
+     "summary": "本文来自微信公众号： 时代周报 ，编辑：韩迅，作者：黄嘉祥2026年四季度，A股市场震荡加剧，国家队稳市动向备受市场关注。12月30日晚间，A股两大“国家队”——中国诚通、中国国新同步发声，坚定看好中国资本市场发展前景，将继续发挥长期资本、耐心资本、战略资本作用，用好用足股票回购增持专项再贷款政策工具，积极开展有关股票增持，更大力度支持科技类央企上市公司。据披露，两大平台已累计增持约1300亿元。在增持行动持续推进的同时，这两大平台四季度的上市公司调研路线也逐渐清晰。时代周报",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "053f063d3f00",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:053f063d3f00",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "中国国新、中国诚通四季度调研超百家上市公司，近八成聚焦科技，净利最高增33倍",
+       "url": "https://www.huxiu.com/article/4919084.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       9
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "特斯拉又在吹牛：会拧螺丝不等于能进厂",
+     "url": "https://www.huxiu.com/article/4919058.html",
+     "time": "01-01 14:38",
+     "ts": 1798785530,
+     "summary": "特斯拉灵巧手从演示动作走向长期作业，真正考题是寿命、成本和维护。",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "e2554dd43678",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:e2554dd43678",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "特斯拉又在吹牛：会拧螺丝不等于能进厂",
+       "url": "https://www.huxiu.com/article/4919058.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+     "url": "https://www.ithome.com/1/050/766.htm",
+     "time": "01-01 14:37",
+     "ts": 1798785425,
+     "summary": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。据极目新闻今日报道，安徽卫视跨年晚会全程使用 AI。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由爱奇艺制作，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。社交平台上，不少网友发布晚会片段：AI 主持人报幕、AI 演员表演节目，还有 AI 古人的形象亮相，甚至连观众都是 AI 生成的。",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "e26ac1a3fb23",
+     "keywords_zh": [
+      "人工智能",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:1495d3aef045",
+     "cluster_size": 3,
+     "sources": [
+      "IT之家",
+      "少数派"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+       "url": "https://www.ithome.com/1/050/766.htm"
+      },
+      {
+       "source": "IT之家",
+       "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
+       "url": "https://www.ithome.com/1/050/764.htm"
+      },
+      {
+       "source": "少数派",
+       "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+       "url": "https://sspai.com/post/121983"
+      }
+     ],
+     "trajectory": {
+      "label": "surge",
+      "points": [
+       5,
+       60,
+       28,
+       10,
+       49,
+       2,
+       52,
+       11
+      ],
+      "observations": 24,
+      "first_seen": 1785807991
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 5,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 18
+     }
+    },
+    {
+     "title": "Daraz巴基斯坦站CPC涨到1.8卢比，投放该不该继续加码？",
+     "url": "https://www.baijing.cn/question/639815",
+     "time": "01-01 14:37",
+     "ts": 1798785423,
+     "summary": "巴基斯坦Daraz站，我们做的是手机配件，团队6人，月投放预算约8万卢比，刚过起量阶段。4月起站内搜索广告CPC从0.9卢比涨到1.8卢比，CPA从420卢比升到约760卢比，转化率却从2.1%掉到1.4%。试过砍长尾词、把预算挪到首页banner和Daraz Live，CPA只降到690卢比左右，卡在不知道该继续加码抢排名还是收缩预算等大促节点。判断依据是看CPC还是看CPA？",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "7890e45f2c27",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7890e45f2c27",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "Daraz巴基斯坦站CPC涨到1.8卢比，投放该不该继续加码？",
+       "url": "https://www.baijing.cn/question/639815"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       12
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+     "url": "https://www.ithome.com/1/050/765.htm",
+     "time": "01-01 14:36",
+     "ts": 1798785414,
+     "summary": "IT之家 1 月 1 日消息，继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储和虚拟化等方面均有重大升级。当地时间 12 月 31 日，微软在最新博文中介绍了 Windows Server 2028 的多项改进，其中一大变化是默认启用更严格的安全配置。Server Core 出厂即采用经过安全加固的配置，防护措施之严",
+     "source": "IT之家",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "c2374060f27a",
+     "keywords_zh": [
+      "微软",
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c2374060f27a",
+     "cluster_size": 1,
+     "sources": [
+      "IT之家"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "IT之家",
+       "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+       "url": "https://www.ithome.com/1/050/765.htm"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "2027年的第一场“震惊瘫坐”",
+     "url": "https://www.huxiu.com/article/4919081.html",
+     "time": "01-01 14:22",
+     "ts": 1798784566,
+     "summary": "本文来自微信公众号： 采铜的书房 ，作者：采铜“兄弟，你会转笔吗？”我不会。我小时候就不会，我记得当时班里有几个女生转得很溜，但我怎么学都学不会。可是今天，机器人已经会转笔了。先是宇树公司推出了开源的机器手，并教会了这只手转笔。这只手有22个可活动的关节，宇树的方法是让它的世界模型学习人类的转笔视频，然后通过强化学习的方法，去逼近人类的动作。在10段参考动作上，每种条件做1280次仿真测试，成功率是：无额外扰动：93.4%加入训练扰动：86.3%这个成功率应该比大多数会转笔的",
+     "source": "虎嗅",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "e054a2c6b4f9",
+     "keywords_zh": [
+      "机器人",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:76eb1779b32d",
+     "cluster_size": 1,
+     "sources": [
+      "虎嗅"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "虎嗅",
+       "title": "2027年的第一场“震惊瘫坐”",
+       "url": "https://www.huxiu.com/article/4919081.html"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       9,
+       16,
+       12,
+       13,
+       14,
+       10,
+       13,
+       14
+      ],
+      "observations": 13,
+      "first_seen": 1795596240
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 3,
+      "languages": [
+       "en",
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 12
+     }
+    },
+    {
+     "title": "DSA 透明度报告新规后，独立站广告主数据要补哪些？",
+     "url": "https://www.baijing.cn/question/639814",
+     "time": "01-01 14:11",
+     "ts": 1798783898,
+     "summary": "上个月收到德国站支付通道邮件，要求按 DSA 更新卖家身份与广告投放信息，否则影响结算。我们做欧洲独立站家居，月 GMV 约 60 万欧元，团队 18 人，用 Shopify 加 Meta、Google 投放；后台已补了商家认证，但广告主透明度报告里的投放数据还没理清，法务说缺项可能被平台限流。现在卡在投放数据归集和报告模板，不知道哪些字段必须对外披露。按现行规则，独立站广告主需要补哪些数据、由谁提交？",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "4668534d7ce1",
+     "keywords_zh": [
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4668534d7ce1",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "DSA 透明度报告新规后，独立站广告主数据要补哪些？",
+       "url": "https://www.baijing.cn/question/639814"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       15
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+     "url": "https://henrygetz.github.io/PhotoBomb3D",
+     "time": "01-01 14:00",
+     "ts": 1798783227,
+     "summary": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.Try me here: https://henrygetz.github.io/PhotoBomb3D/I've always loved making origami water bombs, and so for Christmas this year at a wh",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "4a064176fa15",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:4a064176fa15",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+       "url": "https://henrygetz.github.io/PhotoBomb3D"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       16
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Columbia Promo Codes: 15% Off | January 2027",
+     "url": "https://www.wired.com/story/columbia-promo-code",
+     "time": "01-01 14:00",
+     "ts": 1798783200,
+     "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "7dc47d78287a",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7dc47d78287a",
+     "cluster_size": 4,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "Columbia Promo Codes: 15% Off | January 2027",
+       "url": "https://www.wired.com/story/columbia-promo-code"
+      },
+      {
+       "source": "WIRED",
+       "title": "Peacock Promo Codes: 40% Off January 2027",
+       "url": "https://www.wired.com/story/peacock-promo-code"
+      },
+      {
+       "source": "WIRED",
+       "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+       "url": "https://www.wired.com/story/google-workspace-promo-code"
+      },
+      {
+       "source": "WIRED",
+       "title": "Chewy Promo Codes: 50% Off January 2027",
+       "url": "https://www.wired.com/story/chewy-promo-code"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       17
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Paramount+ Coupon Codes and Deals for January 2027",
+     "url": "https://www.wired.com/story/paramount-plus-coupon-code",
+     "time": "01-01 14:00",
+     "ts": 1798783200,
+     "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "596547aaae43",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:596547aaae43",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "Paramount+ Coupon Codes and Deals for January 2027",
+       "url": "https://www.wired.com/story/paramount-plus-coupon-code"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       18
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "B&H Photo Promo Codes and Deals This January 2027",
+     "url": "https://www.wired.com/story/bh-photo-coupon",
+     "time": "01-01 14:00",
+     "ts": 1798783200,
+     "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+     "source": "WIRED",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d044e9512609",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d044e9512609",
+     "cluster_size": 1,
+     "sources": [
+      "WIRED"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "WIRED",
+       "title": "B&H Photo Promo Codes and Deals This January 2027",
+       "url": "https://www.wired.com/story/bh-photo-coupon"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       19
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "北美SaaS涨价通知后素材打开率跌了四成，本地化表达该怎么改？",
+     "url": "https://www.baijing.cn/question/639813",
+     "time": "01-01 13:51",
+     "ts": 1798782679,
+     "summary": "我们做面向北美（美国/加拿大）中小企业的项目管理SaaS，起量中，团队约18人，月投放预算3万美元。上个月把Pro版从29美元涨到39美元，同步用邮件和LinkedIn发涨价通知，结果邮件打开率从42%掉到25%，加拿大客户在退订理由里集中写“没看懂为什么涨”。已试过把涨价信改成更直接的价值对比、加客户案例，也把加拿大版换成加元标价，但打开率和续费率都没回来。卡在不确定北美不同州和加拿大的价格敏感度与表达习惯差异，到底该按区域拆素材还是统一话术？",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "3b2e44342592",
+     "keywords_zh": [
+      "涨价"
+     ],
+     "event_type": "涨价",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3b2e44342592",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "北美SaaS涨价通知后素材打开率跌了四成，本地化表达该怎么改？",
+       "url": "https://www.baijing.cn/question/639813"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       20
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong)",
+     "url": "https://www.techmeme.com/270101/p2",
+     "time": "01-01 13:50",
+     "ts": 1798782602,
+     "summary": "Ziqian Zhong / LessWrong: Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none&nbsp; &mdash;&nbsp; In a fictional setup, we asked Op",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "fd4030b70ccf",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fd4030b70ccf",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong)",
+       "url": "https://www.techmeme.com/270101/p2"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       21
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)",
+     "url": "https://www.techmeme.com/270101/p1",
+     "time": "01-01 13:35",
+     "ts": 1798781705,
+     "summary": "Ryan Autullo / Bloomberg Law: Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January&nbsp; &mdash;&nbsp; Meta Platforms Inc. has agreed ",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "ef7404483568",
+     "keywords_zh": [
+      "Meta"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:ef7404483568",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)",
+       "url": "https://www.techmeme.com/270101/p1"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       22
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "12 Big Calls for 2027: The Great Repricing  -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+     "url": "https://www.tmtpost.com/8259994.html",
+     "time": "01-01 13:24",
+     "ts": 1798781053,
+     "summary": "The world begins to reprice everything. Humanity is entering an era in which intelligence is getting cheaper while capital is getting more expensive. As AI takes on a larger share of the work of creating wealth, who gets to keep it? 12 call",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "166835addc60",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:166835addc60",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "12 Big Calls for 2027: The Great Repricing  -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+       "url": "https://www.tmtpost.com/8259994.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       23
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "TikTok Shop马来达人佣金结算规则调整后，账期和税务怎么处理？",
+     "url": "https://www.baijing.cn/question/639812",
+     "time": "01-01 13:23",
+     "ts": 1798781031,
+     "summary": "TikTok Shop马来站最近调整了达人佣金结算规则，原定T+7的结算周期改为按订单确认收货后T+14，且佣金需先扣预扣税（WHT）再入账。我们是一家做美妆个护的跨境店，月GMV约30万马币，合作达人超200位，新规后达人反馈佣金到账延迟、扣税比例不透明，部分头部达人已暂停接单。我们已核对过后台结算明细，但预扣税税率和达人身份认定标准仍不清楚，官方客服只给了政策链接。想直接问：跨境店给马来达人结算佣金时，预扣税按什么标准判定，达人个人与MCN机构是否有区别？",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "a2b7c3842ce6",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:a2b7c3842ce6",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "TikTok Shop马来达人佣金结算规则调整后，账期和税务怎么处理？",
+       "url": "https://www.baijing.cn/question/639812"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       24
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "澳新买量归因和回款周期对不上，该先修哪头？",
+     "url": "https://www.baijing.cn/question/639811",
+     "time": "01-01 12:59",
+     "ts": 1798779579,
+     "summary": "我们做休闲游戏，澳新刚起量，月买量预算约8万澳元，主要投Google Ads和Meta，用AppsFlyer做归因，接Stripe和本地支付渠道。最近发现商店后台注册转化比归因后台低约15%，支付成功率只有72%，新西兰用户到账普遍要3-5个工作日，回款周期拉长到45天左右。已试过调整归因窗口和优化支付路由，但两边数据还是对不上。这种情况下该先排查归因链路，还是先处理支付与结算时效？",
+     "source": "白鲸出海",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "50fd2509ce7a",
+     "keywords_zh": [
+      "谷歌"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:50fd2509ce7a",
+     "cluster_size": 1,
+     "sources": [
+      "白鲸出海"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "白鲸出海",
+       "title": "澳新买量归因和回款周期对不上，该先修哪头？",
+       "url": "https://www.baijing.cn/question/639811"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       25
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The Joy of Kintsugi",
+     "url": "https://www.autodidacts.io/the-joy-of-kintsugi",
+     "time": "01-01 12:28",
+     "ts": 1798777733,
+     "summary": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 36 # Comments: 5",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "29eead3573c9",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:29eead3573c9",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "The Joy of Kintsugi",
+       "url": "https://www.autodidacts.io/the-joy-of-kintsugi"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       26
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+     "url": "https://www.techmeme.com/261231/p27",
+     "time": "01-01 12:15",
+     "ts": 1798776902,
+     "summary": "@anthropicai: Anthropic's Rahul Patil apologizes for &ldquo;two privacy incidents&rdquo; and lists privacy measures, including audits of vendors and Anthropic's data collection practices&nbsp; &mdash;&nbsp; Hi, I am Rahul Patil and I lead e",
+     "source": "Techmeme",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "d864a3c691d0",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:d864a3c691d0",
+     "cluster_size": 1,
+     "sources": [
+      "Techmeme"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Techmeme",
+       "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+       "url": "https://www.techmeme.com/261231/p27"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       27
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
      "url": "https://www.techmeme.com/261231/p26",
@@ -12296,11 +13906,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       1
+       1,
+       28
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -12312,115 +13923,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "巴西税制变动下，5人跨境团队怎么重排申报与上新节奏？",
-     "url": "https://www.baijing.cn/question/639808",
-     "time": "01-01 11:41",
-     "ts": 1798774897,
-     "summary": "巴西税制调整后，我们5人跨境店团队（3运营、1物流、1财务）在Mercado Libre巴西站卖手机壳和数据线，月销约800单。新规要求更严格的税号与申报信息，财务每周要花20小时核对，运营被迫停掉每周两次上新，物流追踪时效从7天拖到12天。我们试过用ERP自动抓单、外包报税，但税号校验仍频繁驳回。现在人手只有这些，是该先砍SKU保申报，还是加人保上新节奏？",
-     "source": "白鲸出海",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "4f3fdcb1754a",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:4f3fdcb1754a",
-     "cluster_size": 1,
-     "sources": [
-      "白鲸出海"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "白鲸出海",
-       "title": "巴西税制变动下，5人跨境团队怎么重排申报与上新节奏？",
-       "url": "https://www.baijing.cn/question/639808"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       2
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "全球央行集体“叛变”：2026，降息梦碎的加息年",
-     "url": "https://www.huxiu.com/article/4919049.html",
-     "time": "01-01 11:40",
-     "ts": 1798774847,
-     "summary": "本文来自微信公众号： 格隆 ，作者：林春木，原文标题：《全球央行集体“叛变”：2026，降息梦碎的加息年！》2026年，全球央行货币政策以“急转弯”收官。年初，市场还在讨论“降息终点”；年底，全球央行上演加息僵局。2月底，美以空袭伊朗成为全年资产价格与政策路径的分水岭。战火点燃了油价，也点燃了通胀。此后，全球降息周期共识瓦解，再紧缩成为主流。本文复盘了11家央行2026年的货币政策，从政策利率、加降息路径与预期差等方向还原这场反转剧本。美联储掉头2026年，美联储共计加息2次",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "2738a4d7c42f",
-     "keywords_zh": [
-      "美联储"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2738a4d7c42f",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "全球央行集体“叛变”：2026，降息梦碎的加息年",
-       "url": "https://www.huxiu.com/article/4919049.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       3
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -12459,11 +13962,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       4
+       1,
+       29
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -12475,29 +13979,137 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
+      "time_windows": 2
+     }
+    },
+    {
+     "title": "6.48亿加码光通信，英集芯拟贷款4.5亿推进并购，标的公司仍亏损",
+     "url": "https://www.tmtpost.com/8259921.html",
+     "time": "01-01 10:55",
+     "ts": 1798772125,
+     "summary": "经营现金流已承压。",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "3fe0aca2b268",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3fe0aca2b268",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "6.48亿加码光通信，英集芯拟贷款4.5亿推进并购，标的公司仍亏损",
+       "url": "https://www.tmtpost.com/8259921.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       30
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
       "time_windows": 1
      }
     },
     {
-     "title": "新年第一天，允许我们问12个关于AI的无用问题",
-     "url": "https://www.huxiu.com/article/4919048.html",
-     "time": "01-01 11:37",
-     "ts": 1798774650,
-     "summary": "本文来自微信公众号： 动察Beating ，作者：动察Beating今天，恐怕很少有哪项技术像人工智能这样，吸引了如此多的人来做量化研究。我们知道一款模型在数学竞赛中能够击败百分之多少的人类选手，知道训练它所消耗的电力足够供养多少户美国家庭，甚至有人试图计算，一台计算机究竟需要具备多大的算力，才能够容纳一个人的心智。每年，斯坦福大学还要出版一本厚达数百页的《人工智能指数报告》，试图用统计学的方法，描述这项技术在人类社会中所取得的种种进展。读这些报告的时候，我偶尔会生出一些古怪",
-     "source": "虎嗅",
+     "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+     "url": "https://www.tmtpost.com/8259885.html",
+     "time": "01-01 10:34",
+     "ts": 1798770846,
+     "summary": "22万卡狂飙11天，更大的还在路上。",
+     "source": "钛媒体",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "9323ee4e3a0b",
+     "id": "dcfa4f7dc259",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:dcfa4f7dc259",
+     "cluster_size": 1,
+     "sources": [
+      "钛媒体"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "钛媒体",
+       "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+       "url": "https://www.tmtpost.com/8259885.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       31
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+     "url": "https://www.tmtpost.com/8259641.html",
+     "time": "01-01 10:06",
+     "ts": 1798769160,
+     "summary": "过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。",
+     "source": "钛媒体",
+     "agenda_layer": "media",
+     "language": "zh",
+     "id": "01fcc0a8f12f",
      "keywords_zh": [
       "人工智能"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:9323ee4e3a0b",
+     "topic_id": "story:01fcc0a8f12f",
      "cluster_size": 1,
      "sources": [
-      "虎嗅"
+      "钛媒体"
      ],
      "languages": [
       "zh"
@@ -12507,18 +14119,18 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "虎嗅",
-       "title": "新年第一天，允许我们问12个关于AI的无用问题",
-       "url": "https://www.huxiu.com/article/4919048.html"
+       "source": "钛媒体",
+       "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+       "url": "https://www.tmtpost.com/8259641.html"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       5
+       32
       ],
       "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
@@ -12533,25 +14145,25 @@ window.DATA = {
      }
     },
     {
-     "title": "蚂蚁又孵化出一个超级独角兽",
-     "url": "https://www.huxiu.com/article/4919047.html",
-     "time": "01-01 11:36",
-     "ts": 1798774590,
-     "summary": "本文来自微信公众号： 东四十条资本 ，作者：张雪一个被认为正在降温的赛道，一条面临极大分歧的技术路线，却诞生了一笔超级融资，这件事值得琢磨。在具身“人人喊冷”的下半年，一笔热闹的融资给行业提了提气。12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，超过20家产业和财务投资机构参与其中，蚂蚁集团持续参投，这一天恰好是蚂蚁灵波成立两周年。本月初，在《智元又融资了》的文章里，我们曾判断，“K型分化才是具身赛道更准确的描述”。但60亿这个数字，还是多少有些出乎意料。今年8月，市场传",
-     "source": "虎嗅",
+     "title": "有研硅，为何要27亿买一家亏损公司？",
+     "url": "https://www.tmtpost.com/8259844.html",
+     "time": "01-01 09:49",
+     "ts": 1798768187,
+     "summary": "一家本来能够稳定赚钱的半导体上市公司，为什么愿意接手这么大一块亏损资产？",
+     "source": "钛媒体",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "4c9eb7f4ee38",
+     "id": "21a4a6e62323",
      "keywords_zh": [
       "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:4c9eb7f4ee38",
+     "topic_id": "story:21a4a6e62323",
      "cluster_size": 1,
      "sources": [
-      "虎嗅"
+      "钛媒体"
      ],
      "languages": [
       "zh"
@@ -12561,18 +14173,18 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "虎嗅",
-       "title": "蚂蚁又孵化出一个超级独角兽",
-       "url": "https://www.huxiu.com/article/4919047.html"
+       "source": "钛媒体",
+       "title": "有研硅，为何要27亿买一家亏损公司？",
+       "url": "https://www.tmtpost.com/8259844.html"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       6
+       33
       ],
       "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
@@ -12587,79 +14199,25 @@ window.DATA = {
      }
     },
     {
-     "title": "比亚迪电子执行董事江向荣被刑事拘留",
-     "url": "https://www.ithome.com/1/050/724.htm",
-     "time": "01-01 11:32",
-     "ts": 1798774322,
-     "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告，公司执行董事江向荣已被公安机关刑事拘留，有关部门正在进行调查。比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行董事及相关董事委员会成员的所有行政及执行职务与权力，即时生效，直至另行通知。比亚迪电子表示，根据目前掌握的资料，该事项不涉及公司或其任何附属公司，亦与集团运营、业务活动或财务事务无关。IT之家附公告全文如下：",
-     "source": "IT之家",
+     "title": "2026年过后，视频生成进入“可用镜头”定价时代？",
+     "url": "https://www.tmtpost.com/8259747.html",
+     "time": "01-01 09:41",
+     "ts": 1798767662,
+     "summary": "仍是每秒几毛钱的幻觉",
+     "source": "钛媒体",
      "agenda_layer": "media",
      "language": "zh",
-     "id": "0c467e54ec9a",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0c467e54ec9a",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "比亚迪电子执行董事江向荣被刑事拘留",
-       "url": "https://www.ithome.com/1/050/724.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       7
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "春风如日到人间",
-     "url": "https://www.huxiu.com/article/4919032.html",
-     "time": "01-01 11:31",
-     "ts": 1798774302,
-     "summary": "谁肯为天下让几分利",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "22085d14d926",
+     "id": "492671f1632f",
      "keywords_zh": [
       "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:22085d14d926",
+     "topic_id": "story:492671f1632f",
      "cluster_size": 1,
      "sources": [
-      "虎嗅"
+      "钛媒体"
      ],
      "languages": [
       "zh"
@@ -12669,558 +14227,18 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "虎嗅",
-       "title": "春风如日到人间",
-       "url": "https://www.huxiu.com/article/4919032.html"
+       "source": "钛媒体",
+       "title": "2026年过后，视频生成进入“可用镜头”定价时代？",
+       "url": "https://www.tmtpost.com/8259747.html"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       8
+       34
       ],
       "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地",
-     "url": "https://www.ithome.com/1/050/722.htm",
-     "time": "01-01 11:30",
-     "ts": 1798774219,
-     "summary": "IT之家 1 月 1 日消息，盖世小鸡 (GameSir) 官方昨日公布了将在 CES 2027 首次正式展出的模块化手柄控制器概念项目 Project Tarantula 2。这一产品预计要到 2028 年方能正式落地。Project Tarantula 2 整体采用白-黑-银 3 色基调。其左侧的 D-Pad 与摇杆支持对调位置，实现对称或非对称布局；右侧的 ABXY 采用光学微动搭配彩色矩阵屏显键帽，支持用户自定义图标，同时右摇杆模块也可转换为 2 个额外按键。IT之家",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "54002f40a975",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:54002f40a975",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地",
-       "url": "https://www.ithome.com/1/050/722.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "AI 正在让政府变得越来越穷",
-     "url": "https://www.huxiu.com/article/4919045.html",
-     "time": "01-01 11:30",
-     "ts": 1798774205,
-     "summary": "本文来自微信公众号： 针尖 ，作者：年纪轻轻干这个要说2026年下半年最出名的互联网暴论，莫过于“大睡理论”了。“大睡理论”是从游客科学创始人冯骥热文中提炼出的核心论点，因为AI技术迭代太快，人们被技术裹挟已经没有必要，不如把身体养好以应对未来，别透支睡眠，即所谓“AI负责卷，人负责睡”。除了现实的考量外，“大睡理论”还带有一种左派的浪漫预期：AI飞速迭代，生产力持续爆炸，未来人类不必再拼命内卷。大家可以把思考、工作交给模型，静静等待一个时代到来——社会足够富裕，国家发放全民",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "b42406932e1d",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b42406932e1d",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "AI 正在让政府变得越来越穷",
-       "url": "https://www.huxiu.com/article/4919045.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       10
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "长安启源 2026 年全球销量超 50 万辆，Q05 突破 25 万辆",
-     "url": "https://www.ithome.com/1/050/720.htm",
-     "time": "01-01 11:24",
-     "ts": 1798773867,
-     "summary": "IT之家 1 月 1 日消息，长安启源今日官宣，2026 年全球销量突破 50 万辆，达到 509,829 辆，AQ 系列同比增长 141%。长安启源 Q05 销量突破 25 万辆，Q06 上市后连续销量破万。IT之家从官方公告获悉，2026 年，长安启源 Q05 进入泰国、乌兹别克斯坦、印度尼西亚、哥伦比亚等市场。2027 年，长安启源将推动 A06、Q07 等更多车型出海，进一步拓展西班牙、意大利、英国等市场。相关阅读：《2026 年全年及 12 月汽车销量 / 交付汇总",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "f1aca5328b28",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:f1aca5328b28",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "长安启源 2026 年全球销量超 50 万辆，Q05 突破 25 万辆",
-       "url": "https://www.ithome.com/1/050/720.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       11
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起",
-     "url": "https://www.huxiu.com/article/4919042.html",
-     "time": "01-01 11:14",
-     "ts": 1798773286,
-     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《为什么独立 AI 浏览器几乎全军覆没？从 Arc 12 月关停、ChatGPT Atlas 下架与 Comet 的安全泥潭说起》2026年12月22日，曾经被硅谷设计师和极客追捧的浏览器Arc在macOS和Windows上停止运行。老用户打开软件，屏幕上只剩一封感谢信和下载新产品Dia的按钮，所有账号全部注销。几个月前，OpenAI也停掉了独立浏览器ChatGPT Atlas，生命周期不到十个月。它给老用户写的停服指南",
-     "source": "虎嗅",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "71c3785816d7",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:71c3785816d7",
-     "cluster_size": 1,
-     "sources": [
-      "虎嗅"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "虎嗅",
-       "title": "为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起",
-       "url": "https://www.huxiu.com/article/4919042.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       12
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "北美仓旺季备货，广告成本暴涨下该不该提前锁仓？",
-     "url": "https://www.baijing.cn/question/639807",
-     "time": "01-01 11:12",
-     "ts": 1798773142,
-     "summary": "我们做北美（美国/加拿大）宠物用品独立站，旺季前一个月在Meta和Google投广告，CPA从平时的18美元涨到32美元，广告花费日均4000美元，但转化没跟上。现在纠结要不要提前把库存压到美国海外仓，锁仓费加尾程配送成本会让单均成本再涨约2.5美元。之前试过按去年销量备货，结果加拿大仓周转慢了近40天。卡在备货节奏和广告放量怎么配合上，是提前锁仓保时效，还是先控广告等库存到位？",
-     "source": "白鲸出海",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "a1f0a311a490",
-     "keywords_zh": [
-      "谷歌"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:a1f0a311a490",
-     "cluster_size": 1,
-     "sources": [
-      "白鲸出海"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "白鲸出海",
-       "title": "北美仓旺季备货，广告成本暴涨下该不该提前锁仓？",
-       "url": "https://www.baijing.cn/question/639807"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       13
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
-     "url": "https://www.ithome.com/1/050/719.htm",
-     "time": "01-01 11:09",
-     "ts": 1798772972,
-     "summary": "IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。这批手稿分为四组：39 篇数论、6 篇广义相对论、5 篇流体力学和 5 篇牛顿多体引力。其中最受关注的，是一篇题为《真空中弱宇宙监督猜想与强宇宙监督猜想的失效》的理论物理论文。这是 6 篇《真空引力坍缩》系列论文（爱因斯坦的引力场方程）中的第一篇，矛头指向诺贝尔物理",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "15986b633f06",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:15986b633f06",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
-       "url": "https://www.ithome.com/1/050/719.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       14
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%",
-     "url": "https://www.ithome.com/1/050/718.htm",
-     "time": "01-01 11:05",
-     "ts": 1798772709,
-     "summary": "IT之家 1 月 1 日消息，东风本田今日官宣，2026 年全系终端累计销量 220,378 辆；2026 年 12 月全系累计销量 19,851 辆，环比增长 49.8%。IT之家注意到，东风本田官方 2026 年 12 月 18 日发文披露，原岚图汽车董事长卢放出任东风本田董事长。据未来汽车 Daily 消息，东风本田在卢放的牵头下，内部正在筹划关于产品、流程以及决策权的多项变革。报道称，东风本田针对 2027-2029 年的新能源转型，规划了三款全新车型，分别为 MPV",
-     "source": "IT之家",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "5298743d3a4d",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:5298743d3a4d",
-     "cluster_size": 1,
-     "sources": [
-      "IT之家"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "IT之家",
-       "title": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%",
-       "url": "https://www.ithome.com/1/050/718.htm"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       15
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Temu美国半托管备货，退货率这么高该怎么调整选品？",
-     "url": "https://www.baijing.cn/question/639806",
-     "time": "01-01 10:48",
-     "ts": 1798771688,
-     "summary": "Temu美国半托管上线三个月，团队6人，主做家居收纳，月备货预算约12万美元。现在问题卡在退货：一款折叠收纳箱退货率接近18%，退回的货大多包装破损，只能低价清掉，单月损失约1.4万美元。试过提前把备货量压到预估销量的1.3倍，也把易碎款换成塑料材质，但退货率只降到15%。北美半托管模式下，选品该优先看退货率还是动销速度？备货安全线按什么口径算才合理？",
-     "source": "白鲸出海",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "2090252b715a",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2090252b715a",
-     "cluster_size": 1,
-     "sources": [
-      "白鲸出海"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "白鲸出海",
-       "title": "Temu美国半托管备货，退货率这么高该怎么调整选品？",
-       "url": "https://www.baijing.cn/question/639806"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       16
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "尼日利亚本地网红短视频带货，回款和履约时效怎么算才不亏？",
-     "url": "https://www.baijing.cn/question/639805",
-     "time": "01-01 10:20",
-     "ts": 1798770054,
-     "summary": "在尼日利亚做美妆个护，团队12人，月投放预算约1.5万美元，主要跑TikTok本地网红短视频。起量后发现两个卡点：一是本地网红结算多用奈拉银行转账，从确认到账平均要5-7个工作日，部分达人要求先付50%定金；二是短视频带来的COD订单，拉各斯以外配送签收周期普遍10-14天，拒收率约18%，回款要等签收后T+7。已经试过和两家本地履约商谈预付账期、把部分达人改成按成交结算，但达人接受度低。现在纠结的是，这种回款周期下，投放预算和达人佣金结构该怎么设才不至于现金流被拖死？",
-     "source": "白鲸出海",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "cbef05b8dfec",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:cbef05b8dfec",
-     "cluster_size": 1,
-     "sources": [
-      "白鲸出海"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "白鲸出海",
-       "title": "尼日利亚本地网红短视频带货，回款和履约时效怎么算才不亏？",
-       "url": "https://www.baijing.cn/question/639805"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       17
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "北美短剧投流回款周期拉长到45天，是继续压预算还是换支付通道？",
-     "url": "https://www.baijing.cn/question/639804",
-     "time": "01-01 09:51",
-     "ts": 1798768292,
-     "summary": "我们做北美（美国/加拿大）竖屏短剧，团队18人，月投流预算约15万美元，主要跑TikTok和Meta，上线两个月DAU涨到6万。但卡在支付与履约：订阅扣款失败率约9%，App Store和Google Play结算到账周期约45天，加上北美本地支付渠道的退款争议处理慢，现金流被压得很紧。已经试过接入Stripe和本地钱包，也调整了订阅档位和催款邮件，失败率只降到7%左右。现在不确定该继续压投流预算保现金流，还是换支付通道并重谈结算周期，判断标准该怎么定？",
-     "source": "白鲸出海",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "fdad9d4258a5",
-     "keywords_zh": [
-      "谷歌"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fdad9d4258a5",
-     "cluster_size": 1,
-     "sources": [
-      "白鲸出海"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "白鲸出海",
-       "title": "北美短剧投流回款周期拉长到45天，是继续压预算还是换支付通道？",
-       "url": "https://www.baijing.cn/question/639804"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       18
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
@@ -13270,12 +14288,67 @@ window.DATA = {
       }
      ],
      "trajectory": {
+      "label": "decay",
+      "points": [
+       19,
+       35
+      ],
+      "observations": 2,
+      "first_seen": 1798775795
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 2
+     }
+    },
+    {
+     "title": "The Rest Is Noise",
+     "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+     "time": "01-01 09:23",
+     "ts": 1798766620,
+     "summary": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 21 # Comments: 3",
+     "source": "Hacker News",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "c86d19c514ed",
+     "keywords_zh": [
+      "科技 / 互联网"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c86d19c514ed",
+     "cluster_size": 1,
+     "sources": [
+      "Hacker News"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Hacker News",
+       "title": "The Rest Is Noise",
+       "url": "https://blog.coredump.cx/p/the-rest-is-noise"
+      }
+     ],
+     "trajectory": {
       "label": "new",
       "points": [
-       19
+       36
       ],
       "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
@@ -13290,52 +14363,52 @@ window.DATA = {
      }
     },
     {
-     "title": "2026 年全年及 12 月汽车销量 / 交付汇总：长安启源突破 50 万辆，上汽乘用车超 123.9 万辆（实时更新）",
-     "url": "https://www.ithome.com/1/050/695.htm",
-     "time": "01-01 09:32",
-     "ts": 1798767126,
-     "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。上汽乘用车：2026 年全年销量超 123.9 万辆，累计同比增长近 40%。2026 年 MG 品牌全球累计销量突破 111 万辆。零跑汽车：超额达成年度百万目标，全球交付 1,003,337 辆，同比增长超 68%；海外出口超 24 万辆。广汽丰田：2026 年销量 660,106 辆，铂智品牌全年交付 118,236 辆，占比达 17.9",
-     "source": "IT之家",
+     "title": "Keeping SSH keys off my laptop",
+     "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop",
+     "time": "01-01 09:13",
+     "ts": 1798765983,
+     "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 62 # Comments: 16",
+     "source": "Hacker News",
      "agenda_layer": "media",
-     "language": "zh",
-     "id": "62dff5ec48a6",
+     "language": "en",
+     "id": "fbe232b397f5",
      "keywords_zh": [
       "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:62dff5ec48a6",
+     "topic_id": "story:fbe232b397f5",
      "cluster_size": 1,
      "sources": [
-      "IT之家"
+      "Hacker News"
      ],
      "languages": [
-      "zh"
+      "en"
      ],
      "agenda_layers": [
       "media"
      ],
      "cluster_urls": [
       {
-       "source": "IT之家",
-       "title": "2026 年全年及 12 月汽车销量 / 交付汇总：长安启源突破 50 万辆，上汽乘用车超 123.9 万辆（实时更新）",
-       "url": "https://www.ithome.com/1/050/695.htm"
+       "source": "Hacker News",
+       "title": "Keeping SSH keys off my laptop",
+       "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       20
+       37
       ],
       "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
-       "zh"
+       "en"
       ],
       "agenda_layers": [
        "media"
@@ -13344,52 +14417,52 @@ window.DATA = {
      }
     },
     {
-     "title": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？",
-     "url": "https://www.baijing.cn/question/639803",
-     "time": "01-01 09:27",
-     "ts": 1798766832,
-     "summary": "做巴西站家居收纳类目，团队12人，起量阶段月投放预算约8万美元，主投Meta和Google。最近巴西关税和清关规则调整后，Shopee巴西站后台订单履约时长从平均9天拉到16天，签收率掉到72%，投放CPA从18雷亚尔涨到25雷亚尔，退货率也升了6个点。已经试过压缩低效素材、把预算往高客单价SKU倾斜、调整清关资料预审，但转化还是起不来。现在卡在要不要继续加预算冲量，判断标准该看哪些指标？",
-     "source": "白鲸出海",
+     "title": "The $25B Eigenvector (2006) [pdf]",
+     "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+     "time": "01-01 08:33",
+     "ts": 1798763629,
+     "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 85 # Comments: 31",
+     "source": "Hacker News",
      "agenda_layer": "media",
-     "language": "zh",
-     "id": "9a86daa8fb70",
+     "language": "en",
+     "id": "c6d1796b9e5e",
      "keywords_zh": [
-      "谷歌"
+      "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:9a86daa8fb70",
+     "topic_id": "story:c6d1796b9e5e",
      "cluster_size": 1,
      "sources": [
-      "白鲸出海"
+      "Hacker News"
      ],
      "languages": [
-      "zh"
+      "en"
      ],
      "agenda_layers": [
       "media"
      ],
      "cluster_urls": [
       {
-       "source": "白鲸出海",
-       "title": "巴西关税清关变化后，投放CPA涨了四成还该继续加预算吗？",
-       "url": "https://www.baijing.cn/question/639803"
+       "source": "Hacker News",
+       "title": "The $25B Eigenvector (2006) [pdf]",
+       "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       21
+       38
       ],
       "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
       "source_count": 1,
       "languages": [
-       "zh"
+       "en"
       ],
       "agenda_layers": [
        "media"
@@ -13432,11 +14505,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       22
+       22,
+       39
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -13448,116 +14522,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
-     "url": "https://www.techmeme.com/261231/p24",
-     "time": "01-01 07:50",
-     "ts": 1798761001,
-     "summary": "Bloomberg: How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit&nbsp; &mdash;&nbsp; Simon Tokumine, a senior product executive at Google, u",
-     "source": "Techmeme",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "0084adfe8e87",
-     "keywords_zh": [
-      "谷歌",
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0084adfe8e87",
-     "cluster_size": 1,
-     "sources": [
-      "Techmeme"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Techmeme",
-       "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
-       "url": "https://www.techmeme.com/261231/p24"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       23
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
-     "url": "https://www.techmeme.com/261231/p23",
-     "time": "01-01 07:00",
-     "ts": 1798758045,
-     "summary": "John Koetsier / Forbes: Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation&nbsp; &mdash;&nbsp; Tesla finally showed the world Optim",
-     "source": "Techmeme",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "2cfb08014d71",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:2cfb08014d71",
-     "cluster_size": 1,
-     "sources": [
-      "Techmeme"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Techmeme",
-       "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
-       "url": "https://www.techmeme.com/261231/p23"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       24
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -13596,12 +14561,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        75,
-       25
+       25,
+       40
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -13613,29 +14579,29 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
-     "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
-     "url": "https://www.techmeme.com/261231/p22",
-     "time": "01-01 05:40",
-     "ts": 1798753201,
-     "summary": "Artificial Analysis: Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon&nbsp; &mdash;&nbsp; Grok 5 moves up 25 points on the Intellig",
-     "source": "Techmeme",
+     "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+     "url": "https://news.ycombinator.com/item",
+     "time": "01-01 06:33",
+     "ts": 1798756382,
+     "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing t",
+     "source": "Hacker News",
      "agenda_layer": "media",
      "language": "en",
-     "id": "9f0b9866c851",
+     "id": "44a51014e46c",
      "keywords_zh": [
       "科技 / 互联网"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:9f0b9866c851",
+     "topic_id": "story:44a51014e46c",
      "cluster_size": 1,
      "sources": [
-      "Techmeme"
+      "Hacker News"
      ],
      "languages": [
       "en"
@@ -13645,72 +14611,18 @@ window.DATA = {
      ],
      "cluster_urls": [
       {
-       "source": "Techmeme",
-       "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
-       "url": "https://www.techmeme.com/261231/p22"
+       "source": "Hacker News",
+       "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+       "url": "https://news.ycombinator.com/item"
       }
      ],
      "trajectory": {
       "label": "new",
       "points": [
-       26
+       41
       ],
       "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
-     "url": "https://www.techmeme.com/261231/p21",
-     "time": "01-01 05:20",
-     "ts": 1798752001,
-     "summary": "Zac Hall / 9to5Mac: Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta&nbsp; &mdash;&nbsp; SpaceX has launched the Grok 5 beta for U",
-     "source": "Techmeme",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "fd158f5afe21",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fd158f5afe21",
-     "cluster_size": 1,
-     "sources": [
-      "Techmeme"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Techmeme",
-       "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
-       "url": "https://www.techmeme.com/261231/p21"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       27
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
@@ -13759,11 +14671,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       28
+       8,
+       42
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -13775,7 +14688,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -13813,11 +14726,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       29
+       29,
+       43
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -13829,7 +14743,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -13867,11 +14781,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       30
+       30,
+       44
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -13883,7 +14798,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -13923,11 +14838,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       31
+       31,
+       45
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -13939,7 +14855,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -13977,11 +14893,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       32
+       32,
+       46
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -13993,7 +14910,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -14031,11 +14948,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       33
+       13,
+       47
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -14047,7 +14965,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -14085,11 +15003,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       34
+       34,
+       48
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -14101,7 +15020,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -14139,11 +15058,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       35
+       35,
+       49
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -14155,7 +15075,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -14193,11 +15113,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       36
+       16,
+       50
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -14209,7 +15130,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -14247,11 +15168,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       37
+       37,
+       51
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -14263,7 +15185,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -14304,9 +15226,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        4,
-       38
+       18,
+       52
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -14318,7 +15241,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -14359,9 +15282,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        4,
-       39
+       8,
+       53
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -14373,7 +15297,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -14414,9 +15338,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        5,
-       40
+       19,
+       54
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -14428,7 +15353,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -14469,345 +15394,11 @@ window.DATA = {
       "label": "decay",
       "points": [
        26,
-       41
+       41,
+       55
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "6 App Settings I Changed for a Better New Year",
-     "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year",
-     "time": "12-31 20:00",
-     "ts": 1798718400,
-     "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "bd8722be3367",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:bd8722be3367",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "6 App Settings I Changed for a Better New Year",
-       "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       27,
-       42
-      ],
-      "observations": 2,
-      "first_seen": 1798730603
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-     "url": "https://www.wired.com/review/razer-basilisk-v4-pro",
-     "time": "12-31 19:30",
-     "ts": 1798716600,
-     "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "87d44079f3c1",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:87d44079f3c1",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-       "url": "https://www.wired.com/review/razer-basilisk-v4-pro"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       1,
-       29,
-       43
-      ],
-      "observations": 3,
-      "first_seen": 1798717223
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-     "url": "https://www.wired.com/story/best-air-purifiers",
-     "time": "12-31 19:30",
-     "ts": 1798716600,
-     "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "41d5f9d871ed",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:41d5f9d871ed",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-       "url": "https://www.wired.com/story/best-air-purifiers"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       2,
-       30,
-       44
-      ],
-      "observations": 3,
-      "first_seen": 1798717223
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-     "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5",
-     "time": "12-31 19:15",
-     "ts": 1798715700,
-     "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "b5bbcf6235df",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:b5bbcf6235df",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-       "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       9,
-       32,
-       45
-      ],
-      "observations": 3,
-      "first_seen": 1798717223
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-     "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz",
-     "time": "12-31 19:00",
-     "ts": 1798714800,
-     "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "6872eb75f7a3",
-     "keywords_zh": [
-      "科技 / 互联网"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:6872eb75f7a3",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-       "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       15,
-       33,
-       46
-      ],
-      "observations": 3,
-      "first_seen": 1798717223
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-     "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes",
-     "time": "12-31 18:30",
-     "ts": 1798713000,
-     "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-     "source": "WIRED",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "3f8e984b78c9",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:3f8e984b78c9",
-     "cluster_size": 1,
-     "sources": [
-      "WIRED"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "WIRED",
-       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-       "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       24,
-       38,
-       47
-      ],
-      "observations": 3,
-      "first_seen": 1798717223
      },
      "resonance": {
       "confirmed": false,
@@ -14860,9 +15451,10 @@ window.DATA = {
       "points": [
        2,
        11,
-       48
+       22,
+       56
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -14874,7 +15466,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -14916,9 +15508,10 @@ window.DATA = {
       "points": [
        6,
        15,
-       49
+       24,
+       57
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -14930,7 +15523,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -14968,15 +15561,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        33,
        22,
        47,
        52,
-       50
+       50,
+       58
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -14988,7 +15582,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -15031,9 +15625,10 @@ window.DATA = {
        2,
        10,
        18,
-       51
+       26,
+       59
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1798699097
      },
      "resonance": {
@@ -15045,69 +15640,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
-     "url": "https://sspai.com/post/121983",
-     "time": "12-31 08:41",
-     "ts": 1798677716,
-     "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。查看全文",
-     "source": "少数派",
-     "agenda_layer": "media",
-     "language": "zh",
-     "id": "88706fb9fd4d",
-     "keywords_zh": [
-      "人工智能",
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "topic:1495d3aef045",
-     "cluster_size": 1,
-     "sources": [
-      "少数派"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "少数派",
-       "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
-       "url": "https://sspai.com/post/121983"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       40,
-       5,
-       60,
-       28,
-       10,
-       49,
-       2,
-       52
-      ],
-      "observations": 24,
-      "first_seen": 1785807991
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 5,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 18
+      "time_windows": 4
      }
     },
     {
@@ -15151,9 +15684,10 @@ window.DATA = {
        1,
        3,
        9,
-       53
+       13,
+       60
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -15165,7 +15699,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -15209,9 +15743,10 @@ window.DATA = {
        3,
        5,
        11,
-       54
+       14,
+       61
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -15223,7 +15758,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -15261,15 +15796,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        48,
        48,
        58,
        59,
-       55
+       55,
+       62
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -15281,7 +15817,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -15321,12 +15857,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        61,
-       56
+       56,
+       63
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -15338,7 +15875,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -15376,15 +15913,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        51,
        51,
        60,
        62,
-       57
+       57,
+       64
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -15396,7 +15934,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -15434,16 +15972,17 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        27,
        56,
        56,
        65,
        67,
-       58
+       58,
+       65
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -15455,7 +15994,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -15501,9 +16040,10 @@ window.DATA = {
        35,
        37,
        38,
-       59
+       37,
+       66
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -15515,7 +16055,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -15561,9 +16101,10 @@ window.DATA = {
        36,
        38,
        39,
-       60
+       38,
+       67
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -15575,7 +16116,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -15613,18 +16154,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       23,
        41,
        55,
        67,
        67,
        69,
        70,
-       61
+       61,
+       68
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1798612910
      },
      "resonance": {
@@ -15636,7 +16177,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -15676,16 +16217,16 @@ window.DATA = {
      "trajectory": {
       "label": "decay",
       "points": [
-       2,
        5,
        10,
        18,
        18,
        19,
        21,
-       62
+       22,
+       69
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -15697,7 +16238,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -15735,12 +16276,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
        73,
-       63
+       63,
+       70
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -15752,7 +16294,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -15790,18 +16332,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "decay",
       "points": [
-       75,
        68,
        73,
        75,
        75,
        76,
        74,
-       64
+       64,
+       71
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -15813,7 +16355,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     }
    ]
@@ -15824,6 +16366,60 @@ window.DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "New report points to a 10% Galaxy S27 price hike across the lineup",
+     "url": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
+     "time": "01-01 12:01",
+     "ts": 1798776062,
+     "summary": "We have heard this one before, more than once. Back in October, a rumor claimed the Galaxy S27 series would cost at least $95 more than its predecessors in South Korea, and earlier this month another tip suggested only the Pro and Ultra wou",
+     "source": "GSMArena",
+     "agenda_layer": "media",
+     "language": "en",
+     "id": "fa6dced25392",
+     "keywords_zh": [
+      "涨价"
+     ],
+     "event_type": "涨价",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:fa6dced25392",
+     "cluster_size": 1,
+     "sources": [
+      "GSMArena"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "media"
+     ],
+     "cluster_urls": [
+      {
+       "source": "GSMArena",
+       "title": "New report points to a 10% Galaxy S27 price hike across the lineup",
+       "url": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       1
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "media"
+      ],
+      "time_windows": 1
+     }
+    },
     {
      "title": "FCC grants second approval for an orbital AI data center",
      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
@@ -15860,11 +16456,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       1
+       1,
+       2
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -15876,7 +16473,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -15914,11 +16511,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       2
+       2,
+       3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -15930,7 +16528,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -15969,11 +16567,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       3
+       3,
+       4
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -15985,7 +16584,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16023,11 +16622,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       4
+       4,
+       5
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16039,7 +16639,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16079,11 +16679,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       5
+       5,
+       6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16095,7 +16696,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16133,11 +16734,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       6
+       6,
+       7
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16149,7 +16751,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16187,11 +16789,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       7
+       7,
+       8
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16203,7 +16806,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16241,11 +16844,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       8
+       8,
+       9
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16257,7 +16861,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16303,16 +16907,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "surge",
+      "label": "steady",
       "points": [
-       14,
        21,
        29,
        3,
        5,
        13,
        20,
-       9
+       9,
+       10
       ],
       "observations": 24,
       "first_seen": 1795670360
@@ -16327,7 +16931,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 18
+      "time_windows": 19
      }
     },
     {
@@ -16365,11 +16969,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       10
+       10,
+       11
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16381,7 +16986,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16425,11 +17030,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       11
+       11,
+       12
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16441,7 +17047,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16479,11 +17085,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       12
+       12,
+       13
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16495,7 +17102,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16533,11 +17140,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       13
+       13,
+       14
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16549,7 +17157,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16587,11 +17195,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       14
+       14,
+       15
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16603,7 +17212,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16641,11 +17250,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       15
+       15,
+       16
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16657,7 +17267,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16695,11 +17305,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       16
+       16,
+       17
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16711,7 +17322,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16749,11 +17360,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
-       17
+       17,
+       18
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -16765,7 +17377,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -16803,12 +17415,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
-       18
+       18,
+       19
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -16820,7 +17433,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -16858,12 +17471,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        5,
-       19
+       19,
+       20
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -16875,7 +17489,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -16913,67 +17527,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
-       20
-      ],
-      "observations": 2,
-      "first_seen": 1798730603
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "media"
-      ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Best-sounding phones and tablets we tested in 2026",
-     "url": "https://www.gsmarena.com/best_sounding_smartphones_and_tablets_tested_2026-review-3018.php",
-     "time": "12-31 20:26",
-     "ts": 1798719993,
-     "summary": "",
-     "source": "GSMArena",
-     "agenda_layer": "media",
-     "language": "en",
-     "id": "a5f6cbbb86ea",
-     "keywords_zh": [
-      "消费电子 / 数码"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:a5f6cbbb86ea",
-     "cluster_size": 1,
-     "sources": [
-      "GSMArena"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "media"
-     ],
-     "cluster_urls": [
-      {
-       "source": "GSMArena",
-       "title": "Best-sounding phones and tablets we tested in 2026",
-       "url": "https://www.gsmarena.com/best_sounding_smartphones_and_tablets_tested_2026-review-3018.php"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       7,
+       20,
        21
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -16985,7 +17545,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -17023,13 +17583,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
        11,
+       22,
        22
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -17041,7 +17602,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -17079,13 +17640,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        13,
+       23,
        23
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -17097,7 +17659,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -17135,13 +17697,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
        15,
+       24,
        24
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -17153,7 +17716,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -17191,13 +17754,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        16,
+       25,
        25
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -17209,7 +17773,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -17247,14 +17811,15 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
        10,
        18,
+       26,
        26
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1798699097
      },
      "resonance": {
@@ -17266,7 +17831,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -17304,15 +17869,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        7,
        9,
        17,
        23,
+       27,
        27
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17324,7 +17890,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17362,15 +17928,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        9,
        11,
        18,
        24,
+       28,
        28
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17382,7 +17949,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17420,15 +17987,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        12,
        14,
        20,
        26,
+       29,
        29
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17440,7 +18008,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17484,9 +18052,10 @@ window.DATA = {
        17,
        23,
        28,
+       30,
        30
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17498,7 +18067,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17542,9 +18111,10 @@ window.DATA = {
        19,
        25,
        30,
+       31,
        31
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17556,7 +18126,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17600,9 +18170,10 @@ window.DATA = {
        22,
        27,
        31,
+       32,
        32
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17614,7 +18185,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17658,9 +18229,10 @@ window.DATA = {
        24,
        29,
        32,
+       33,
        33
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17672,7 +18244,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17717,9 +18289,10 @@ window.DATA = {
        25,
        30,
        33,
+       34,
        34
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17731,7 +18304,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17775,9 +18348,10 @@ window.DATA = {
        33,
        35,
        36,
+       35,
        35
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -17789,7 +18363,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -17834,9 +18408,10 @@ window.DATA = {
        34,
        36,
        37,
+       36,
        36
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -17848,7 +18423,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -17894,9 +18469,10 @@ window.DATA = {
        35,
        37,
        38,
+       37,
        37
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -17908,7 +18484,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -17954,9 +18530,10 @@ window.DATA = {
        36,
        38,
        39,
+       38,
        38
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -17968,7 +18545,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -18008,16 +18585,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       7,
        12,
        27,
        38,
        39,
        39,
        40,
+       39,
        39
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -18029,7 +18606,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -18069,16 +18646,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       28,
        29,
        35,
        39,
        40,
        40,
        41,
+       40,
        40
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -18090,7 +18667,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     }
    ]
@@ -18140,9 +18717,10 @@ window.DATA = {
       "points": [
        1,
        1,
+       1,
        1
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -18154,7 +18732,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -18198,9 +18776,10 @@ window.DATA = {
        1,
        2,
        2,
+       2,
        2
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -18212,7 +18791,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -18254,14 +18833,14 @@ window.DATA = {
       "points": [
        1,
        1,
-       1,
        2,
        2,
+       3,
        3,
        3,
        3
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -18273,26 +18852,26 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
-     "title": "内外联动，双向互济，2026年西部陆海新通道班列发送货物创新高",
-     "url": "https://finance.eastmoney.com/news/1355,202701013969825767.html",
-     "time": "01-01 11:48",
-     "ts": 1798775331,
-     "summary": "据国铁南宁局消息，2026年西部陆海新通道班列发送集装箱货物142.8万标箱、创历史新高；其中发送机电、化工、农产品等出海货物74.7万标箱，同比增长6.9%。越来越多的货物乘班列畅销海内外，架起我国西部地区与通道沿线国家、地区便捷的贸易通道，助推形成“陆海内外联动、东西双向互济”的对外开放新格局。 数据显示，截至2026年底，西部陆海新通道图定班列运行线达54条，较2025年底增加15条，有效满足重庆、昆明、百色等需求旺盛方向运输，为通道沿线经济社会发展提供有力的运输保障。",
+     "title": "印度12月商品及服务税收入为2.16万亿卢比，同比增长24%",
+     "url": "https://finance.eastmoney.com/news/1352,202701013969840094.html",
+     "time": "01-01 14:55",
+     "ts": 1798786503,
+     "summary": "印度12月商品及服务税收入为2.16万亿卢比，同比增长24%。（文章来源：财联社）",
      "source": "东方财富股票",
      "agenda_layer": "market",
      "language": "zh",
-     "id": "bb13c584f074",
+     "id": "b999f0814d1a",
      "keywords_zh": [
       "财经 / 宏观"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:bb13c584f074",
+     "topic_id": "story:b999f0814d1a",
      "cluster_size": 1,
      "sources": [
       "东方财富股票"
@@ -18306,8 +18885,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "东方财富股票",
-       "title": "内外联动，双向互济，2026年西部陆海新通道班列发送货物创新高",
-       "url": "https://finance.eastmoney.com/news/1355,202701013969825767.html"
+       "title": "印度12月商品及服务税收入为2.16万亿卢比，同比增长24%",
+       "url": "https://finance.eastmoney.com/news/1352,202701013969840094.html"
       }
      ],
      "trajectory": {
@@ -18316,7 +18895,7 @@ window.DATA = {
        4
       ],
       "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
@@ -18331,22 +18910,22 @@ window.DATA = {
      }
     },
     {
-     "title": "2027年，A股将怎么走？2026年，3股涨超200%，煤炭行业默默涨了20%！",
-     "url": "https://finance.eastmoney.com/news/11134,202701013969825310.html",
-     "time": "01-01 11:39",
-     "ts": 1798774771,
-     "summary": "2026年，煤炭行业上涨超20%，成为申万一级行业中涨幅最大的行业。你赚钱了吗？回顾2026年A股：煤炭行业涨超20% 2026年，A股市场整体呈现冲高回落走势。年初，上证指数走高，5月一度涨至4258点，创近11年新高；随后逐级调整，年线以跌约9%报收。深证成指走势相似，先高后低全年跌约22%。 科创综指全年振幅高达逾78%，创业板指全年振幅也超过69%，北证50全年振幅亦超过60%。 A股成交量在1月14日一度达到3.99万亿元的历史天量，随后慢慢缩量，至年底最低日成交不",
+     "title": "38.5亿元落地江山：秸秆、竹子如何一路变成“绿色甲醇”？",
+     "url": "https://finance.eastmoney.com/news/1355,202701013969838890.html",
+     "time": "01-01 14:42",
+     "ts": 1798785721,
+     "summary": "秋收后留在田里的秸秆，烧不得，拉不走，堆在田埂上还碍事。近日，由长三角国创中心助力，上海、江苏相关企业联合国家电投等央企和江山市政府共同建设的生物质绿色氢醇一体化示范基地在浙江省江山市顺利开工。 项目总投资38.5亿元，将分两期建，最终要做远洋货轮烧的绿色甲醇。可第一锹土下去，动的不是甲醇厂，而是25万吨/年的绿能颗粒项目。规划里另有10万吨绿色甲醇、配套风光发电，以及一座年产10套气化装备的制造厂。 要理解这个建设顺序并不难。秸秆、竹屑轻，蓬松，水分随天气变，收储半径一过5",
      "source": "东方财富股票",
      "agenda_layer": "market",
      "language": "zh",
-     "id": "5e93b1feae44",
+     "id": "8765fefe8ca6",
      "keywords_zh": [
       "财经 / 宏观"
      ],
      "event_type": "",
      "related_assets": [],
      "relevance_score": 0,
-     "topic_id": "story:5e93b1feae44",
+     "topic_id": "story:8765fefe8ca6",
      "cluster_size": 1,
      "sources": [
       "东方财富股票"
@@ -18360,8 +18939,8 @@ window.DATA = {
      "cluster_urls": [
       {
        "source": "东方财富股票",
-       "title": "2027年，A股将怎么走？2026年，3股涨超200%，煤炭行业默默涨了20%！",
-       "url": "https://finance.eastmoney.com/news/11134,202701013969825310.html"
+       "title": "38.5亿元落地江山：秸秆、竹子如何一路变成“绿色甲醇”？",
+       "url": "https://finance.eastmoney.com/news/1355,202701013969838890.html"
       }
      ],
      "trajectory": {
@@ -18370,7 +18949,1108 @@ window.DATA = {
        5
       ],
       "observations": 1,
-      "first_seen": 1798775795
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "新城悦服务：在新城系任职超20年的刘颖洁辞任首席财务官，36岁的徐晓鸣接任",
+     "url": "https://finance.eastmoney.com/news/11223,202701013969838091.html",
+     "time": "01-01 14:41",
+     "ts": 1798785682,
+     "summary": "2026年12月31日，新城悦服务（01755.HK）宣布，因工作安排，刘颖洁已提呈辞任首席财务官职务，自2027年1月1日起生效。董事会同日委任徐晓鸣为首席财务官，自2027年1月1日起生效。 接任者徐晓鸣现年36岁，于2020年8月加入新城悦服务，此后一直担任财务管理中心副总经理。公告披露，徐晓鸣在财务领域拥有十余年工作经验，曾历任中梁控股集团（2772.HK）财务副总监、普华永道中天会计师事务所审计经理；其于2012年毕业于上海对外经贸大学经济学专业，获学士学位，自20",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "a805501921e0",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:a805501921e0",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "新城悦服务：在新城系任职超20年的刘颖洁辞任首席财务官，36岁的徐晓鸣接任",
+       "url": "https://finance.eastmoney.com/news/11223,202701013969838091.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       6
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "曾经“一针百万”的CAR-T在上海开出首张医保处方，患者自付不到10万",
+     "url": "https://finance.eastmoney.com/news/1355,202701013969838753.html",
+     "time": "01-01 14:39",
+     "ts": 1798785594,
+     "summary": "1月1日，新版国家医保目录正式执行，上海交通大学医学院附属瑞金医院开出CAR-T产品——瑞基奥仑赛注射液首张医保处方。56岁的王先生是一位复发难治性滤泡性淋巴瘤患者，他成为首名医保处方患者。 进医保前，瑞基奥仑赛注射液定价为129万元，经谈判后，市场消息显示其医保支付标准已降至28.86万元，据悉，患者经报销后的自费部分有望控制在10万元以内。 “过去，CAR-T治疗虽然为复发难治性淋巴瘤患者提供了新的治疗机会，但较高的治疗费用确实成为部分患者获得治疗的障碍。此次CAR-T纳",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "b1a5955526a8",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:b1a5955526a8",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "曾经“一针百万”的CAR-T在上海开出首张医保处方，患者自付不到10万",
+       "url": "https://finance.eastmoney.com/news/1355,202701013969838753.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       7
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "需求有限叠加短途高铁分流 元旦首日国内民航票价“地板价”",
+     "url": "https://finance.eastmoney.com/news/11158,202701013969837487.html",
+     "time": "01-01 14:39",
+     "ts": 1798785575,
+     "summary": "“元旦首日机票价格低，主要是因为元旦假期出行高峰集中在12月30日—31日，返程高峰集中在假期最后一日（1月3日）。1月1日处于两轮高峰的空档期，多数旅客已抵达目的地开展当地活动，当天长途出行需求有限。”民航专家韩涛告诉财联社记者。 去哪儿旅行数据显示，1月1日国内机票裸票价均价处于整个1月最低区间，也低于整个2月的均价。例如，1月1日出发，武汉飞海口裸票价仅240元起，北京飞西安243元起、上海飞广州288元起。 从元旦三天的国内经济舱机票票价预售情况来看，航班管家方面向财",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "81453aa2bb26",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:81453aa2bb26",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "需求有限叠加短途高铁分流 元旦首日国内民航票价“地板价”",
+       "url": "https://finance.eastmoney.com/news/11158,202701013969837487.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       8
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "知情人士：元戎启行调整研发架构，前DeepSeek核心研究员阮翀职责扩大",
+     "url": "https://finance.eastmoney.com/news/1416,202701013969837282.html",
+     "time": "01-01 14:37",
+     "ts": 1798785462,
+     "summary": "1月1日消息，界面新闻从知情人士处获悉，元戎启行新一轮研发架构调整的消息属实。 此前据蓝鲸新闻报道，元戎启行近日发布内部信，将旗下Superfluid Lab（超流体实验室）与纯视觉预训练主线合并，由公司首席科学家阮翀统一负责。调整后，阮翀统筹的范围扩大至预训练、后训练、AI数据引擎及离线模型等方向。 据知情人士向界面新闻透露，内部信中，元戎启行管理层认为，随着自动驾驶模型逐步走向统一，数据和算力需求不断增长，维持多条相对独立的研发路线将造成重复投入，影响模型迭代和量产交付效",
+     "source": "东方财富股票",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "d3458d013642",
+     "keywords_zh": [
+      "人工智能",
+      "并购"
+     ],
+     "event_type": "并购",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:c05091af7582",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富股票"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富股票",
+       "title": "知情人士：元戎启行调整研发架构，前DeepSeek核心研究员阮翀职责扩大",
+       "url": "https://finance.eastmoney.com/news/1416,202701013969837282.html"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       3,
+       10,
+       18,
+       27,
+       9
+      ],
+      "observations": 5,
+      "first_seen": 1797686402
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 3,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 5
+     }
+    },
+    {
+     "title": "零跑汽车2026年交付超100万辆！多家车企最新“交卷”",
+     "url": "https://stock.eastmoney.com/news/11219,202701013969835724.html",
+     "time": "01-01 14:21",
+     "ts": 1798784517,
+     "summary": "零跑汽车率先越过百万辆门槛。 2027年1月1日，多家车企披露2026年全年数据。其中，零跑汽车全球交付100.33万辆，鸿蒙智行交付47.60万辆，小鹏汽车交付45.49万辆，小米汽车交付逾43万辆，理想汽车交付40.93万辆，极氪交付38.19万辆。 2026年，零跑汽车率先越过百万辆门槛，与其他已披露品牌拉开明显差距。按各家公司自报口径，鸿蒙智行、长安启源、小鹏汽车、小米汽车、理想汽车、极氪和深蓝汽车的2026年数据均处于30万辆至55万辆区间，新势力竞争已从月销破万进",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "6d220e72df2a",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6d220e72df2a",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "零跑汽车2026年交付超100万辆！多家车企最新“交卷”",
+       "url": "https://stock.eastmoney.com/news/11219,202701013969835724.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       10
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\"",
+     "url": "https://wallstreetcn.com/articles/3789368",
+     "time": "01-01 13:49",
+     "ts": 1798782562,
+     "summary": "让AI写一个小游戏，已经不是什么稀奇事了。但如果让它把整个曼哈顿搬进电脑里呢？马斯克的Grok 5交出了一份这样的作业。 当地时间12月31日，马斯克旗下SpaceX超级智能部门（SpaceXSI）正式发布新一代旗舰模型Grok 5 Beta。 这款被官方定义为专为编程、工程和知识工作打造的旗舰模型，在多项核心指标上实现了惊人的跨越式增长。 在SpaceX公布的测试中，Grok 5在模拟SpaceX可重复使用火箭研发问题的导航与控制测试中取得94.8%的成绩，远高于上一代Gr",
+     "source": "华尔街见闻",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "c6be9b86e504",
+     "keywords_zh": [
+      "人工智能",
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "topic:44c0bd6213c7",
+     "cluster_size": 1,
+     "sources": [
+      "华尔街见闻"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "华尔街见闻",
+       "title": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\"",
+       "url": "https://wallstreetcn.com/articles/3789368"
+      }
+     ],
+     "trajectory": {
+      "label": "rebound",
+      "points": [
+       15,
+       13,
+       20,
+       37,
+       7,
+       1,
+       11,
+       11
+      ],
+      "observations": 24,
+      "first_seen": 1785806350
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 4,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 19
+     }
+    },
+    {
+     "title": "小鹏汇天陷裁员漩涡 量产遇阻引发小鹏集团连锁问题",
+     "url": "http://www.eeo.com.cn/2027/0101/1148897.shtml",
+     "time": "01-01 13:48",
+     "ts": 1798782531,
+     "summary": "交付预期的落空，叠加研发团队变动的消息，让市场重新审视小鹏汇天的发展节奏。",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "1fea4b5351a8",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:1fea4b5351a8",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "小鹏汇天陷裁员漩涡 量产遇阻引发小鹏集团连锁问题",
+       "url": "http://www.eeo.com.cn/2027/0101/1148897.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       12
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "国补退场，家电数码会涨价吗？",
+     "url": "http://www.eeo.com.cn/2027/0101/1148896.shtml",
+     "time": "01-01 13:48",
+     "ts": 1798782509,
+     "summary": "家电和数码行业靠中央财政补贴托底的周期结束了。2027年面临问题是：市场终端价格如何演变、地方是否还有配套补贴、厂商又如何自主拉动需求。",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "34ba0f2b865e",
+     "keywords_zh": [
+      "涨价"
+     ],
+     "event_type": "涨价",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:34ba0f2b865e",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "国补退场，家电数码会涨价吗？",
+       "url": "http://www.eeo.com.cn/2027/0101/1148896.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       13
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+     "url": "https://finance.eastmoney.com/news/1345,202701013969831165.html",
+     "time": "01-01 13:33",
+     "ts": 1798781620,
+     "summary": "中国汽车工业协会1日发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供应链安全稳定。 据悉，2026年12月30日，美国《2026年网联汽车安全法案》签署成法，将自2027年起禁止与中国相关的机动车及相关软件进入美国市场，并于2030年起将禁令延伸至车辆网联系统硬件，禁令期限长达15年且可延长。 声明指出，美国将自身产业竞争力问题归咎于他国企业，以国别为由",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "c4aaea53a5a1",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:c4aaea53a5a1",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+       "url": "https://finance.eastmoney.com/news/1345,202701013969831165.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       14
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "韩国12月出口翻倍，芯片贡献近四分之三增量",
+     "url": "https://wallstreetcn.com/articles/3789369",
+     "time": "01-01 13:30",
+     "ts": 1798781453,
+     "summary": "AI基础设施投资热潮推动韩国出口升至单月历史新高，半导体是最主要的增长来源，贸易顺差首次突破600亿美元。 韩国1月1日（周五）公布的数据显示，2026年12月出口额同比增长103.3%，达到1413亿美元。其中，半导体出口增长约258%，至744.5亿美元。据测算，芯片贡献了当月出口同比增量的近四分之三。 强劲出口为韩国创纪录的一年收官。2026年全年出口增长68.2%，达到1.19万亿美元，半导体约占45%。韩国央行已将2027年经济增长预期从2.9%大幅上调至4.1%，",
+     "source": "华尔街见闻",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "1a69fcc037b1",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "国投白银LOF",
+      "黄金ETF华安"
+     ],
+     "relevance_score": 3,
+     "topic_id": "story:1a69fcc037b1",
+     "cluster_size": 1,
+     "sources": [
+      "华尔街见闻"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "华尔街见闻",
+       "title": "韩国12月出口翻倍，芯片贡献近四分之三增量",
+       "url": "https://wallstreetcn.com/articles/3789369"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       15
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+     "url": "https://wallstreetcn.com/articles/3789365",
+     "time": "01-01 13:30",
+     "ts": 1798781437,
+     "summary": "2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。拉长时间轴来看，2026年真正主导市场的是三条主线：霍尔木兹海峡关闭引发的史上最大石油供应冲击、沃什执掌的美联储从降息转向加息，以及AI资本开支热潮撞上融资账单。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasquariello将其概括为一条“令人不安的真相”：盈利增长非常强劲，但市场失去了为其付费的兴趣，",
+     "source": "华尔街见闻",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "6a5854778bad",
+     "keywords_zh": [
+      "人工智能",
+      "AI资本开支",
+      "美联储"
+     ],
+     "event_type": "",
+     "related_assets": [
+      "国投白银LOF",
+      "黄金ETF华安"
+     ],
+     "relevance_score": 3,
+     "topic_id": "story:6a5854778bad",
+     "cluster_size": 1,
+     "sources": [
+      "华尔街见闻"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "华尔街见闻",
+       "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+       "url": "https://wallstreetcn.com/articles/3789365"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       16
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "This is the year to celebrate our humanity",
+     "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c",
+     "time": "01-01 13:00",
+     "ts": 1798779619,
+     "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
+     "source": "Financial Times",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "2f7d4732d540",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:2f7d4732d540",
+     "cluster_size": 1,
+     "sources": [
+      "Financial Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Financial Times",
+       "title": "This is the year to celebrate our humanity",
+       "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       17
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Did we misread the youth mental health crisis?",
+     "url": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8",
+     "time": "01-01 13:00",
+     "ts": 1798779619,
+     "summary": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
+     "source": "Financial Times",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "3229dc4a2920",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:3229dc4a2920",
+     "cluster_size": 1,
+     "sources": [
+      "Financial Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Financial Times",
+       "title": "Did we misread the youth mental health crisis?",
+       "url": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       18
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "The world in business for 2027",
+     "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80",
+     "time": "01-01 13:00",
+     "ts": 1798779609,
+     "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
+     "source": "Financial Times",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "0878c5f1005d",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:0878c5f1005d",
+     "cluster_size": 1,
+     "sources": [
+      "Financial Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Financial Times",
+       "title": "The world in business for 2027",
+       "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       19
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+     "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41",
+     "time": "01-01 13:00",
+     "ts": 1798779609,
+     "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+     "source": "Financial Times",
+     "agenda_layer": "market",
+     "language": "en",
+     "id": "e6ed53da48df",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:e6ed53da48df",
+     "cluster_size": 1,
+     "sources": [
+      "Financial Times"
+     ],
+     "languages": [
+      "en"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "Financial Times",
+       "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+       "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       20
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "en"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "关税突然落地 重要工业金属 直线拉升！主力抢筹这些受益股",
+     "url": "https://stock.eastmoney.com/news/11134,202701013969827285.html",
+     "time": "01-01 12:15",
+     "ts": 1798776922,
+     "summary": "美国对精炼铜开征15%进口税，铜概念股拉升。 美国对精炼铜开征15%进口税 周四，A股铜指数大涨近7%，北方铜业、西部矿业、金诚信、洛阳钼业等涨停，江西铜业、紫金矿业、云南铜业等多股均涨超7%。 消息面，当地时间12月30日，美国白宫官网发布公告称，特朗普根据1962年《贸易扩展法》第232条签署了一项新公告，以应对精炼铜进口对美国构成的国家安全威胁，并促进美国精炼铜的产量。公告显示，美国将于2027年1月1日起对精炼铜征收15%的关税，并计划于2028年1月1日起将精炼铜关",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "43f6679e5430",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:43f6679e5430",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "关税突然落地 重要工业金属 直线拉升！主力抢筹这些受益股",
+       "url": "https://stock.eastmoney.com/news/11134,202701013969827285.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       21
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "小鹏2026年交付45.4万台创新高全年增速收窄至6%",
+     "url": "http://www.eeo.com.cn/2027/0101/1148772.shtml",
+     "time": "01-01 12:13",
+     "ts": 1798776795,
+     "summary": "凤凰网科技讯 （编辑/宋淑美） 1月1日，小鹏汽车在官方微博公布2026年12月及全年交付数据：12月交付新车60,252台，同比增长61%，连续两个月站上6万台；第四季度交付170,530台，同比增长47%，环比增长44%；全年累计交付454,897台，同比增长6%，单月、季度、全年交付量均创历史新高。<img loading=\"lazy\" decoding=\"async\" src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.c",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "6d33b03b8199",
+     "keywords_zh": [
+      "财经 / 宏观"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:6d33b03b8199",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "小鹏2026年交付45.4万台创新高全年增速收窄至6%",
+       "url": "http://www.eeo.com.cn/2027/0101/1148772.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       22
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "“几百万资金抢一手”模式退场 北交所打新迈入市值配售新阶段！业内：将引入百亿级增量资金",
+     "url": "https://stock.eastmoney.com/news/11215,202701013969826539.html",
+     "time": "01-01 12:08",
+     "ts": 1798776509,
+     "summary": "2026年12月31日晚间，北交所发布公告，对《北京证券交易所证券发行与承销管理细则》和《北京证券交易所股票向不特定合格投资者公开发行与承销业务实施细则》进行修订，并自即日起向社会公开征求意见。 这意味着以往多年靠“拼资金”“拼手速”抢100股的北交所打新游戏规则将成为历史。未来，投资者参与北交所打新将对标沪深市场，即由“全额现金预缴”转向“市值配售+中签后缴款”。打新前需要先配置底仓，每持有2500元市值可申购一个单位（500股）的新股，此外，网上配售方式也由以往的按申购金",
+     "source": "东方财富资讯",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "7dc94fd11c1c",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7dc94fd11c1c",
+     "cluster_size": 1,
+     "sources": [
+      "东方财富资讯"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "东方财富资讯",
+       "title": "“几百万资金抢一手”模式退场 北交所打新迈入市值配售新阶段！业内：将引入百亿级增量资金",
+       "url": "https://stock.eastmoney.com/news/11215,202701013969826539.html"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       23
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+     "url": "http://www.eeo.com.cn/2027/0101/1148758.shtml",
+     "time": "01-01 12:05",
+     "ts": 1798776303,
+     "summary": "经济观察网 1月1日，商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问。问：美东时间12月31日，白宫网站发布新闻稿，宣布美国总统特朗普已于12月30日签署《2026年网联汽车安全法案》，请问中方对此有何评论？答：我们注意到有关情况。此前中方已多次充分表达对该法案的严正立场。中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。...",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "f780a202925f",
+     "keywords_zh": [
+      "产品发布"
+     ],
+     "event_type": "产品发布",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:f780a202925f",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+       "url": "http://www.eeo.com.cn/2027/0101/1148758.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       24
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
+     },
+     "resonance": {
+      "confirmed": false,
+      "source_count": 1,
+      "languages": [
+       "zh"
+      ],
+      "agenda_layers": [
+       "market"
+      ],
+      "time_windows": 1
+     }
+    },
+    {
+     "title": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+     "url": "http://www.eeo.com.cn/2027/0101/1148743.shtml",
+     "time": "01-01 11:52",
+     "ts": 1798775531,
+     "summary": "中新经纬1月1日电 据科技媒体Semafor报道，美国国家情报总监杰伊·克莱顿(Jay Clayton)于周四透露，OpenAI、Anthropic、Meta等主要大型科技公司已聘请独立机构，对其AI安全进行监督。此举是这些公司今年早些时候与白宫签署的一项非约束性协议的一部分。作为《白宫超级智能协议：前沿责任联合承诺》的签署方，这些公司还指定了内部保障团队，并设立了独立的董事会级委员会来监督内部控制，以在2026年12月31日的最后期限前...",
+     "source": "经济观察网",
+     "agenda_layer": "market",
+     "language": "zh",
+     "id": "7f8c754ea6cc",
+     "keywords_zh": [
+      "人工智能"
+     ],
+     "event_type": "",
+     "related_assets": [],
+     "relevance_score": 0,
+     "topic_id": "story:7f8c754ea6cc",
+     "cluster_size": 1,
+     "sources": [
+      "经济观察网"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "agenda_layers": [
+      "market"
+     ],
+     "cluster_urls": [
+      {
+       "source": "经济观察网",
+       "title": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+       "url": "http://www.eeo.com.cn/2027/0101/1148743.shtml"
+      }
+     ],
+     "trajectory": {
+      "label": "new",
+      "points": [
+       25
+      ],
+      "observations": 1,
+      "first_seen": 1798787141
      },
      "resonance": {
       "confirmed": false,
@@ -18419,11 +20099,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       6
+       6,
+       26
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -18435,61 +20116,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "海尔加码数据中心业务 在深圳补齐液冷等能力",
-     "url": "https://stock.eastmoney.com/news/11219,202701013969825265.html",
-     "time": "01-01 11:38",
-     "ts": 1798774681,
-     "summary": "在拓展数据中心业务的过程中，海尔想在深圳补充原有制冷技术之外的产品能力。 海尔暖通商用数据中心市场负责人石军华对界面新闻等媒体表示，海尔部分以磁悬浮为技术特点的产品已进入头部客户供应体系，包括水冷和风冷磁悬浮产品。但他认为，海尔整体尚未进入算力设备核心供应圈，在液冷、液冷分配单元（CDU）和传统风冷产品方面仍需补齐能力。 12月29日，海尔在深圳成立数据中心研究院。按照石军华的说法，研究院的设立与补齐上述短板有关。 数据中心是海尔正在重点拓展的市场。截至2026年11月，海尔",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "0a2d7c41d2b3",
-     "keywords_zh": [
-      "数据中心"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:0a2d7c41d2b3",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富股票"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富股票",
-       "title": "海尔加码数据中心业务 在深圳补齐液冷等能力",
-       "url": "https://stock.eastmoney.com/news/11219,202701013969825265.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       7
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -18527,11 +20154,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       8
+       8,
+       27
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -18543,169 +20171,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "一个月内三起特别代表人诉讼宣判！证监会最新表态",
-     "url": "https://finance.eastmoney.com/news/11215,202701013969825510.html",
-     "time": "01-01 11:32",
-     "ts": 1798774366,
-     "summary": "中经记者孙汝祥夏欣北京报道 2026年12月，南京中院、深圳中院、沈阳中院先后就金通灵、美尚生态、锦州港三个证券虚假陈述责任纠纷特别代表人诉讼案件作出一审宣判。 对此，中国证监会有关部门负责人在2026年12月31日答记者问时表示，金通灵、美尚生态、锦州港等上市公司的证券虚假陈述行为，严重扰乱资本市场秩序，损害广大投资者合法权益，污染资本市场生态。证监会依法作出行政处罚，并将涉嫌犯罪主体及时移送公安机关追究刑事责任。 前期，南京中院、深圳中院、沈阳中院分别依法受理三家公司投资",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "ffd0da38b1f0",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:ffd0da38b1f0",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富股票"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富股票",
-       "title": "一个月内三起特别代表人诉讼宣判！证监会最新表态",
-       "url": "https://finance.eastmoney.com/news/11215,202701013969825510.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       9
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "彭先觉：可控核聚变科技持续升温 聚变产业链有望成长",
-     "url": "https://finance.eastmoney.com/news/1355,202701013969825063.html",
-     "time": "01-01 11:31",
-     "ts": 1798774260,
-     "summary": "2027年一开年，人类将两次在银幕上驶向宇宙深处。1月14日，Netflix版《三体》第二季上线；2月6日，《流浪地球3（上）》上映。一个飞向宇宙，一个带着地球流浪，却都绕不开同一个问题，支撑人类走向未来的能量，究竟从哪里来？ 镜头之外，85岁的原子核物理学与核能专家、中国工程院院士、泽塔聚变科技（北京）有限公司（简称“泽塔聚变”）联合创始人彭先觉思考的是更贴近现实的命题：人类如何获得稳定、廉价又安全环保的电力？北方的土地能否在冬日里持续产出粮食？此类朴素的问题，架起了可控核",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "8ed4eecfd41d",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:8ed4eecfd41d",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富股票"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富股票",
-       "title": "彭先觉：可控核聚变科技持续升温 聚变产业链有望成长",
-       "url": "https://finance.eastmoney.com/news/1355,202701013969825063.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       10
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手",
-     "url": "https://finance.eastmoney.com/news/1344,202701013969825163.html",
-     "time": "01-01 11:30",
-     "ts": 1798774225,
-     "summary": "新规、标准密集生效，成为中国汽车产业在2027年伊始的核心关键词，其为全年新能源智能网联汽车合规化、技术商业化定下清晰的监管基线。 2027年1月1日，《智能网联汽车组合驾驶辅助系统安全要求》（GB 47955—2026）强制性国家标准（下称《组合驾驶辅助强标》）实施。工信部对此解读，首先，充分考虑了不同产品形态和技术路线，针对基础单车道、基础多车道、领航驾驶辅助等三类组合驾驶辅助系统产品，分别提出所适用的安全要求；第二，结合我国道路交通特征，从功能要求、数据记录、车辆制造商",
-     "source": "东方财富股票",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "747efa2b0d4b",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:747efa2b0d4b",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富股票"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富股票",
-       "title": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手",
-       "url": "https://finance.eastmoney.com/news/1344,202701013969825163.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       11
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -18743,11 +20209,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       12
+       12,
+       28
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -18759,7 +20226,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -18781,9 +20248,8 @@ window.DATA = {
      "related_assets": [],
      "relevance_score": 0,
      "topic_id": "topic:36c7b155046b",
-     "cluster_size": 3,
+     "cluster_size": 1,
      "sources": [
-      "东方财富资讯",
       "华尔街见闻"
      ],
      "languages": [
@@ -18797,29 +20263,19 @@ window.DATA = {
        "source": "华尔街见闻",
        "title": "特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人”",
        "url": "https://wallstreetcn.com/articles/3789360"
-      },
-      {
-       "source": "东方财富资讯",
-       "title": "炸裂！特斯拉重大发布！",
-       "url": "https://stock.eastmoney.com/news/11228,202701013969818723.html"
-      },
-      {
-       "source": "东方财富资讯",
-       "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
-       "url": "https://finance.eastmoney.com/news/1344,202701013969814486.html"
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "decay",
       "points": [
-       11,
        24,
        18,
        10,
        1,
        16,
        30,
-       13
+       13,
+       29
       ],
       "observations": 24,
       "first_seen": 1791216446
@@ -18834,60 +20290,6 @@ window.DATA = {
        "market"
       ],
       "time_windows": 24
-     }
-    },
-    {
-     "title": "突然“官宣”！他俩已正式离婚！分手费27亿元",
-     "url": "https://finance.eastmoney.com/news/1344,202701013969824073.html",
-     "time": "01-01 11:21",
-     "ts": 1798773679,
-     "summary": "2026年12月30日晚间，佰仁医疗（688198.SH）发布公告称，近日收到公司控股股东、实际控制人金磊通知，获悉其与李凤玲已办理解除婚姻关系手续。根据财产分割约定，金磊拟分两批将其直接持有的4408.33万股股份（占总股本的31.9844%）非交易过户给李凤玲。以12月30日收盘价61.35元/股计算，该部分股份市值约27.04亿元。 公告同时明确，金磊与李凤玲已签署《一致行动协议》，李凤玲就公司所有重大事项的决议与金磊保持一致意见。本次权益变动后，金磊及一致行动人合计控",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "dfc32977b8c4",
-     "keywords_zh": [
-      "产品发布"
-     ],
-     "event_type": "产品发布",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:dfc32977b8c4",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "突然“官宣”！他俩已正式离婚！分手费27亿元",
-       "url": "https://finance.eastmoney.com/news/1344,202701013969824073.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       14
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
      }
     },
     {
@@ -18925,11 +20327,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       15
+       15,
+       30
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -18941,7 +20344,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -18979,18 +20382,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "decay",
       "points": [
-       40,
        29,
        14,
        25,
        28,
        34,
        31,
-       16
+       16,
+       31
       ],
-      "observations": 8,
+      "observations": 9,
       "first_seen": 1798124028
      },
      "resonance": {
@@ -19002,62 +20405,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 8
-     }
-    },
-    {
-     "title": "“手机式改款”失灵，2027车企重回长周期",
-     "url": "https://wallstreetcn.com/articles/3789366",
-     "time": "01-01 11:17",
-     "ts": 1798773471,
-     "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。 可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.1%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强标、L3权责与保险精算师把狂热拉回敬畏，增程、方盒子、豪华车与新能源重卡等战场也",
-     "source": "华尔街见闻",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "d349d89deb0d",
-     "keywords_zh": [
-      "人工智能",
-      "降价"
-     ],
-     "event_type": "降价",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "topic:429473b7fd83",
-     "cluster_size": 1,
-     "sources": [
-      "华尔街见闻"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "华尔街见闻",
-       "title": "“手机式改款”失灵，2027车企重回长周期",
-       "url": "https://wallstreetcn.com/articles/3789366"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       17
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
+      "time_windows": 9
      }
     },
     {
@@ -19095,11 +20443,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       18
+       18,
+       32
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -19111,399 +20460,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "华为、小米、OPPO等手机厂商宣布：降价",
-     "url": "https://hk.eastmoney.com/news/11362,202701013969817089.html",
-     "time": "01-01 10:35",
-     "ts": 1798770912,
-     "summary": "2026年12月29日，国家发展改革委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。根据通知，2027年手机品类不再享有全国统一实施的中央财政补贴。目前，多个电商平台已陆续下架手机国补商品。 记者注意到，过去两年，国补已成为手机厂商及销售渠道的重要促销手段。不少手机厂商在新品发布会上，除了公布产品官方售价，还会同步公布叠加首销优惠及国补后的实际到手价。不过，随着全国统一补贴范围调整，手机市场需求将更多依托厂商自主促销、渠道让利、以旧换新等手段拉动",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "c6395705919a",
-     "keywords_zh": [
-      "降价"
-     ],
-     "event_type": "降价",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c6395705919a",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "华为、小米、OPPO等手机厂商宣布：降价",
-       "url": "https://hk.eastmoney.com/news/11362,202701013969817089.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       19
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
-     "url": "https://wallstreetcn.com/articles/3789358",
-     "time": "01-01 10:21",
-     "ts": 1798770112,
-     "summary": "美元以逾十年来最佳年度表现结束2026年。鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日，彭博美元现货指数上涨0.2%，连续第四个交易日走高，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数全年累涨9.32%，为2015年以来最佳。 油价急升是周四当天的主要推手。油价上涨加剧通胀担忧，推高美债收益率，并巩固了美联储继续加息的预期。美联储最新会议纪要显示，明显",
-     "source": "华尔街见闻",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "c30575999814",
-     "keywords_zh": [
-      "人工智能",
-      "美联储"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "国投白银LOF",
-      "黄金ETF华安"
-     ],
-     "relevance_score": 5,
-     "topic_id": "story:c30575999814",
-     "cluster_size": 1,
-     "sources": [
-      "华尔街见闻"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "华尔街见闻",
-       "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
-       "url": "https://wallstreetcn.com/articles/3789358"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       20
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%",
-     "url": "https://wallstreetcn.com/articles/3789363",
-     "time": "01-01 10:09",
-     "ts": 1798769385,
-     "summary": "受人工智能热潮推动而持续走高的内存芯片价格已经刹车，通用型DRAM停涨、主力产品DDR5转跌、NAND跌幅扩大，PC端需求疲软与库存高企正在传导至价格。 据韩国媒体《首尔经济日报》1月1日报道，市场研究机构DRAMeXchange数据显示，12月DDR5 16Gb芯片平均固定合约价为46美元，环比下跌9.8%。通用型DDR4合约价与上月持平，结束此前连续八个月的上涨。 NAND闪存跌势更急。通用型MLC NAND产品12月合约价环比下跌13.92%，较10月累计下跌20.8%",
-     "source": "华尔街见闻",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "95c94ca8e0c0",
-     "keywords_zh": [
-      "人工智能",
-      "DRAM",
-      "NAND"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "国投白银LOF",
-      "黄金ETF华安"
-     ],
-     "relevance_score": 3,
-     "topic_id": "story:95c94ca8e0c0",
-     "cluster_size": 1,
-     "sources": [
-      "华尔街见闻"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "华尔街见闻",
-       "title": "存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%",
-       "url": "https://wallstreetcn.com/articles/3789363"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       21
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%",
-     "url": "https://finance.eastmoney.com/news/1351,202701013969814616.html",
-     "time": "01-01 09:56",
-     "ts": 1798768611,
-     "summary": "1月1日，财闻援引首尔经济报消息，受人工智能热潮推动而持续攀升的存储芯片价格已踩下刹车。通用DRAM（DDR4）的固定合约价在12月结束了连续八个月的上涨势头，而主力产品DDR5的价格下跌了近10%。NAND闪存自11月出现23个月以来的首次下跌后，短短两个月内价格已下挫逾20%。 据市场研究机构DRAMeXchange的数据，12月通用PC DRAM（DDR4 8Gb 1Gx8）的平均固定合约价为28美元，与上月持平。该价格自4月起连续八个月创下历史新高后，11月涨幅放缓至",
-     "source": "东方财富资讯",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "baa9b1b8bb9c",
-     "keywords_zh": [
-      "人工智能",
-      "DRAM",
-      "NAND"
-     ],
-     "event_type": "",
-     "related_assets": [
-      "国投白银LOF",
-      "黄金ETF华安"
-     ],
-     "relevance_score": 3,
-     "topic_id": "story:baa9b1b8bb9c",
-     "cluster_size": 1,
-     "sources": [
-      "东方财富资讯"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "东方财富资讯",
-       "title": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%",
-       "url": "https://finance.eastmoney.com/news/1351,202701013969814616.html"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       22
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "奥运攀岩热之后 岩馆酝酿“下一条线”",
-     "url": "http://www.eeo.com.cn/2027/0101/1148544.shtml",
-     "time": "01-01 09:43",
-     "ts": 1798767799,
-     "summary": "奥运带火了攀岩这项运动，比赛结束后，关注很快变成了搜索和订单到2026年，攀岩已成为美团休闲运动第一大搜索项，全年搜索量同比增长80%。",
-     "source": "经济观察网",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "c438a63d9e3c",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c438a63d9e3c",
-     "cluster_size": 1,
-     "sources": [
-      "经济观察网"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "经济观察网",
-       "title": "奥运攀岩热之后 岩馆酝酿“下一条线”",
-       "url": "http://www.eeo.com.cn/2027/0101/1148544.shtml"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       23
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "在沈阳，澡堂装下了游客的一天",
-     "url": "http://www.eeo.com.cn/2027/0101/1148541.shtml",
-     "time": "01-01 09:43",
-     "ts": 1798767784,
-     "summary": "一件对沈阳人来说再普通不过的生活小事，正在变成外地游客认识沈阳的新方式。",
-     "source": "经济观察网",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "c25ba5bf74db",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:c25ba5bf74db",
-     "cluster_size": 1,
-     "sources": [
-      "经济观察网"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "经济观察网",
-       "title": "在沈阳，澡堂装下了游客的一天",
-       "url": "http://www.eeo.com.cn/2027/0101/1148541.shtml"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       24
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "汽车国补只补新能源，2027年车市怎么走",
-     "url": "http://www.eeo.com.cn/2027/0101/1148534.shtml",
-     "time": "01-01 09:35",
-     "ts": 1798767338,
-     "summary": "燃油车此次退出以旧换新补贴，消费者购买燃油车将增加支出，可能更多转向新能源车，燃油车企将面临更大的调整压力。",
-     "source": "经济观察网",
-     "agenda_layer": "market",
-     "language": "zh",
-     "id": "fbbf4f5c013a",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:fbbf4f5c013a",
-     "cluster_size": 1,
-     "sources": [
-      "经济观察网"
-     ],
-     "languages": [
-      "zh"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "经济观察网",
-       "title": "汽车国补只补新能源，2027年车市怎么走",
-       "url": "http://www.eeo.com.cn/2027/0101/1148534.shtml"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       25
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "zh"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -19541,11 +20498,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       26
+       26,
+       33
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -19557,7 +20515,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -19595,15 +20553,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "decay",
       "points": [
        32,
        44,
        43,
        39,
-       27
+       27,
+       34
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -19615,7 +20574,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -19653,15 +20612,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "rebound",
+      "label": "decay",
       "points": [
        31,
        34,
        17,
        17,
-       28
+       28,
+       35
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798519728
      },
      "resonance": {
@@ -19673,7 +20633,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -19711,11 +20671,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       29
+       29,
+       36
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -19727,7 +20688,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -19765,11 +20726,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       30
+       30,
+       37
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -19781,7 +20743,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -19822,9 +20784,10 @@ window.DATA = {
       "label": "decay",
       "points": [
        15,
-       31
+       31,
+       38
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -19836,61 +20799,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 2
-     }
-    },
-    {
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-     "time": "01-01 07:03",
-     "ts": 1798758227,
-     "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-     "source": "Financial Times",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "3de6e65b3809",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:3de6e65b3809",
-     "cluster_size": 1,
-     "sources": [
-      "Financial Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Financial Times",
-       "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       32
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
+      "time_windows": 3
      }
     },
     {
@@ -19928,11 +20837,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       33
+       33,
+       39
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -19944,7 +20854,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -19982,11 +20892,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       34
+       34,
+       40
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -19998,7 +20909,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -20036,11 +20947,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       35
+       35,
+       41
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -20052,7 +20964,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -20090,11 +21002,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       36
+       36,
+       42
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -20106,61 +21019,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "US stocks post slim gains in worst year since 2022",
-     "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459",
-     "time": "01-01 05:03",
-     "ts": 1798750997,
-     "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
-     "source": "Financial Times",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "e0b4f4bb48e6",
-     "keywords_zh": [
-      "人工智能"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:e0b4f4bb48e6",
-     "cluster_size": 1,
-     "sources": [
-      "Financial Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Financial Times",
-       "title": "US stocks post slim gains in worst year since 2022",
-       "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459"
-      }
-     ],
-     "trajectory": {
-      "label": "new",
-      "points": [
-       37
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -20198,11 +21057,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       38
+       38,
+       43
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -20214,7 +21074,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -20252,11 +21112,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       39
+       39,
+       44
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -20268,7 +21129,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -20306,11 +21167,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       40
+       40,
+       45
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -20322,7 +21184,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -20360,11 +21222,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "decay",
       "points": [
-       41
+       41,
+       46
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -20376,7 +21239,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -20419,9 +21282,10 @@ window.DATA = {
        19,
        42,
        16,
-       42
+       42,
+       47
       ],
-      "observations": 4,
+      "observations": 5,
       "first_seen": 1798699097
      },
      "resonance": {
@@ -20433,7 +21297,7 @@ window.DATA = {
       "agenda_layers": [
        "market"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -20471,67 +21335,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
-      "points": [
-       43
-      ],
-      "observations": 1,
-      "first_seen": 1798775795
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 1
-     }
-    },
-    {
-     "title": "My top 10 investing ‘duhs’ of 2026",
-     "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
-     "time": "12-31 21:00",
-     "ts": 1798722007,
-     "summary": "Always obvious in retrospect, these universal notes to self are still good to remember",
-     "source": "Financial Times",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "7d08b430dc13",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:7d08b430dc13",
-     "cluster_size": 1,
-     "sources": [
-      "Financial Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Financial Times",
-       "title": "My top 10 investing ‘duhs’ of 2026",
-       "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c"
-      }
-     ],
-     "trajectory": {
       "label": "decay",
       "points": [
-       33,
-       44
+       43,
+       48
       ],
       "observations": 2,
-      "first_seen": 1798730603
+      "first_seen": 1798775795
      },
      "resonance": {
       "confirmed": false,
@@ -20584,9 +21394,10 @@ window.DATA = {
       "points": [
        37,
        40,
-       45
+       45,
+       49
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -20598,63 +21409,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
-     }
-    },
-    {
-     "title": "The new faces of American populism",
-     "url": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1",
-     "time": "12-31 13:00",
-     "ts": 1798693219,
-     "summary": "Blue-collar Democrats are taking on Washington",
-     "source": "Financial Times",
-     "agenda_layer": "market",
-     "language": "en",
-     "id": "55680fbc6b7a",
-     "keywords_zh": [
-      "财经 / 宏观"
-     ],
-     "event_type": "",
-     "related_assets": [],
-     "relevance_score": 0,
-     "topic_id": "story:55680fbc6b7a",
-     "cluster_size": 1,
-     "sources": [
-      "Financial Times"
-     ],
-     "languages": [
-      "en"
-     ],
-     "agenda_layers": [
-      "market"
-     ],
-     "cluster_urls": [
-      {
-       "source": "Financial Times",
-       "title": "The new faces of American populism",
-       "url": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1"
-      }
-     ],
-     "trajectory": {
-      "label": "decay",
-      "points": [
-       46,
-       43,
-       46
-      ],
-      "observations": 3,
-      "first_seen": 1798717223
-     },
-     "resonance": {
-      "confirmed": false,
-      "source_count": 1,
-      "languages": [
-       "en"
-      ],
-      "agenda_layers": [
-       "market"
-      ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -20692,15 +21447,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        39,
        47,
        52,
        46,
-       47
+       47,
+       50
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -20712,7 +21468,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -20750,7 +21506,7 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
        31,
        43,
@@ -20758,9 +21514,10 @@ window.DATA = {
        50,
        54,
        48,
-       48
+       48,
+       51
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -20772,7 +21529,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -20810,18 +21567,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
-       49,
        45,
        48,
        48,
        51,
        55,
        49,
-       49
+       49,
+       52
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -20833,7 +21590,7 @@ window.DATA = {
       "agenda_layers": [
        "primary"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -20871,18 +21628,18 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "steady",
+      "label": "decay",
       "points": [
-       50,
        48,
        50,
        49,
        52,
        56,
        50,
-       50
+       50,
+       53
       ],
-      "observations": 11,
+      "observations": 12,
       "first_seen": 1798544703
      },
      "resonance": {
@@ -20894,7 +21651,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 9
+      "time_windows": 10
      }
     }
    ]
@@ -20940,11 +21697,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       1,
        1
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -20956,7 +21714,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -20994,11 +21752,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       2,
        2
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -21010,7 +21769,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -21048,11 +21807,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       3,
        3
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -21064,7 +21824,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -21102,12 +21862,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
+       4,
        4
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -21119,7 +21880,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -21157,12 +21918,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
+       5,
        5
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -21174,7 +21936,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -21212,11 +21974,12 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "new",
+      "label": "steady",
       "points": [
+       6,
        6
       ],
-      "observations": 1,
+      "observations": 2,
       "first_seen": 1798775795
      },
      "resonance": {
@@ -21228,7 +21991,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 1
+      "time_windows": 2
      }
     },
     {
@@ -21266,12 +22029,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
+       7,
        7
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -21283,7 +22047,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -21321,12 +22085,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
+       8,
        8
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -21338,7 +22103,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -21376,12 +22141,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        5,
+       9,
        9
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -21393,7 +22159,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -21431,12 +22197,13 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        6,
+       10,
        10
       ],
-      "observations": 2,
+      "observations": 3,
       "first_seen": 1798730603
      },
      "resonance": {
@@ -21448,7 +22215,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 2
+      "time_windows": 3
      }
     },
     {
@@ -21491,13 +22258,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        7,
+       11,
        11
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -21509,7 +22277,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -21547,13 +22315,14 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        2,
        8,
+       12,
        12
       ],
-      "observations": 3,
+      "observations": 4,
       "first_seen": 1798717223
      },
      "resonance": {
@@ -21565,7 +22334,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 3
+      "time_windows": 4
      }
     },
     {
@@ -21603,15 +22372,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        1,
        1,
        3,
        9,
+       13,
        13
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -21623,7 +22393,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -21661,15 +22431,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        3,
        3,
        5,
        11,
+       14,
        14
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -21681,7 +22452,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -21719,15 +22490,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        4,
        4,
        6,
        12,
+       15,
        15
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -21739,7 +22511,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -21777,15 +22549,16 @@ window.DATA = {
       }
      ],
      "trajectory": {
-      "label": "decay",
+      "label": "steady",
       "points": [
        5,
        5,
        7,
        13,
+       16,
        16
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -21797,7 +22570,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -21841,9 +22614,10 @@ window.DATA = {
        7,
        9,
        15,
+       17,
        17
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -21855,7 +22629,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -21899,9 +22673,10 @@ window.DATA = {
        9,
        11,
        16,
+       18,
        18
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -21913,7 +22688,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -21957,9 +22732,10 @@ window.DATA = {
        11,
        13,
        17,
+       19,
        19
       ],
-      "observations": 5,
+      "observations": 6,
       "first_seen": 1798688910
      },
      "resonance": {
@@ -21971,7 +22747,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 4
+      "time_windows": 5
      }
     },
     {
@@ -22016,9 +22792,10 @@ window.DATA = {
        12,
        14,
        18,
+       20,
        20
       ],
-      "observations": 6,
+      "observations": 7,
       "first_seen": 1798643783
      },
      "resonance": {
@@ -22030,7 +22807,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 5
+      "time_windows": 6
      }
     },
     {
@@ -22076,9 +22853,10 @@ window.DATA = {
        16,
        17,
        19,
+       21,
        21
       ],
-      "observations": 7,
+      "observations": 8,
       "first_seen": 1798629694
      },
      "resonance": {
@@ -22090,7 +22868,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 6
+      "time_windows": 7
      }
     },
     {
@@ -22130,16 +22908,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       2,
        5,
        10,
        18,
        18,
        19,
        21,
+       22,
        22
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -22151,7 +22929,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -22191,16 +22969,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       3,
        6,
        11,
        19,
        19,
        20,
        22,
+       23,
        23
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -22212,7 +22990,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -22252,16 +23030,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       6,
        9,
        13,
        20,
        20,
        21,
        23,
+       24,
        24
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -22273,7 +23051,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -22313,16 +23091,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       14,
        16,
        17,
        24,
        24,
        23,
        24,
+       25,
        25
       ],
-      "observations": 9,
+      "observations": 10,
       "first_seen": 1798601969
      },
      "resonance": {
@@ -22334,7 +23112,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 7
+      "time_windows": 8
      }
     },
     {
@@ -22374,16 +23152,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       16,
        18,
        19,
        25,
        25,
        24,
        25,
+       26,
        26
       ],
-      "observations": 13,
+      "observations": 14,
       "first_seen": 1798519728
      },
      "resonance": {
@@ -22395,7 +23173,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 10
+      "time_windows": 11
      }
     },
     {
@@ -22435,16 +23213,16 @@ window.DATA = {
      "trajectory": {
       "label": "steady",
       "points": [
-       19,
        21,
        22,
        27,
        27,
        26,
        26,
+       27,
        27
       ],
-      "observations": 14,
+      "observations": 15,
       "first_seen": 1798480477
      },
      "resonance": {
@@ -22456,7 +23234,7 @@ window.DATA = {
       "agenda_layers": [
        "media"
       ],
-      "time_windows": 11
+      "time_windows": 12
      }
     }
    ]
@@ -22750,7 +23528,7 @@ window.DATA = {
     "银价上涨时场内溢价未继续扩大",
     "基金公告未新增交易限制"
    ],
-   "news_hits": 3
+   "news_hits": 2
   },
   {
    "code": "518880",
@@ -22791,7 +23569,7 @@ window.DATA = {
     "ETF成交量与价格同步确认",
     "结合人民币汇率判断内外盘差异"
    ],
-   "news_hits": 3
+   "news_hits": 2
   },
   {
    "code": "517380",
@@ -22860,18 +23638,18 @@ window.DATA = {
  "stats": {
   "industries": 12,
   "total_sources": 108,
-  "raw_items": 419,
-  "unique_items": 397,
-  "failed_sources": 11,
-  "event_cards": 392,
+  "raw_items": 433,
+  "unique_items": 410,
+  "failed_sources": 10,
+  "event_cards": 402,
   "trajectory_signals": 0,
   "history": {
-   "updated_at": "2027-01-01 11:56",
+   "updated_at": "2027-01-01 15:05",
    "sampling_windows": 189,
-   "previous_sample_at": "2026-12-31 23:23",
-   "latest_sample_at": "2027-01-01 11:56",
-   "tracked_topics": 7078,
-   "comparable_topics": 3611,
+   "previous_sample_at": "2027-01-01 11:56",
+   "latest_sample_at": "2027-01-01 15:05",
+   "tracked_topics": 7007,
+   "comparable_topics": 3618,
    "coalesce_minutes": 30
   }
  }
