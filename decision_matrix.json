@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T23:38:39+08:00",
+  "generated_at": "2027-01-01T11:57:17+08:00",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 9,
     "confirmed": 0,
-    "supported": 8,
+    "supported": 9,
     "contradicted": 0,
-    "conflicted": 1,
+    "conflicted": 0,
     "emerging": 0,
     "insufficient": 9,
     "top_attention": [
@@ -27,16 +27,16 @@
       "priority": 5,
       "as_of": "2026-12-31",
       "base_bias": "bearish",
-      "matrix_direction": "insufficient",
-      "composite_score": null,
-      "coverage": 0.0,
-      "confluence": 0.0,
-      "available_layers": 0,
+      "matrix_direction": "bearish",
+      "composite_score": -84.2,
+      "coverage": 50.0,
+      "confluence": 95.3,
+      "available_layers": 2,
       "opposing_weight_share": 0.0,
       "evidence_state": "insufficient",
-      "thesis_state": "conflicted",
-      "attention_score": 88.0,
-      "research_focus": "正负证据正在相互抵消，优先识别哪一层先失效或被确认。",
+      "thesis_state": "supported",
+      "attention_score": 67.4,
+      "research_focus": "维持观察，等待更多层形成共振。",
       "layers": {
         "event": {
           "available": false,
@@ -45,16 +45,16 @@
           "evidence": "无新鲜映射事件；该层不参与合成。"
         },
         "technical": {
-          "available": false,
-          "score": null,
-          "confidence": "none",
-          "evidence": "技术数据不足。"
+          "available": true,
+          "score": -82.0,
+          "confidence": "medium",
+          "evidence": "MA60 below/falling；MACD bearish；RSI 34.34 (weak)；量能 contraction；20日结构 inside_range。"
         },
         "relative_strength": {
-          "available": false,
-          "score": null,
-          "confidence": "none",
-          "evidence": "相对强弱源数据非 fresh；该层暂不参与当前矩阵。"
+          "available": true,
+          "score": -87.6,
+          "confidence": "high",
+          "evidence": "5日相对强弱 -0.071789；20日相对强弱 -0.176334。"
         },
         "industry": {
           "available": false,
@@ -76,7 +76,18 @@
       },
       "contributors": {
         "positive": [],
-        "negative": []
+        "negative": [
+          {
+            "layer": "technical",
+            "score": -82.0,
+            "evidence": "MA60 below/falling；MACD bearish；RSI 34.34 (weak)；量能 contraction；20日结构 inside_range。"
+          },
+          {
+            "layer": "relative_strength",
+            "score": -87.6,
+            "evidence": "5日相对强弱 -0.071789；20日相对强弱 -0.176334。"
+          }
+        ]
       },
       "confirmation": [
         "股价相对半导体指数转强",
@@ -93,7 +104,7 @@
         }
       ],
       "positive_direction_mass": 0.0,
-      "negative_direction_mass": 0.0,
+      "negative_direction_mass": 42.1,
       "conflict_score": 0.0
     },
     "001309": {
@@ -799,15 +810,15 @@
       "code": "603986",
       "name": "兆易创新",
       "field": "matrix_direction",
-      "from": "bearish",
-      "to": "insufficient"
+      "from": "insufficient",
+      "to": "bearish"
     },
     {
       "code": "603986",
       "name": "兆易创新",
       "field": "thesis_state",
-      "from": "supported",
-      "to": "conflicted"
+      "from": "conflicted",
+      "to": "supported"
     }
   ],
   "methodology": {
