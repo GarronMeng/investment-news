@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2027-01-02T00:08:41+08:00",
+  "generated_at": "2027-01-02T11:38:47+08:00",
   "timezone": "Asia/Shanghai",
   "southbound": {
     "status": "fresh",
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "net_buy_cny_100m": 117.94,
     "net_inflow_cny_100m": 840.0,
     "closed": true,
